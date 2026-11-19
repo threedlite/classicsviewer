@@ -1,0 +1,6836 @@
+{
+ "1.1": {
+  "greek": "Παρὰ τοῦ πάππου Οὐήρου τὸ καλόηθες καὶ ἀόργητον.",
+  "long": "From my grandfather Verus[A] [I learned] good morals and the government of my temper.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "πάππου",
+    "lemma": "πάππης",
+    "english": "grandfather"
+   },
+   {
+    "n": 2,
+    "form": "καλόηθες",
+    "lemma": "καλοήθης",
+    "english": "good morals"
+   },
+   {
+    "n": 3,
+    "form": "ἀόργητον",
+    "lemma": "ἀόργητος",
+    "english": "government of my temper"
+   }
+  ]
+ },
+ "1.2": {
+  "greek": "Παρὰ τῆς δόξης καὶ μνήμης τῆς περὶ τοῦ γεννήσαντος τὸ αἰδῆμον καὶ ἀρρενικόν.",
+  "long": "From the reputation and remembrance of my father,[B] modesty and a manly character.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "δόξης",
+    "lemma": "δόξα",
+    "english": "reputation"
+   },
+   {
+    "n": 2,
+    "form": "μνήμης",
+    "lemma": "μνήμη",
+    "english": "remembrance"
+   },
+   {
+    "n": 3,
+    "form": "γεννήσαντος",
+    "lemma": "γεννάω",
+    "english": "father"
+   },
+   {
+    "n": 4,
+    "form": "αἰδῆμον",
+    "lemma": "αἰδήμων",
+    "english": "modesty"
+   },
+   {
+    "n": 5,
+    "form": "ἀρρενικόν",
+    "lemma": "ἀρρενικός",
+    "english": "manly character"
+   }
+  ]
+ },
+ "1.3": {
+  "greek": "Παρὰ τῆς μητρὸς τὸ θεοσεβὲς καὶ μεταδοτικὸν καὶ ἀφεκτικὸν οὐ μόνον τοῦ κακοποιεῖν, ἀλλὰ καὶ τοῦ ἐπὶ ἐννοίας γίνεσθαι τοιαύτης ἔτι δὲ τὸ λιτὸν κατὰ τὴν δίαιταν καὶ πόρρω τῆς πλουσιακῆς διαγωγῆς.",
+  "long": "From my mother,[C] piety and beneficence, and abstinence, not only from evil deeds, but even from evil thoughts; and further, simplicity in my way of living, far removed from the habits of the rich.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "μητρὸς",
+    "lemma": "μήτηρ",
+    "english": "mother"
+   },
+   {
+    "n": 2,
+    "form": "θεοσεβὲς",
+    "lemma": "θεοσεβής",
+    "english": "piety"
+   },
+   {
+    "n": 3,
+    "form": "μεταδοτικὸν",
+    "lemma": "μεταδοτικός",
+    "english": "beneficence"
+   },
+   {
+    "n": 4,
+    "form": "ἀφεκτικὸν",
+    "lemma": "ἀφεκτικός",
+    "english": "abstinence"
+   },
+   {
+    "n": 5,
+    "form": "μόνον",
+    "lemma": "μόνος",
+    "english": "only"
+   },
+   {
+    "n": 6,
+    "form": "κακοποιεῖν",
+    "lemma": "κακοποιέω",
+    "english": "evil deeds"
+   },
+   {
+    "n": 7,
+    "form": "ἐννοίας",
+    "lemma": "ἔννοια",
+    "english": "thoughts"
+   },
+   {
+    "n": 9,
+    "form": "ἔτι",
+    "lemma": "ἔτι",
+    "english": "further"
+   },
+   {
+    "n": 10,
+    "form": "λιτὸν",
+    "lemma": "λιτός",
+    "english": "simplicity"
+   },
+   {
+    "n": 11,
+    "form": "δίαιταν",
+    "lemma": "δίαιτα",
+    "english": "way of living"
+   },
+   {
+    "n": 12,
+    "form": "πόρρω",
+    "lemma": "πρόσω",
+    "english": "far removed"
+   },
+   {
+    "n": 13,
+    "form": "πλουσιακῆς",
+    "lemma": "πλουσιακός",
+    "english": "rich"
+   },
+   {
+    "n": 14,
+    "form": "διαγωγῆς",
+    "lemma": "διαγωγή",
+    "english": "habits"
+   }
+  ]
+ },
+ "1.4": {
+  "greek": "Παρὰ τοῦ προπάππου τὸ μὴ εἰς δημοσίας διατριβὰς φοιτῆσαι καὶ τὸ ἀγαθοῖς διδασκάλοις κατ’ οἶκον χρήσασθαι καὶ τὸ γνῶναι ὅτι εἰς τὰ τοιαῦτα δεῖ ἐκτενῶς ἀναλίσκειν.",
+  "long": "From my great-grandfather,[D] not to have frequented public schools, and to have had good teachers at home, and to know that on such things a man should spend liberally.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "προπάππου",
+    "lemma": "πρόπαππος",
+    "english": "great-grandfather"
+   },
+   {
+    "n": 2,
+    "form": "δημοσίας",
+    "lemma": "δημόσιος",
+    "english": "public"
+   },
+   {
+    "n": 3,
+    "form": "διατριβὰς",
+    "lemma": "διατριβή",
+    "english": "schools"
+   },
+   {
+    "n": 4,
+    "form": "φοιτῆσαι",
+    "lemma": "φοιτάω",
+    "english": "frequented"
+   },
+   {
+    "n": 5,
+    "form": "ἀγαθοῖς",
+    "lemma": "ἀγαθός",
+    "english": "good"
+   },
+   {
+    "n": 6,
+    "form": "διδασκάλοις",
+    "lemma": "διδάσκαλος",
+    "english": "teachers"
+   },
+   {
+    "n": 7,
+    "form": "οἶκον",
+    "lemma": "οἶκος",
+    "english": "home"
+   },
+   {
+    "n": 8,
+    "form": "χρήσασθαι",
+    "lemma": "χράω",
+    "english": "have had"
+   },
+   {
+    "n": 9,
+    "form": "γνῶναι",
+    "lemma": "γιγνώσκω",
+    "english": "know"
+   },
+   {
+    "n": 10,
+    "form": "δεῖ",
+    "lemma": "δεῖ",
+    "english": "should"
+   },
+   {
+    "n": 11,
+    "form": "ἐκτενῶς",
+    "lemma": "ἐκτενής",
+    "english": "liberally"
+   },
+   {
+    "n": 12,
+    "form": "ἀναλίσκειν",
+    "lemma": "ἀναλίσκω",
+    "english": "spend"
+   }
+  ]
+ },
+ "1.5": {
+  "greek": "Παρὰ τοῦ τροφέως τὸ μήτε Πρασιανὸς μήτε Βενετιανὸς μήτε Παλμουλάριος ἢ Σκουτάριος γενέσθαι καὶ τὸ φερέπονον καὶ ὀλιγοδεές καὶ τὸ αὐτουργικὸν καὶ ἀπολύπραγμον καὶ τὸ δυσπρόσδεκτον διαβολῆς.",
+  "long": "From my governor, to be neither of the green nor of the blue party at the games in the Circus, nor a partisan either of the Parmularius or the Scutarius at the gladiators' fights; from him too I learned endurance of labor, and to want little, and to work with my own hands, and not to meddle with other people's affairs, and not to be ready to listen to slander.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "τροφέως",
+    "lemma": "τροφεύς",
+    "english": "governor"
+   },
+   {
+    "n": 2,
+    "form": "γενέσθαι",
+    "lemma": "γίγνομαι",
+    "english": "to be"
+   },
+   {
+    "n": 3,
+    "form": "φερέπονον",
+    "lemma": "φερέπονος",
+    "english": "endurance of labor"
+   },
+   {
+    "n": 4,
+    "form": "ὀλιγοδεές",
+    "lemma": "ὀλιγοδεής",
+    "english": "to want little"
+   },
+   {
+    "n": 5,
+    "form": "αὐτουργικὸν",
+    "lemma": "αὐτουργικός",
+    "english": "to work with my own hands"
+   },
+   {
+    "n": 6,
+    "form": "ἀπολύπραγμον",
+    "lemma": "ἀπολυπράγμων",
+    "english": "not to meddle"
+   },
+   {
+    "n": 7,
+    "form": "δυσπρόσδεκτον",
+    "lemma": "δυσπρόσδεκτος",
+    "english": "not to be ready to listen"
+   },
+   {
+    "n": 8,
+    "form": "διαβολῆς",
+    "lemma": "διαβολή",
+    "english": "slander"
+   }
+  ]
+ },
+ "1.6": {
+  "greek": "Παρὰ Διογνήτου τὸ ἀκενόσπουδον καὶ τὸ ἀπιστητικὸν τοῖς ὑπὸ τῶν τερατευομένων καὶ γοήτων περὶ ἐπῳδῶν καὶ περὶ δαιμόνων ἀποπομπῆς καὶ τῶν τοιούτων λεγομένοις καὶ τὸ μὴ ὀρτυγοτροφεῖν μηδὲ περὶ τὰ τοιαῦτα ἐπτοῆσθαι καὶ τὸ ἀνέχεσθαι παρρησίας καὶ τὸ οἰκειωθῆναι φιλοσοφίᾳ καὶ τὸ ἀκοῦσαι πρῶτον μὲν Βακχείου, εἶτα Τανδάσιδος καὶ Μαρκιανοῦ καὶ τὸ γράψαι διαλόγους ἐν παιδί καὶ τὸ σκίμποδος καὶ δορᾶς ἐπιθυμῆσαι καὶ ὅσα τοιαῦτα τῆς Ἑλληνικῆς ἀγωγῆς ἐχόμενα.",
+  "long": "From Diognetus,[A] not to busy myself about trifling things, and not to give credit to what was said by miracle-workers and jugglers about incantations and the driving away of daemons and such things; and not to breed quails [for fighting], nor to give myself up passionately to such things; and to endure freedom of speech; and to have become intimate with philosophy; and to have been a hearer, first of Bacchius, then of Tandasis and Marcianus; and to have written dialogues in my youth; and to have desired a plank bed and skin, and whatever else of the kind belongs to the Grecian discipline.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἀκενόσπουδον",
+    "lemma": "ἀκενόσπουδος",
+    "english": "busy myself about trifling things"
+   },
+   {
+    "n": 2,
+    "form": "ἀπιστητικὸν",
+    "lemma": "ἀπιστητικός",
+    "english": "not to give credit"
+   },
+   {
+    "n": 3,
+    "form": "τερατευομένων",
+    "lemma": "τερατεύομαι",
+    "english": "miracle-workers"
+   },
+   {
+    "n": 4,
+    "form": "γοήτων",
+    "lemma": "γόης",
+    "english": "jugglers"
+   },
+   {
+    "n": 5,
+    "form": "ἐπῳδῶν",
+    "lemma": "ἐπῳδή",
+    "english": "incantations"
+   },
+   {
+    "n": 6,
+    "form": "δαιμόνων",
+    "lemma": "δαίμων",
+    "english": "daemons"
+   },
+   {
+    "n": 7,
+    "form": "ἀποπομπῆς",
+    "lemma": "ἀποπομπή",
+    "english": "driving away"
+   },
+   {
+    "n": 8,
+    "form": "λεγομένοις",
+    "lemma": "λέγω",
+    "english": "said"
+   },
+   {
+    "n": 9,
+    "form": "ὀρτυγοτροφεῖν",
+    "lemma": "ὀρτυγοτροφέω",
+    "english": "breed quails"
+   },
+   {
+    "n": 10,
+    "form": "ἐπτοῆσθαι",
+    "lemma": "πτοέω",
+    "english": "give myself up passionately"
+   },
+   {
+    "n": 11,
+    "form": "ἀνέχεσθαι",
+    "lemma": "ἀνέχω",
+    "english": "endure"
+   },
+   {
+    "n": 12,
+    "form": "παρρησίας",
+    "lemma": "παρρησία",
+    "english": "freedom of speech"
+   },
+   {
+    "n": 13,
+    "form": "οἰκειωθῆναι",
+    "lemma": "οἰκειόω",
+    "english": "become intimate"
+   },
+   {
+    "n": 14,
+    "form": "φιλοσοφίᾳ",
+    "lemma": "φιλοσοφία",
+    "english": "philosophy"
+   },
+   {
+    "n": 15,
+    "form": "ἀκοῦσαι",
+    "lemma": "ἀκούω",
+    "english": "been a hearer"
+   },
+   {
+    "n": 16,
+    "form": "πρῶτον",
+    "lemma": "πρῶτος",
+    "english": "first"
+   },
+   {
+    "n": 17,
+    "form": "εἶτα",
+    "lemma": "εἶτα",
+    "english": "then"
+   },
+   {
+    "n": 18,
+    "form": "γράψαι",
+    "lemma": "γράφω",
+    "english": "written"
+   },
+   {
+    "n": 19,
+    "form": "διαλόγους",
+    "lemma": "διάλογος",
+    "english": "dialogues"
+   },
+   {
+    "n": 20,
+    "form": "παιδί",
+    "lemma": "παῖς",
+    "english": "youth"
+   },
+   {
+    "n": 21,
+    "form": "σκίμποδος",
+    "lemma": "σκίμπους",
+    "english": "plank bed"
+   },
+   {
+    "n": 22,
+    "form": "δορᾶς",
+    "lemma": "δορά",
+    "english": "skin"
+   },
+   {
+    "n": 23,
+    "form": "ἐπιθυμῆσαι",
+    "lemma": "ἐπιθυμέω",
+    "english": "desired"
+   },
+   {
+    "n": 24,
+    "form": "ἀγωγῆς",
+    "lemma": "ἀγωγή",
+    "english": "discipline"
+   },
+   {
+    "n": 25,
+    "form": "ἐχόμενα",
+    "lemma": "ἔχω",
+    "english": "belongs to"
+   }
+  ]
+ },
+ "1.7": {
+  "greek": "Παρὰ Ῥουστίκου τὸ λαβεῖν φαντασίαν τοῦ χρῄζειν διορθώσεως καὶ θεραπείας τοῦ ἤθους καὶ τὸ μὴ ἐκτραπῆναι εἰς ζῆλον σοφιστικόν, μηδὲ τὸ συγγράφειν περὶ τῶν θεωρημάτων, ἢ προτρεπτικὰ λογάρια διαλέγεσθαι, ἢ φαντασιοπλήκτως τὸν ἀσκητικὸν ἢ τὸν ἐνεργητικὸν ἄνδρα ἐπιδείκνυσθαι· καὶ τὸ ἀποστῆναι ῥητορικῆς καὶ ποιητικῆς καὶ ἀστειολογίας καὶ τὸ μὴ ἐν στολῇ κατ’ οἶκον περιπατεῖν μηδὲ τὰ τοιαῦτα ποιεῖν καὶ τὸ τὰ ἐπιστόλια ἀφελῶς γράφειν, οἷον τὸ ὑπ̓ αὐτοῦ τούτου ἀπὸ Σινοέσσης τῇ μητρί μου γραφέν· καὶ τὸ πρὸς τοὺς χαλεπήναντας καὶ πλημμελήσαντας εὐανακλήτως καὶ εὐδιαλλάκτως, ἐπειδὰν τάχιστα αὐτοὶ ἐπανελθεῖν ἐθελήσωσι, διακεῖσθαι καὶ τὸ ἀκριβῶς ἀναγινώσκειν καὶ μὴ ἀρκεῖσθαι περινοοῦντα ὁλοσχερῶς μηδὲ τοῖς περιλαλοῦσι ταχέως συγκατατίθεσθαι καὶ τὸ ἐντυχεῖν τοῖς Ἐπικτητείοις ὑπομνήμασιν, ὧν οἴκοθεν μετέδωκεν.",
+  "long": "From Rusticus[A] I received the impression that my character required improvement and discipline; and from him I learned not to be led astray to sophistic emulation, nor to writing on speculative matters, nor to delivering little hortatory orations, nor to showing myself off as a man who practises much discipline, or does benevolent acts in order to make a display; and to abstain from rhetoric, and poetry, and fine writing; and not to walk about in the house in my outdoor dress, nor to do other things of the kind; and to write my letters with simplicity, like the letter which Rusticus wrote from Sinuessa to my mother; and with respect to those who have offended me by words, or done me wrong, to be easily disposed to be pacified and reconciled, as soon as they have shown a readiness to be reconciled; and to read carefully, and not to be satisfied with a superficial understanding of a book; nor hastily to give my assent to those who talk overmuch; and I am indebted to him for being acquainted with the discourses of Epictetus, which he communicated to me out of his own collection.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "λαβεῖν",
+    "lemma": "λαμβάνω",
+    "english": "received"
+   },
+   {
+    "n": 2,
+    "form": "φαντασίαν",
+    "lemma": "φαντασία",
+    "english": "impression"
+   },
+   {
+    "n": 3,
+    "form": "χρῄζειν",
+    "lemma": "χρῄζω",
+    "english": "required"
+   },
+   {
+    "n": 4,
+    "form": "διορθώσεως",
+    "lemma": "διόρθωσις",
+    "english": "improvement"
+   },
+   {
+    "n": 5,
+    "form": "θεραπείας",
+    "lemma": "θεραπεία",
+    "english": "discipline"
+   },
+   {
+    "n": 6,
+    "form": "ἤθους",
+    "lemma": "ἦθος",
+    "english": "character"
+   },
+   {
+    "n": 7,
+    "form": "ἐκτραπῆναι",
+    "lemma": "ἐκτρέπω",
+    "english": "led astray"
+   },
+   {
+    "n": 8,
+    "form": "ζῆλον",
+    "lemma": "ζῆλος",
+    "english": "emulation"
+   },
+   {
+    "n": 9,
+    "form": "σοφιστικόν",
+    "lemma": "σοφιστικός",
+    "english": "sophistic"
+   },
+   {
+    "n": 10,
+    "form": "συγγράφειν",
+    "lemma": "συγγράφω",
+    "english": "writing"
+   },
+   {
+    "n": 11,
+    "form": "θεωρημάτων",
+    "lemma": "θεώρημα",
+    "english": "speculative matters"
+   },
+   {
+    "n": 12,
+    "form": "προτρεπτικὰ",
+    "lemma": "προτρεπτικός",
+    "english": "hortatory"
+   },
+   {
+    "n": 13,
+    "form": "λογάρια",
+    "lemma": "λογάριον",
+    "english": "orations"
+   },
+   {
+    "n": 14,
+    "form": "διαλέγεσθαι",
+    "lemma": "διαλέγω",
+    "english": "delivering"
+   },
+   {
+    "n": 15,
+    "form": "φαντασιοπλήκτως",
+    "lemma": "φαντασιοπλήκτως",
+    "english": "in order to make a display"
+   },
+   {
+    "n": 16,
+    "form": "ἀσκητικὸν",
+    "lemma": "ἀσκητικός",
+    "english": "practises much discipline"
+   },
+   {
+    "n": 17,
+    "form": "ἐνεργητικὸν",
+    "lemma": "ἐνεργητικός",
+    "english": "does benevolent acts"
+   },
+   {
+    "n": 18,
+    "form": "ἄνδρα",
+    "lemma": "ἀνήρ",
+    "english": "man"
+   },
+   {
+    "n": 19,
+    "form": "ἐπιδείκνυσθαι",
+    "lemma": "ἐπιδείκνυμι",
+    "english": "showing myself off"
+   },
+   {
+    "n": 20,
+    "form": "ἀποστῆναι",
+    "lemma": "ἀφεστήξω",
+    "english": "abstain"
+   },
+   {
+    "n": 21,
+    "form": "ῥητορικῆς",
+    "lemma": "ῥητορικός",
+    "english": "rhetoric"
+   },
+   {
+    "n": 22,
+    "form": "ποιητικῆς",
+    "lemma": "ποιητικός",
+    "english": "poetry"
+   },
+   {
+    "n": 23,
+    "form": "ἀστειολογίας",
+    "lemma": "ἀστειολογία",
+    "english": "fine writing"
+   },
+   {
+    "n": 24,
+    "form": "στολῇ",
+    "lemma": "στολή",
+    "english": "outdoor dress"
+   },
+   {
+    "n": 25,
+    "form": "οἶκον",
+    "lemma": "οἶκος",
+    "english": "house"
+   },
+   {
+    "n": 26,
+    "form": "περιπατεῖν",
+    "lemma": "περιπατέω",
+    "english": "walk about"
+   },
+   {
+    "n": 27,
+    "form": "ποιεῖν",
+    "lemma": "ποιέω",
+    "english": "do"
+   },
+   {
+    "n": 28,
+    "form": "ἐπιστόλια",
+    "lemma": "ἐπιστόλιον",
+    "english": "letters"
+   },
+   {
+    "n": 29,
+    "form": "ἀφελῶς",
+    "lemma": "ἀφελής",
+    "english": "simplicity"
+   },
+   {
+    "n": 30,
+    "form": "γράφειν",
+    "lemma": "γράφω",
+    "english": "write"
+   },
+   {
+    "n": 31,
+    "form": "μητρί",
+    "lemma": "μήτηρ",
+    "english": "mother"
+   },
+   {
+    "n": 32,
+    "form": "χαλεπήναντας",
+    "lemma": "χαλεπαίνω",
+    "english": "offended"
+   },
+   {
+    "n": 33,
+    "form": "πλημμελήσαντας",
+    "lemma": "πλημμελέω",
+    "english": "done me wrong"
+   },
+   {
+    "n": 34,
+    "form": "εὐανακλήτως",
+    "lemma": "εὐανάκλητος",
+    "english": "pacified"
+   },
+   {
+    "n": 35,
+    "form": "εὐδιαλλάκτως",
+    "lemma": "εὐδιάλλακτος",
+    "english": "reconciled"
+   },
+   {
+    "n": 36,
+    "form": "τάχιστα",
+    "lemma": "ταχύς",
+    "english": "as soon as"
+   },
+   {
+    "n": 38,
+    "form": "ἐθελήσωσι",
+    "lemma": "ἐθέλω",
+    "english": "shown a readiness"
+   },
+   {
+    "n": 39,
+    "form": "διακεῖσθαι",
+    "lemma": "διάκειμαι",
+    "english": "disposed"
+   },
+   {
+    "n": 40,
+    "form": "ἀκριβῶς",
+    "lemma": "ἀκριβής",
+    "english": "carefully"
+   },
+   {
+    "n": 41,
+    "form": "ἀναγινώσκειν",
+    "lemma": "ἀναγιγνώσκω",
+    "english": "read"
+   },
+   {
+    "n": 42,
+    "form": "ἀρκεῖσθαι",
+    "lemma": "ἀρκέω",
+    "english": "satisfied"
+   },
+   {
+    "n": 43,
+    "form": "περινοοῦντα",
+    "lemma": "περινοέω",
+    "english": "understanding"
+   },
+   {
+    "n": 44,
+    "form": "ὁλοσχερῶς",
+    "lemma": "ὁλοσχερής",
+    "english": "superficial"
+   },
+   {
+    "n": 45,
+    "form": "περιλαλοῦσι",
+    "lemma": "περιλαλέω",
+    "english": "talk overmuch"
+   },
+   {
+    "n": 46,
+    "form": "συγκατατίθεσθαι",
+    "lemma": "συγκατατίθημι",
+    "english": "give my assent"
+   },
+   {
+    "n": 47,
+    "form": "ἐντυχεῖν",
+    "lemma": "ἐντυγχάνω",
+    "english": "being acquainted with"
+   },
+   {
+    "n": 48,
+    "form": "ὑπομνήμασιν",
+    "lemma": "ὑπόμνημα",
+    "english": "discourses"
+   },
+   {
+    "n": 49,
+    "form": "οἴκοθεν",
+    "lemma": "οἴκοθεν",
+    "english": "out of his own collection"
+   },
+   {
+    "n": 50,
+    "form": "μετέδωκεν",
+    "lemma": "μεταδίδωμι",
+    "english": "communicated"
+   }
+  ]
+ },
+ "1.8": {
+  "greek": "Παρὰ Ἀπολλωνίου τὸ ἐλεύθερον καὶ ἀναμφιβόλως ἀκύβευτον καὶ πρὸς μηδὲν ἄλλο ἀποβλέπειν μηδὲ ἐπ’ ὀλίγον ἢ πρὸς τὸν λόγον καὶ τὸ ἀεὶ ὅμοιον, ἐν ἀλγηδόσιν ὀξείαις, ἐν ἀποβολῇ τέκνου, ἐν μακραῖς νόσοις καὶ τὸ ἐπὶ παραδείγματος ζῶντος ἰδεῖν ἐναργῶς ὅτι δύναται ὁ αὐτὸς σφοδρότατος εἶναι καὶ ἀνειμένος· καὶ τὸ ἐν ταῖς ἐξηγήσεσι μὴ δυσχεραντικόν καὶ τὸ ἰδεῖν ἄνθρωπον σαφῶς ἐλάχιστον τῶν ἑαυτοῦ καλῶν ἡγούμενον τὴν ἐμπειρίαν καὶ τὴν ἐντρέχειαν τὴν περὶ τὸ παραδιδόναι τὰ θεωρήματα καὶ τὸ μαθεῖν πῶς δεῖ λαμβάνειν τὰς δοκούσας χάριτας παρὰ φίλων, μήτε ἐξηττώμενον διὰ ταῦτα μήτε ἀναισθήτως παραπέμποντα.",
+  "long": "From Apollonius[A] I learned freedom of will and undeviating steadiness of purpose; and to look to nothing else, not even for a moment, except to reason; and to be always the same, in sharp pains, on the occasion of the loss of a child, and in long illness; and to see clearly in a living example that the same man can be both most resolute and yielding, and not peevish in giving his instruction; and to have had before my eyes a man who clearly considered his experience and his skill in expounding philosophical principles as the smallest of his merits; and from him I learned how to receive from friends what are esteemed favors, without being either humbled by them or letting them pass unnoticed.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἐλεύθερον",
+    "lemma": "ἐλεύθερος",
+    "english": "freedom of will"
+   },
+   {
+    "n": 2,
+    "form": "ἀναμφιβόλως",
+    "lemma": "ἀναμφίβολος",
+    "english": "undeviating"
+   },
+   {
+    "n": 3,
+    "form": "ἀκύβευτον",
+    "lemma": "ἀκύβευτος",
+    "english": "steadiness of purpose"
+   },
+   {
+    "n": 4,
+    "form": "ἀποβλέπειν",
+    "lemma": "ἀποβλέπω",
+    "english": "look to"
+   },
+   {
+    "n": 5,
+    "form": "ὀλίγον",
+    "lemma": "ὀλίγος",
+    "english": "moment"
+   },
+   {
+    "n": 6,
+    "form": "λόγον",
+    "lemma": "λόγος",
+    "english": "reason"
+   },
+   {
+    "n": 7,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί",
+    "english": "always"
+   },
+   {
+    "n": 8,
+    "form": "ὅμοιον",
+    "lemma": "ὅμοιος",
+    "english": "same"
+   },
+   {
+    "n": 9,
+    "form": "ἀλγηδόσιν",
+    "lemma": "ἀλγηδών",
+    "english": "pains"
+   },
+   {
+    "n": 10,
+    "form": "ὀξείαις",
+    "lemma": "ὀξύς",
+    "english": "sharp"
+   },
+   {
+    "n": 11,
+    "form": "ἀποβολῇ",
+    "lemma": "ἀποβολή",
+    "english": "loss"
+   },
+   {
+    "n": 12,
+    "form": "τέκνου",
+    "lemma": "τέκνον",
+    "english": "child"
+   },
+   {
+    "n": 13,
+    "form": "μακραῖς",
+    "lemma": "μακρός",
+    "english": "long"
+   },
+   {
+    "n": 14,
+    "form": "νόσοις",
+    "lemma": "νόσος",
+    "english": "illness"
+   },
+   {
+    "n": 15,
+    "form": "παραδείγματος",
+    "lemma": "παράδειγμα",
+    "english": "example"
+   },
+   {
+    "n": 16,
+    "form": "ζῶντος",
+    "lemma": "ζάω",
+    "english": "living"
+   },
+   {
+    "n": 17,
+    "form": "ἰδεῖν",
+    "lemma": "εἶδον",
+    "english": "see"
+   },
+   {
+    "n": 18,
+    "form": "ἐναργῶς",
+    "lemma": "ἐναργής",
+    "english": "clearly"
+   },
+   {
+    "n": 19,
+    "form": "δύναται",
+    "lemma": "δύναμαι",
+    "english": "can"
+   },
+   {
+    "n": 20,
+    "form": "σφοδρότατος",
+    "lemma": "σφοδρός",
+    "english": "most resolute"
+   },
+   {
+    "n": 21,
+    "form": "ἀνειμένος",
+    "lemma": "ἀνίημι",
+    "english": "yielding"
+   },
+   {
+    "n": 22,
+    "form": "ἐξηγήσεσι",
+    "lemma": "ἐξήγησις",
+    "english": "instruction"
+   },
+   {
+    "n": 23,
+    "form": "δυσχεραντικόν",
+    "lemma": "δυσχεραντικός",
+    "english": "peevish"
+   },
+   {
+    "n": 24,
+    "form": "ἄνθρωπον",
+    "lemma": "ἄνθρωπος",
+    "english": "man"
+   },
+   {
+    "n": 25,
+    "form": "σαφῶς",
+    "lemma": "σαφής",
+    "english": "clearly"
+   },
+   {
+    "n": 26,
+    "form": "ἐλάχιστον",
+    "lemma": "ἐλάχιστος",
+    "english": "smallest"
+   },
+   {
+    "n": 27,
+    "form": "καλῶν",
+    "lemma": "καλός",
+    "english": "merits"
+   },
+   {
+    "n": 28,
+    "form": "ἡγούμενον",
+    "lemma": "ἡγέομαι",
+    "english": "considered"
+   },
+   {
+    "n": 29,
+    "form": "ἐμπειρίαν",
+    "lemma": "ἐμπειρία",
+    "english": "experience"
+   },
+   {
+    "n": 30,
+    "form": "ἐντρέχειαν",
+    "lemma": "ἐντρέχεια",
+    "english": "skill"
+   },
+   {
+    "n": 31,
+    "form": "παραδιδόναι",
+    "lemma": "παραδίδωμι",
+    "english": "expounding"
+   },
+   {
+    "n": 32,
+    "form": "θεωρήματα",
+    "lemma": "θεώρημα",
+    "english": "philosophical principles"
+   },
+   {
+    "n": 33,
+    "form": "μαθεῖν",
+    "lemma": "μανθάνω",
+    "english": "learned"
+   },
+   {
+    "n": 34,
+    "form": "πῶς",
+    "lemma": "πῶς",
+    "english": "how"
+   },
+   {
+    "n": 36,
+    "form": "λαμβάνειν",
+    "lemma": "λαμβάνω",
+    "english": "receive"
+   },
+   {
+    "n": 37,
+    "form": "δοκούσας",
+    "lemma": "δοκέω",
+    "english": "esteemed"
+   },
+   {
+    "n": 38,
+    "form": "χάριτας",
+    "lemma": "χάρις",
+    "english": "favors"
+   },
+   {
+    "n": 39,
+    "form": "φίλων",
+    "lemma": "φίλος",
+    "english": "friends"
+   },
+   {
+    "n": 40,
+    "form": "ἐξηττώμενον",
+    "lemma": "ἐξηττάομαι",
+    "english": "humbled"
+   },
+   {
+    "n": 41,
+    "form": "ἀναισθήτως",
+    "lemma": "ἀναίσθητος",
+    "english": "unnoticed"
+   },
+   {
+    "n": 42,
+    "form": "παραπέμποντα",
+    "lemma": "παραπέμπω",
+    "english": "letting them pass"
+   }
+  ]
+ },
+ "1.9": {
+  "greek": "Παρὰ Σέξτου τὸ εὐμενές καὶ τὸ παράδειγμα τοῦ οἴκου τοῦ πατρονομουμένου καὶ τὴν ἔννοιαν τοῦ κατὰ φύσιν ζῆν καὶ τὸ σεμνὸν ἀπλάστως καὶ τὸ στοχαστικὸν τῶν φίλων κηδεμονικῶς καὶ τὸ ἀνεκτικὸν τῶν ἰδιωτῶν καὶ τὸ ἀθεώρητον οἰομένων· καὶ τὸ πρὸς πάντας εὐάρμοστον, ὥστε κολακείας μὲν πάσης προσηνεστέραν εἶναι τὴν ὁμιλίαν αὐτοῦ, αἰδεσιμώτατον δὲ αὐτοῖς ἐκείνοις παρ’ αὐτὸν ἐκεῖνον τὸν καιρὸν εἶναι καὶ τὸ καταληπτικῶς καὶ ὁδῷ ἐξευρετικόν τε καὶ τακτικὸν τῶν εἰς βίον ἀναγκαίων δογμάτων· καὶ τὸ μηδὲ ἔμφασίν ποτε ὀργῆς ἢ ἄλλου τινὸς πάθους παρασχεῖν, ἀλλὰ ἅμα μὲν ἀπαθέστατον εἶναι, ἅμα δὲ φιλοστοργότατον καὶ τὸ εὔφημον ἀψοφητὶ καὶ τὸ πολυμαθὲς ἀνεπιφάντως.",
+  "long": "From Sextus,[A] a benevolent disposition, and the example of a family governed in a fatherly manner, and the idea of living conformably to nature; and gravity without affectation, and to look carefully after the interests of friends, and to tolerate ignorant persons, and those who form opinions without consideration:+ he had the power of readily accommodating himself to all, so that intercourse with him was more agreeable than any flattery; and at the same time he was most highly venerated by those who associated with him: and he had the faculty both of discovery and ordering, in an intelligent and methodical way, the principles necessary for life; and he never showed anger or any other passion, but was entirely free from passion, and also most affectionate; and he could express approbation without noisy display, and he possessed much knowledge without ostentation.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "εὐμενές",
+    "lemma": "εὐμενής",
+    "english": "benevolent disposition"
+   },
+   {
+    "n": 2,
+    "form": "παράδειγμα",
+    "lemma": "παράδειγμα",
+    "english": "example"
+   },
+   {
+    "n": 3,
+    "form": "οἴκου",
+    "lemma": "οἶκος",
+    "english": "family"
+   },
+   {
+    "n": 4,
+    "form": "πατρονομουμένου",
+    "lemma": "πατρονομέω",
+    "english": "governed in a fatherly manner"
+   },
+   {
+    "n": 5,
+    "form": "ἔννοιαν",
+    "lemma": "ἔννοια",
+    "english": "idea"
+   },
+   {
+    "n": 6,
+    "form": "φύσιν",
+    "lemma": "φύσις",
+    "english": "nature"
+   },
+   {
+    "n": 7,
+    "form": "ζῆν",
+    "lemma": "ζάω",
+    "english": "living"
+   },
+   {
+    "n": 8,
+    "form": "σεμνὸν",
+    "lemma": "σεμνός",
+    "english": "gravity"
+   },
+   {
+    "n": 9,
+    "form": "ἀπλάστως",
+    "lemma": "ἄπλαστος",
+    "english": "without affectation"
+   },
+   {
+    "n": 10,
+    "form": "στοχαστικὸν",
+    "lemma": "στοχαστικός",
+    "english": "look carefully after"
+   },
+   {
+    "n": 11,
+    "form": "φίλων",
+    "lemma": "φίλος",
+    "english": "friends"
+   },
+   {
+    "n": 13,
+    "form": "ἀνεκτικὸν",
+    "lemma": "ἀνεκτικός",
+    "english": "tolerate"
+   },
+   {
+    "n": 14,
+    "form": "ἰδιωτῶν",
+    "lemma": "ἰδιώτης",
+    "english": "ignorant persons"
+   },
+   {
+    "n": 15,
+    "form": "ἀθεώρητον",
+    "lemma": "ἀθεώρητος",
+    "english": "without consideration"
+   },
+   {
+    "n": 16,
+    "form": "οἰομένων",
+    "lemma": "οἴομαι",
+    "english": "form opinions"
+   },
+   {
+    "n": 17,
+    "form": "εὐάρμοστον",
+    "lemma": "εὐάρμοστος",
+    "english": "readily accommodating himself"
+   },
+   {
+    "n": 18,
+    "form": "κολακείας",
+    "lemma": "κολακεία",
+    "english": "flattery"
+   },
+   {
+    "n": 19,
+    "form": "προσηνεστέραν",
+    "lemma": "προσηνής",
+    "english": "more agreeable"
+   },
+   {
+    "n": 20,
+    "form": "ὁμιλίαν",
+    "lemma": "ὁμιλία",
+    "english": "intercourse"
+   },
+   {
+    "n": 21,
+    "form": "αἰδεσιμώτατον",
+    "lemma": "αἰδέσιμος",
+    "english": "most highly venerated"
+   },
+   {
+    "n": 23,
+    "form": "καταληπτικῶς",
+    "lemma": "καταληπτικός",
+    "english": "intelligent"
+   },
+   {
+    "n": 24,
+    "form": "ὁδῷ",
+    "lemma": "ὁδός",
+    "english": "methodical"
+   },
+   {
+    "n": 25,
+    "form": "ἐξευρετικόν",
+    "lemma": "ἐξευρετικός",
+    "english": "discovery"
+   },
+   {
+    "n": 26,
+    "form": "τακτικὸν",
+    "lemma": "τακτικός",
+    "english": "ordering"
+   },
+   {
+    "n": 27,
+    "form": "βίον",
+    "lemma": "βίος",
+    "english": "life"
+   },
+   {
+    "n": 28,
+    "form": "ἀναγκαίων",
+    "lemma": "ἀναγκαῖος",
+    "english": "necessary"
+   },
+   {
+    "n": 29,
+    "form": "δογμάτων",
+    "lemma": "δόγμα",
+    "english": "principles"
+   },
+   {
+    "n": 32,
+    "form": "ὀργῆς",
+    "lemma": "ὀργή",
+    "english": "anger"
+   },
+   {
+    "n": 33,
+    "form": "πάθους",
+    "lemma": "πάθος",
+    "english": "passion"
+   },
+   {
+    "n": 34,
+    "form": "παρασχεῖν",
+    "lemma": "παρέχω",
+    "english": "showed"
+   },
+   {
+    "n": 36,
+    "form": "ἀπαθέστατον",
+    "lemma": "ἀπαθής",
+    "english": "entirely free from passion"
+   },
+   {
+    "n": 37,
+    "form": "φιλοστοργότατον",
+    "lemma": "φιλόστοργος",
+    "english": "most affectionate"
+   },
+   {
+    "n": 38,
+    "form": "εὔφημον",
+    "lemma": "εὔφημος",
+    "english": "express approbation"
+   },
+   {
+    "n": 39,
+    "form": "ἀψοφητὶ",
+    "lemma": "ἀψοφητί",
+    "english": "without noisy display"
+   },
+   {
+    "n": 40,
+    "form": "πολυμαθὲς",
+    "lemma": "πολυμαθής",
+    "english": "much knowledge"
+   },
+   {
+    "n": 41,
+    "form": "ἀνεπιφάντως",
+    "lemma": "ἀνεπίφαντος",
+    "english": "without ostentation"
+   }
+  ]
+ },
+ "1.10": {
+  "greek": "Παρὰ Ἀλεξάνδρου τοῦ γραμματικοῦ τὸ ἀνεπίπληκτον καὶ τὸ μὴ ὀνειδιστικῶς ἐπιλαμβάνεσθαι τῶν βάρβαρον ἢ σόλοικόν τι ἢ ἀπηχὲς προενεγκαμένων, ἀλλ’ ἐπιδεξίως αὐτὸ μόνον ἐκεῖνο ὃ ἔδει εἰρῆσθαι προφέρεσθαι ἐν τρόπῳ ἀποκρίσεως ἢ συνεπιμαρτυρήσεως ἢ συνδιαλήψεως περὶ αὐτοῦ τοῦ πράγματος, οὐχὶ περὶ τοῦ ῥήματος, ἢ δι’ ἑτέρας τινὸς τοιαύτης ἐμμελοῦς παρυπομνήσεως.",
+  "long": "From Alexander[B] the grammarian, to refrain from fault-finding, and not in a reproachful way to chide those who uttered any barbarous or solecistic or strange-sounding expression; but dexterously to introduce the very expression which ought to have been used, and in the way of answer or giving confirmation, or joining in an inquiry about the thing itself, not about the word, or by some other fit suggestion.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "γραμματικοῦ",
+    "lemma": "γραμματικός",
+    "english": "grammarian"
+   },
+   {
+    "n": 2,
+    "form": "ἀνεπίπληκτον",
+    "lemma": "ἀνεπίπληκτος",
+    "english": "refrain from fault-finding"
+   },
+   {
+    "n": 3,
+    "form": "ὀνειδιστικῶς",
+    "lemma": "ὀνειδιστικός",
+    "english": "in a reproachful way"
+   },
+   {
+    "n": 4,
+    "form": "ἐπιλαμβάνεσθαι",
+    "lemma": "ἐπιλαμβάνω",
+    "english": "chide"
+   },
+   {
+    "n": 5,
+    "form": "βάρβαρον",
+    "lemma": "βάρβαρος",
+    "english": "barbarous"
+   },
+   {
+    "n": 6,
+    "form": "σόλοικόν",
+    "lemma": "σόλοικος",
+    "english": "solecistic"
+   },
+   {
+    "n": 7,
+    "form": "ἀπηχὲς",
+    "lemma": "ἀπηχής",
+    "english": "strange-sounding"
+   },
+   {
+    "n": 8,
+    "form": "προενεγκαμένων",
+    "lemma": "προφέρω",
+    "english": "uttered"
+   },
+   {
+    "n": 9,
+    "form": "ἐπιδεξίως",
+    "lemma": "ἐπιδέξιος",
+    "english": "dexterously"
+   },
+   {
+    "n": 11,
+    "form": "ἔδει",
+    "lemma": "δεῖ",
+    "english": "ought"
+   },
+   {
+    "n": 12,
+    "form": "εἰρῆσθαι",
+    "lemma": "ἐρῶ",
+    "english": "have been used"
+   },
+   {
+    "n": 13,
+    "form": "τρόπῳ",
+    "lemma": "τρόπος",
+    "english": "way"
+   },
+   {
+    "n": 14,
+    "form": "ἀποκρίσεως",
+    "lemma": "ἀπόκρισις",
+    "english": "answer"
+   },
+   {
+    "n": 15,
+    "form": "συνεπιμαρτυρήσεως",
+    "lemma": "συνεπιμαρτύρησις",
+    "english": "giving confirmation"
+   },
+   {
+    "n": 16,
+    "form": "συνδιαλήψεως",
+    "lemma": "συνδιάληψις",
+    "english": "joining in an inquiry"
+   },
+   {
+    "n": 17,
+    "form": "πράγματος",
+    "lemma": "πρᾶγμα",
+    "english": "thing"
+   },
+   {
+    "n": 18,
+    "form": "ῥήματος",
+    "lemma": "ῥῆμα",
+    "english": "word"
+   },
+   {
+    "n": 19,
+    "form": "ἐμμελοῦς",
+    "lemma": "ἐμμελής",
+    "english": "fit"
+   },
+   {
+    "n": 20,
+    "form": "παρυπομνήσεως",
+    "lemma": "παρυπόμνησις",
+    "english": "suggestion"
+   }
+  ]
+ },
+ "1.11": {
+  "greek": "Παρὰ Φρόντωνος τὸ ἐπιστῆσαι οἵα ἡ τυραννικὴ βασκανία καὶ ποικιλία καὶ ὑπόκρισις, καὶ ὅτι ὡς ἐπίπαν οἱ καλούμενοι οὗτοι παρ’ ἡμῖν εὐπατρίδαι ἀστοργότεροί πως εἰσί.",
+  "long": "From Fronto[C] I learned to observe what envy and duplicity and hypocrisy are in a tyrant, and that generally those among us who are called Patricians are rather deficient in paternal affection.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἐπιστῆσαι",
+    "lemma": "ἐφίστημι",
+    "english": "observe"
+   },
+   {
+    "n": 2,
+    "form": "τυραννικὴ",
+    "lemma": "τυραννικός",
+    "english": "tyrant"
+   },
+   {
+    "n": 3,
+    "form": "βασκανία",
+    "lemma": "βασκανία",
+    "english": "envy"
+   },
+   {
+    "n": 4,
+    "form": "ποικιλία",
+    "lemma": "ποικιλία",
+    "english": "duplicity"
+   },
+   {
+    "n": 5,
+    "form": "ὑπόκρισις",
+    "lemma": "ὑπόκρισις",
+    "english": "hypocrisy"
+   },
+   {
+    "n": 6,
+    "form": "ἐπίπαν",
+    "lemma": "ἐπίπαν",
+    "english": "generally"
+   },
+   {
+    "n": 7,
+    "form": "καλούμενοι",
+    "lemma": "καλέω",
+    "english": "called"
+   },
+   {
+    "n": 8,
+    "form": "εὐπατρίδαι",
+    "lemma": "εὐπατρίδης",
+    "english": "Patricians"
+   },
+   {
+    "n": 9,
+    "form": "ἀστοργότεροί",
+    "lemma": "ἄστοργος",
+    "english": "deficient in paternal affection"
+   },
+   {
+    "n": 10,
+    "form": "πως",
+    "lemma": "πως",
+    "english": "rather"
+   }
+  ]
+ },
+ "1.12": {
+  "greek": "Παρὰ Ἀλεξάνδρου τοῦ Πλατωνικοῦ τὸ μὴ πολλάκις μηδὲ χωρὶς ἀνάγκης λέγειν πρός τινα ἢ ἐν ἐπιστολῇ γράφειν ὅτι ἄσχολός εἰμι, μηδὲ διὰ τούτου τοῦ τρόπου συνεχῶς παραιτεῖσθαι τὰ κατὰ τὰς πρὸς τοὺς συμβιοῦντας σχέσεις καθήκοντα, προβαλλόμενον τὰ περιεστῶτα πράγματα.",
+  "long": "From Alexander the Platonic, not frequently nor without necessity to say to any one, or to write in a letter, that I have no leisure; nor continually to excuse the neglect of duties required by our relation to those with whom we live, by alleging urgent occupations.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "πολλάκις",
+    "lemma": "πολλάκις",
+    "english": "frequently"
+   },
+   {
+    "n": 2,
+    "form": "ἀνάγκης",
+    "lemma": "ἀνάγκη",
+    "english": "necessity"
+   },
+   {
+    "n": 3,
+    "form": "λέγειν",
+    "lemma": "λέγω",
+    "english": "say"
+   },
+   {
+    "n": 4,
+    "form": "ἐπιστολῇ",
+    "lemma": "ἐπιστολή",
+    "english": "letter"
+   },
+   {
+    "n": 5,
+    "form": "γράφειν",
+    "lemma": "γράφω",
+    "english": "write"
+   },
+   {
+    "n": 6,
+    "form": "ἄσχολός",
+    "lemma": "ἄσχολος",
+    "english": "have no leisure"
+   },
+   {
+    "n": 8,
+    "form": "συνεχῶς",
+    "lemma": "συνεχής",
+    "english": "continually"
+   },
+   {
+    "n": 9,
+    "form": "παραιτεῖσθαι",
+    "lemma": "παραιτέομαι",
+    "english": "excuse the neglect"
+   },
+   {
+    "n": 10,
+    "form": "συμβιοῦντας",
+    "lemma": "συμβιόω",
+    "english": "those with whom we live"
+   },
+   {
+    "n": 11,
+    "form": "σχέσεις",
+    "lemma": "σχέσις",
+    "english": "relation"
+   },
+   {
+    "n": 12,
+    "form": "καθήκοντα",
+    "lemma": "καθήκω",
+    "english": "duties"
+   },
+   {
+    "n": 13,
+    "form": "προβαλλόμενον",
+    "lemma": "προβάλλω",
+    "english": "alleging"
+   },
+   {
+    "n": 14,
+    "form": "περιεστῶτα",
+    "lemma": "περιίστημι",
+    "english": "urgent"
+   },
+   {
+    "n": 15,
+    "form": "πράγματα",
+    "lemma": "πρᾶγμα",
+    "english": "occupations"
+   }
+  ]
+ },
+ "1.13": {
+  "greek": "Παρὰ Κατούλου τὸ μὴ ὀλιγώρως ἔχειν φίλου αἰτιωμένου τι, κἂν τύχῃ ἀλόγως αἰτιώμενος, ἀλλὰ πειρᾶσθαι καὶ ἀποκαθιστάναι ἐπὶ τὸ σύνηθες καὶ τὸ περὶ τῶν διδασκάλων ἐκθύμως εὔφημον, οἷα τὰ περὶ Δομιτίου καὶ Ἀθηνοδότου ἀπομνημονευόμενα καὶ τὸ περὶ τὰ τέκνα ἀληθινῶς ἀγαπητικόν.",
+  "long": "From Catulus[D] not to be indifferent when a friend finds fault, even if he should find fault without reason, but to try to restore him to his usual disposition; and to be ready to speak well of teachers, as it is reported of Domitius and Athenodotus; and to love my children truly.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ὀλιγώρως",
+    "lemma": "ὀλίγωρος",
+    "english": "indifferent"
+   },
+   {
+    "n": 3,
+    "form": "φίλου",
+    "lemma": "φίλος",
+    "english": "friend"
+   },
+   {
+    "n": 4,
+    "form": "αἰτιωμένου",
+    "lemma": "αἰτιάομαι",
+    "english": "finds fault"
+   },
+   {
+    "n": 6,
+    "form": "ἀλόγως",
+    "lemma": "ἄλογος",
+    "english": "without reason"
+   },
+   {
+    "n": 7,
+    "form": "πειρᾶσθαι",
+    "lemma": "πειράω",
+    "english": "try"
+   },
+   {
+    "n": 8,
+    "form": "ἀποκαθιστάναι",
+    "lemma": "ἀποκαθίστημι",
+    "english": "restore"
+   },
+   {
+    "n": 9,
+    "form": "σύνηθες",
+    "lemma": "συνήθης",
+    "english": "usual disposition"
+   },
+   {
+    "n": 10,
+    "form": "διδασκάλων",
+    "lemma": "διδάσκαλος",
+    "english": "teachers"
+   },
+   {
+    "n": 11,
+    "form": "ἐκθύμως",
+    "lemma": "ἔκθυμος",
+    "english": "ready"
+   },
+   {
+    "n": 12,
+    "form": "εὔφημον",
+    "lemma": "εὔφημος",
+    "english": "speak well"
+   },
+   {
+    "n": 13,
+    "form": "ἀπομνημονευόμενα",
+    "lemma": "ἀπομνημονεύω",
+    "english": "reported"
+   },
+   {
+    "n": 14,
+    "form": "τέκνα",
+    "lemma": "τέκνον",
+    "english": "children"
+   },
+   {
+    "n": 15,
+    "form": "ἀληθινῶς",
+    "lemma": "ἀληθινός",
+    "english": "truly"
+   },
+   {
+    "n": 16,
+    "form": "ἀγαπητικόν",
+    "lemma": "ἀγαπητικός",
+    "english": "love"
+   }
+  ]
+ },
+ "1.14": {
+  "greek": "Παρὰ τοῦ ἀδελφοῦ μου Σεουήρου τὸ φιλοίκειον καὶ φιλάληθες καὶ φιλοδίκαιον καὶ τὸ δι’ αὐτοῦ γνῶναι Θρασέαν, Ἑλβίδιον, Κάτωνα, Δίωνα, Βροῦτον, καὶ φαντασίαν λαβεῖν πολιτείας ἰσονόμου, κατ’ ἰσότητα καὶ ἰσηγορίαν διοικουμένης, καὶ βασιλείας τιμώσης πάντων μάλιστα τὴν ἐλευθερίαν τῶν ἀρχομένων· καὶ ἔτι παρὰ τοῦ αὐτοῦ τὸ ὁμαλὲς καὶ ὁμότονον ἐν τῇ τιμῇ τῆς καὶ τὸ εὐποιητικὸν καὶ τὸ εὐμετάδοτον ἐκτενῶς καὶ τὸ εὔελπι καὶ τὸ πιστευτικὸν περὶ τοῦ ὑπὸ τῶν φίλων φιλεῖσθαι καὶ τὸ ἀνεπίκρυπτον πρὸς τοὺς καταγνώσεως ὑπ’ αὐτοῦ τυγχάνοντας καὶ τὸ μὴ δεῖσθαι στοχασμοῦ τοὺς φίλους αὐτοῦ περὶ τοῦ τί θέλει ἢ τί οὐ θέλει, ἀλλὰ δῆλον εἶναι.",
+  "long": "From my brother[A] Severus, to love my kin, and to love truth, and to love justice; and through him I learned to know Thrasea, Helvidius, Cato, Dion, Brutus;[B] and from him I received the idea of a polity in which there is the same law for all, a polity administered with regard to equal rights and equal freedom of speech, and the idea of a kingly government which respects most of all the freedom of the governed; I learned from him also + consistency and undeviating steadiness in my regard for philosophy; and a disposition to do good, and to give to others readily, and to cherish good hopes, and to believe that I am loved by my friends; and in him I observed no concealment of his opinions with respect to those whom he condemned, and that his friends had no need to conjecture what he wished or did not wish, but it was quite plain.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἀδελφοῦ",
+    "lemma": "ἀδελφός",
+    "english": "brother"
+   },
+   {
+    "n": 2,
+    "form": "φιλοίκειον",
+    "lemma": "φιλοίκειος",
+    "english": "love my kin"
+   },
+   {
+    "n": 3,
+    "form": "φιλάληθες",
+    "lemma": "φιλαλήθης",
+    "english": "love truth"
+   },
+   {
+    "n": 4,
+    "form": "φιλοδίκαιον",
+    "lemma": "φιλοδίκαιος",
+    "english": "love justice"
+   },
+   {
+    "n": 5,
+    "form": "γνῶναι",
+    "lemma": "γιγνώσκω",
+    "english": "know"
+   },
+   {
+    "n": 6,
+    "form": "φαντασίαν",
+    "lemma": "φαντασία",
+    "english": "idea"
+   },
+   {
+    "n": 7,
+    "form": "λαβεῖν",
+    "lemma": "λαμβάνω",
+    "english": "received"
+   },
+   {
+    "n": 8,
+    "form": "πολιτείας",
+    "lemma": "πολιτεία",
+    "english": "polity"
+   },
+   {
+    "n": 9,
+    "form": "ἰσονόμου",
+    "lemma": "ἰσόνομος",
+    "english": "same law for all"
+   },
+   {
+    "n": 10,
+    "form": "ἰσότητα",
+    "lemma": "ἰσότης",
+    "english": "equal rights"
+   },
+   {
+    "n": 11,
+    "form": "ἰσηγορίαν",
+    "lemma": "ἰσηγορία",
+    "english": "equal freedom of speech"
+   },
+   {
+    "n": 12,
+    "form": "διοικουμένης",
+    "lemma": "διοικέω",
+    "english": "administered"
+   },
+   {
+    "n": 13,
+    "form": "βασιλείας",
+    "lemma": "βασιλεία",
+    "english": "kingly government"
+   },
+   {
+    "n": 14,
+    "form": "τιμώσης",
+    "lemma": "τιμάω",
+    "english": "respects"
+   },
+   {
+    "n": 15,
+    "form": "μάλιστα",
+    "lemma": "μάλιστα",
+    "english": "most of all"
+   },
+   {
+    "n": 16,
+    "form": "ἐλευθερίαν",
+    "lemma": "ἐλευθερία",
+    "english": "freedom"
+   },
+   {
+    "n": 17,
+    "form": "ἀρχομένων",
+    "lemma": "ἄρχω",
+    "english": "governed"
+   },
+   {
+    "n": 18,
+    "form": "ἔτι",
+    "lemma": "ἔτι",
+    "english": "also"
+   },
+   {
+    "n": 19,
+    "form": "ὁμαλὲς",
+    "lemma": "ὁμαλής",
+    "english": "consistency"
+   },
+   {
+    "n": 20,
+    "form": "ὁμότονον",
+    "lemma": "ὁμότονος",
+    "english": "undeviating steadiness"
+   },
+   {
+    "n": 21,
+    "form": "τιμῇ",
+    "lemma": "τιμή",
+    "english": "regard"
+   },
+   {
+    "n": 22,
+    "form": "εὐποιητικὸν",
+    "lemma": "εὐποιητικός",
+    "english": "do good"
+   },
+   {
+    "n": 23,
+    "form": "εὐμετάδοτον",
+    "lemma": "εὐμετάδοτος",
+    "english": "give to others"
+   },
+   {
+    "n": 24,
+    "form": "ἐκτενῶς",
+    "lemma": "ἐκτενής",
+    "english": "readily"
+   },
+   {
+    "n": 25,
+    "form": "εὔελπι",
+    "lemma": "εὔελπις",
+    "english": "cherish good hopes"
+   },
+   {
+    "n": 26,
+    "form": "πιστευτικὸν",
+    "lemma": "πιστευτικός",
+    "english": "believe"
+   },
+   {
+    "n": 27,
+    "form": "φίλων",
+    "lemma": "φίλος",
+    "english": "friends"
+   },
+   {
+    "n": 28,
+    "form": "φιλεῖσθαι",
+    "lemma": "φιλέω",
+    "english": "loved"
+   },
+   {
+    "n": 29,
+    "form": "ἀνεπίκρυπτον",
+    "lemma": "ἀνεπίκρυπτος",
+    "english": "no concealment"
+   },
+   {
+    "n": 30,
+    "form": "καταγνώσεως",
+    "lemma": "κατάγνωσις",
+    "english": "condemned"
+   },
+   {
+    "n": 32,
+    "form": "δεῖσθαι",
+    "lemma": "δέω",
+    "english": "need"
+   },
+   {
+    "n": 33,
+    "form": "στοχασμοῦ",
+    "lemma": "στοχασμός",
+    "english": "conjecture"
+   },
+   {
+    "n": 34,
+    "form": "θέλει",
+    "lemma": "ἐθέλω",
+    "english": "wished"
+   },
+   {
+    "n": 35,
+    "form": "δῆλον",
+    "lemma": "δῆλος",
+    "english": "plain"
+   }
+  ]
+ },
+ "1.15": {
+  "greek": "Παρὰ Μαξίμου τὸ κρατεῖν ἑαυτοῦ καὶ κατὰ μηδὲν περίφορον εἶναι καὶ τὸ εὔθυμον ἔν τε ταῖς ἄλλαις περιστάσεσι καὶ ἐν ταῖς νόσοις καὶ τὸ εὔκρατον τοῦ ἤθους καὶ μειλίχιον καὶ γεραρόν καὶ τὸ οὐ σχετλίως κατεργαστικὸν τῶν προκειμένων· καὶ τὸ πάντας αὐτῷ πιστεύειν περὶ ὧν λέγοι ὅτι οὕτως φρονεῖ, καὶ περὶ ὧν πράττοι ὅτι οὐ κακῶς πράττει καὶ τὸ ἀθαύμαστον καὶ ἀνέκπληκτον καὶ μηδαμοῦ ἐπειγόμενον ἢ ὀκνοῦν ἢ ἀμηχανοῦν ἢ κατηφὲς ἢ προσσεσηρός, ἢ πάλιν θυμούμενον ἢ ὑφορώμενον· καὶ τὸ εὐεργετικὸν καὶ τὸ συγγνωμονικὸν καὶ τὸ ἀψευδές καὶ τὸ ἀδιαστρόφου μᾶλλον ἢ διορθουμένου φαντασίαν παρέχειν καὶ ὅτι οὔτε ᾠήθη ἄν ποτέ τις ὑπερορᾶσθαι ὑπ’ αὐτοῦ οὔτε ὑπέμεινεν ἂν κρείττονα αὐτοῦ αὑτὸν ὑπολαβεῖν καὶ τὸ εὐχαριεντίζεσθαι.",
+  "long": "From Maximus[A] I learned self-government, and not to be led aside by anything; and cheerfulness in all circumstances, as well as in illness; and a just admixture in the moral character of sweetness and dignity, and to do what was set before me without complaining. I observed that everybody believed that he thought as he spoke, and that in all that he did he never had any bad intention; and he never showed amazement and surprise, and was never in a hurry, and never put off doing a thing, nor was perplexed nor dejected, nor did he ever laugh to disguise his vexation, nor, on the other hand, was he ever passionate or suspicious. He was accustomed to do acts of beneficence, and was ready to forgive, and was free from all falsehood; and he presented the appearance of a man who could not be diverted from right, rather than of a man who had been improved. I observed, too, that no man could ever think that he was despised by Maximus, or ever venture to think himself a better man. He had also the art of being humorous in an agreeable way.+",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "κρατεῖν",
+    "lemma": "κρατέω",
+    "english": "self-government"
+   },
+   {
+    "n": 2,
+    "form": "περίφορον",
+    "lemma": "περίφορος",
+    "english": "led aside"
+   },
+   {
+    "n": 3,
+    "form": "εὔθυμον",
+    "lemma": "εὔθυμος",
+    "english": "cheerfulness"
+   },
+   {
+    "n": 4,
+    "form": "περιστάσεσι",
+    "lemma": "περίστασις",
+    "english": "circumstances"
+   },
+   {
+    "n": 5,
+    "form": "νόσοις",
+    "lemma": "νόσος",
+    "english": "illness"
+   },
+   {
+    "n": 6,
+    "form": "εὔκρατον",
+    "lemma": "εὔκρατος",
+    "english": "just admixture"
+   },
+   {
+    "n": 7,
+    "form": "ἤθους",
+    "lemma": "ἦθος",
+    "english": "moral character"
+   },
+   {
+    "n": 8,
+    "form": "μειλίχιον",
+    "lemma": "μειλίχιος",
+    "english": "sweetness"
+   },
+   {
+    "n": 9,
+    "form": "γεραρόν",
+    "lemma": "γεραρός",
+    "english": "dignity"
+   },
+   {
+    "n": 10,
+    "form": "σχετλίως",
+    "lemma": "σχέτλιος",
+    "english": "complaining"
+   },
+   {
+    "n": 11,
+    "form": "κατεργαστικὸν",
+    "lemma": "κατεργαστικός",
+    "english": "do"
+   },
+   {
+    "n": 12,
+    "form": "προκειμένων",
+    "lemma": "πρόκειμαι",
+    "english": "set before me"
+   },
+   {
+    "n": 13,
+    "form": "πιστεύειν",
+    "lemma": "πιστεύω",
+    "english": "believed"
+   },
+   {
+    "n": 14,
+    "form": "λέγοι",
+    "lemma": "λέγω",
+    "english": "spoke"
+   },
+   {
+    "n": 15,
+    "form": "φρονεῖ",
+    "lemma": "φρονέω",
+    "english": "thought"
+   },
+   {
+    "n": 16,
+    "form": "πράττοι",
+    "lemma": "πράσσω",
+    "english": "did"
+   },
+   {
+    "n": 17,
+    "form": "κακῶς",
+    "lemma": "κακός",
+    "english": "bad"
+   },
+   {
+    "n": 18,
+    "form": "ἀθαύμαστον",
+    "lemma": "ἀθαύμαστος",
+    "english": "never showed amazement"
+   },
+   {
+    "n": 19,
+    "form": "ἀνέκπληκτον",
+    "lemma": "ἀνέκπληκτος",
+    "english": "surprise"
+   },
+   {
+    "n": 20,
+    "form": "μηδαμοῦ",
+    "lemma": "μηδαμοῦ",
+    "english": "never"
+   },
+   {
+    "n": 21,
+    "form": "ἐπειγόμενον",
+    "lemma": "ἐπείγω",
+    "english": "in a hurry"
+   },
+   {
+    "n": 22,
+    "form": "ὀκνοῦν",
+    "lemma": "ὀκνέω",
+    "english": "put off doing a thing"
+   },
+   {
+    "n": 23,
+    "form": "ἀμηχανοῦν",
+    "lemma": "ἀμηχανάω",
+    "english": "perplexed"
+   },
+   {
+    "n": 24,
+    "form": "κατηφὲς",
+    "lemma": "κατηφής",
+    "english": "dejected"
+   },
+   {
+    "n": 25,
+    "form": "προσσεσηρός",
+    "lemma": "προσαίρω",
+    "english": "laugh to disguise his vexation"
+   },
+   {
+    "n": 26,
+    "form": "πάλιν",
+    "lemma": "πάλιν",
+    "english": "on the other hand"
+   },
+   {
+    "n": 27,
+    "form": "θυμούμενον",
+    "lemma": "θυμόω",
+    "english": "passionate"
+   },
+   {
+    "n": 28,
+    "form": "ὑφορώμενον",
+    "lemma": "ὑφοράω",
+    "english": "suspicious"
+   },
+   {
+    "n": 29,
+    "form": "εὐεργετικὸν",
+    "lemma": "εὐεργετικός",
+    "english": "acts of beneficence"
+   },
+   {
+    "n": 30,
+    "form": "συγγνωμονικὸν",
+    "lemma": "συγγνωμονικός",
+    "english": "ready to forgive"
+   },
+   {
+    "n": 31,
+    "form": "ἀψευδές",
+    "lemma": "ἀψευδής",
+    "english": "free from all falsehood"
+   },
+   {
+    "n": 32,
+    "form": "ἀδιαστρόφου",
+    "lemma": "ἀδιάστροφος",
+    "english": "could not be diverted from right"
+   },
+   {
+    "n": 33,
+    "form": "μᾶλλον",
+    "lemma": "μᾶλλον",
+    "english": "rather than"
+   },
+   {
+    "n": 34,
+    "form": "διορθουμένου",
+    "lemma": "διορθόω",
+    "english": "improved"
+   },
+   {
+    "n": 35,
+    "form": "φαντασίαν",
+    "lemma": "φαντασία",
+    "english": "appearance"
+   },
+   {
+    "n": 36,
+    "form": "παρέχειν",
+    "lemma": "παρέχω",
+    "english": "presented"
+   },
+   {
+    "n": 37,
+    "form": "ᾠήθη",
+    "lemma": "οἴομαι",
+    "english": "think"
+   },
+   {
+    "n": 38,
+    "form": "ποτέ",
+    "lemma": "ποτέ",
+    "english": "ever"
+   },
+   {
+    "n": 39,
+    "form": "ὑπερορᾶσθαι",
+    "lemma": "ὑπεροράω",
+    "english": "despised"
+   },
+   {
+    "n": 40,
+    "form": "ὑπέμεινεν",
+    "lemma": "ὑπομένω",
+    "english": "venture"
+   },
+   {
+    "n": 41,
+    "form": "κρείττονα",
+    "lemma": "κρείσσων",
+    "english": "better"
+   },
+   {
+    "n": 42,
+    "form": "ὑπολαβεῖν",
+    "lemma": "ὑπολαμβάνω",
+    "english": "think"
+   },
+   {
+    "n": 43,
+    "form": "εὐχαριεντίζεσθαι",
+    "lemma": "εὐχαριεντίζω",
+    "english": "being humorous in an agreeable way"
+   }
+  ]
+ },
+ "1.16": {
+  "greek": "Παρὰ τοῦ πατρὸς τὸ ἥμερον καὶ μενετικὸν ἀσαλεύτως ἐπὶ τῶν ἐξητασμένως κριθέντων καὶ τὸ ἀκενόδοξον περὶ τὰς δοκούσας τιμάς καὶ τὸ φιλόπονον καὶ ἐνδελεχές καὶ τὸ ἀκουστικὸν τῶν ἐχόντων τι κοινωφελὲς εἰσφέρειν καὶ τὸ ἀπαρατρέπτως τοῦ κατ’ ἀξίαν ἀπονεμητικὸν ἑκάστῳ καὶ τὸ ἔμπειρον ποῦ μὲν χρεία ἐντάσεως, ποῦ δὲ ἀνέσεως· καὶ τὸ παῦσαι τὰ περὶ τοὺς ἔρωτας τῶν μειρακίων καὶ ἡ κοινονοημοσύνη καὶ τὸ ἐφεῖσθαι τοῖς φίλοις μήτε συνδειπνεῖν αὐτῷ πάντως μήτε συναποδημεῖν ἐπάναγκες, ἀεὶ δὲ ὅμοιον αὐτὸν καταλαμβάνεσθαι ὑπὸ τῶν διὰ χρείας τινὰς ἀπολειφθέντων καὶ τὸ ζητητικὸν ἀκριβῶς ἐν τοῖς συμβουλίοις καὶ ἐπίμονον, ἀλλ’ οὐ τὸ προαπέστη τῆς ἐρεύνης, ἀρκεσθεὶς ταῖς προχείροις φαντασίαις καὶ τὸ διατηρητικὸν τῶν φίλων καὶ μηδαμοῦ ἁψίκορον μηδὲ ἐπιμανές καὶ τὸ αὔταρκες ἐν παντὶ καὶ τὸ φαιδρόν· καὶ τὸ πόρρωθεν προνοητικὸν καὶ τῶν ἐλαχίστων προδιοικητικὸν ἀτραγῴδως καὶ τὸ τὰς ἐπιβοήσεις καὶ πᾶσαν κολακείαν ἐπ’ αὐτοῦ συσταλῆναν καὶ τὸ φυλακτικὸν ἀεὶ τῶν ἀναγκαίων τῇ ἀρχῇ καὶ ταμιευτικὸν τῆς χορηγίας καὶ ὑπομενετικὸν τῆς ἐπὶ τῶν τοιούτων τινῶν καταιτιάσεως καὶ τὸ μήτε περὶ θεοὺς δεισίδαιμον μήτε περὶ ἀνθρώπους δημοκοπικὸν ἢ ἀρεσκευτικὸν ἢ ὀχλοχαρές, ἀλλὰ νῆφον ἐν πᾶσι καὶ βέβαιον καὶ μηδαμοῦ ἀπειρόκαλον μηδὲ καινοτόμον· καὶ τὸ τοῖς εἰς εὐμάρειαν βίου φέρουσί τι, ὧν ἡ τύχη παρεῖχε δαψίλειαν, χρηστικὸν ἀτύφως ἅμα καὶ ἀπροφασίστως, ὥστε παρόντων μὲν ἀνεπιτηδεύτως ἅπτεσθαι, ἀπόντων δὲ μὴ δεῖσθαι καὶ τὸ μηδὲ ἄν τινα εἰπεῖν μήτε ὅτι σοφιστὴς μήτε ὅτι οὐερνάκλος μήτε ὅτι σχολαστικός, ἀλλ’ ὅτι ἀνὴρ πέπειρος, τέλειος, ἀκολάκευτος, προεστάναι δυνάμενος καὶ τῶν ἑαυτοῦ καὶ ἄλλων. πρὸς τούτοις δὲ καὶ τὸ τιμητικὸν τῶν ἀληθῶς φιλοσοφούντων, τοῖς δὲ ἄλλοις οὐκ ἐξονειδιστικὸν οὐδὲ μὴν εὐπαράγωγον ὑπ’ αὐτῶν ἔτι δὲ τὸ εὐόμιλον καὶ εὔχαρι οὐ κατακόρως καὶ τὸ τοῦ ἰδίου σώματος ἐπιμελητικὸν ἐμμέτρως, οὔτε ὡς ἄν τις φιλόζωος οὔτε πρὸς καλλωπισμὸν οὔτε μὴν ὀλιγώρως, ἀλλ’ ὥστε διὰ τὴν ἰδίαν προσοχὴν εἰς ὀλίγιστα ἰατρικῆς χρῄζειν ἢ φαρμάκων καὶ ἐπιθεμάτων ἐκτός· μάλιστα δὲ τὸ παραχωρητικὸν ἀβασκάνως τοῖς δύναμίν τινα κεκτημένοις, οἷον τὴν φραστικὴν ἢ τὴν ἐξ ἱστορίας νόμων ἢ ἐθῶν ἢ ἄλλων τινῶν πραγμάτων, καὶ συσπουδαστικὸν αὐτοῖς, ἵνα ἕκαστοι κατὰ τὰ ἴδια προτερήματα εὐδοκιμῶσι πάντα δὲ κατὰ τὰ πάτρια πράσσων, οὐδὲ αὐτὸ τοῦτο ἐπιτηδεύων φαίνεσθαι, τὸ τὰ πάτρια φυλάσσειν. ἔτι δὲ τὸ μὴ εὐμετακίνητον καὶ ῥιπταστικόν, ἀλλὰ καὶ τόποις καὶ πράγμασι τοῖς αὐτοῖς ἐνδιατριπτικόν καὶ τὸ μετὰ τοὺς παροξυσμοὺς τῆς κεφαλαλγίας νεαρὸν εὐθὺς καὶ ἀκμαῖον πρὸς τὰ συνήθη ἔργα καὶ τὸ μὴ εἶναι αὐτῷ πολλὰ τὰ ἀπόρρητα, ἀλλ’ ὀλίγιστα καὶ σπανιώτατα καὶ ταῦτα ὑπὲρ τῶν κοινῶν μόνων καὶ τὸ ἔμφρον καὶ μεμετρημένον ἔν τε θεωριῶν ἐπιτελέσει καὶ ἔργων κατασκευαῖς καὶ διανομαῖς καὶ τοῖς τοιούτοις, ὅ ἐστιν ἀνθρώπου πρὸς αὐτὸ τὸ δέον πραχθῆναι δεδορκότος, οὐ πρὸς τὴν ἐπὶ τοῖς πραχθεῖσιν εὐδοξίαν. οὐκ ἀωρὶ λούστης, οὐχὶ φιλοικοδόμος, οὐ περὶ τὰς ἐδωδὰς ἐπινοητής, οὐ περὶ ἐσθήτων ὑφὰς καὶ χρόας, οὐ περὶ σωμάτων ὥρας ἡ ἀπὸ Λωρίου στολὴ ἀνάγουσα ἀπὸ τῆς κάτω ἐπαύλεως χιτὼν ἐν Λανουβίῳ τὰ πολλά τῷ φελώνῃ ἐν Τούσκλοις παραιτουμένῳ ὡς ἐχρήσατο καὶ πᾶς ὁ τοιοῦτος τρόπος. οὐδὲν ἀπηνὲς οὐδὲ μὴν ἀδυσώπητον οὐδὲ λάβρον οὐδὲ ὥστ’ ἄν τινα εἰπεῖν ποτε ἕως ἱδρῶτος ἀλλὰ πάντα διειλημμένα λελογίσθαι ὡς ἐπὶ σχολῆς, ἀταράχως, τεταγμένως, ἐρρωμένως, συμφώνως ἑαυτοῖς ἐφαρμόσειε δ’ ἂν αὐτῷ τὸ περὶ τοῦ Σωκράτους μνημονευόμενον, ὅτι καὶ ἀπέχεσθαι καὶ ἀπολαύειν ἐδύνατο τούτων, ὧν οἱ πολλοὶ πρός τε τὰς ἀποχὰς ἀσθενῶς καὶ πρὸς τὰς ἀπολαύσεις ἐνδοτικῶς ἔχουσι. τὸ δὲ ἰσχύειν καὶ ἐγκαρτερεῖν καὶ ἐννήφειν ἑκατέρῳ ἀνδρός ἐστιν ἄρτιον καὶ ἀήττητον ψυχὴν ἔχοντος, οἷον ἐν τῇ νόσῳ τῇ Μαξίμου.",
+  "long": "In my father[A] I observed mildness of temper, and unchangeable resolution in the things which he had determined after due deliberation; and no vain-glory in those things which men call honors; and a love of labor and perseverance; and a readiness to listen to those who had anything to propose for the common weal; and undeviating firmness in giving to every man according to his deserts; and a knowledge derived from experience of the occasions for vigorous action and for remission. And I observed that he had overcome all passion for boys; and he considered himself no more than any other citizen;[B] and he released his friends from all obligation to sup with him or to attend him of necessity when he went abroad, and those who had failed to accompany him, by reason of any urgent circumstances, always found him the same. I observed too his habit of careful inquiry in all matters of deliberation, and his persistency, and that he never stopped his investigation through being satisfied with appearances which first present themselves; and that his disposition was to keep his friends, and not to be soon tired of them, nor yet to be extravagant in his affection; and to be satisfied on all occasions, and cheerful; and to foresee things a long way off, and to provide for the smallest without display; and to check immediately popular applause and all flattery; and to be ever watchful over the things which were necessary for the administration of the empire, and to be a good manager of the expenditure, and patiently to endure the blame which he got for such conduct; and he was neither superstitious with respect to the gods, nor did he court men by gifts or by trying to please them, or by flattering the populace; but he showed sobriety in all things, and firmness, and never any mean thoughts or action, nor love of novelty. And the things which conduce in any way to the commodity of life, and of which fortune gives an abundant supply, he used without arrogance and without excusing himself; so that when he had them, he enjoyed them without affectation, and when he had them not, he did not want them. No one could ever say of him that he was either a sophist or a [home-bred] flippant slave or a pedant; but every one acknowledged him to be a man ripe, perfect, above flattery, able to manage his own and other men's affairs. Besides this, he honored those who were true philosophers, and he did not reproach those who pretended to be philosophers, nor yet was he easily led by them. He was also easy in conversation, and he made himself agreeable without any offensive affectation. He took a reasonable care of his body's health, not as one who was greatly attached to life, nor out of regard to personal appearance, nor yet in a careless way, but so that through his own attention he very seldom stood in need of the physician's art or of medicine or external applications. He was most ready to give without envy to those who possessed any particular faculty, such as that of eloquence or knowledge of the law or of morals, or of anything else; and he gave them his help, that each might enjoy reputation according to his deserts; and he always acted conformably to the institutions of his country, without showing any affectation of doing so. Further, he was not fond of change nor unsteady, but he loved to stay in the same places, and to employ himself about the same things; and after his paroxysms of headache he came immediately fresh and vigorous to his usual occupations. His secrets were not many, but very few and very rare, and these only about public matters; and he showed prudence and economy in the exhibition of the public spectacles and the construction of public buildings, his donations to the people, and in such things, for he was a man who looked to what ought to be done, not to the reputation which is got by a man's acts. He did not take the bath at unseasonable hours; he was not fond of building houses, nor curious about what he ate, nor about the texture and color of his clothes, nor about the beauty of his slaves.[C] His dress came from Lorium, his villa on the coast, and from Lanuvium generally.[D] We know how he behaved to the toll-collector at Tusculum who asked his pardon; and such was all his behavior. There was in him nothing harsh, nor implacable, nor violent, nor, as one may say, anything carried to the sweating point; but he examined all things severally, as if he had abundance of time, and without confusion, in an orderly way, vigorously and consistently. And that might be applied to him which is recorded of Socrates,[E] that he was able both to abstain from, and to enjoy, those things which many are too weak to abstain from, and cannot enjoy without excess. But to be strong enough both to bear the one and to be sober in the other is the mark of a man who has a perfect and invincible soul, such as he showed in the illness of Maximus.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "πατρὸς",
+    "lemma": "πατήρ",
+    "english": "father"
+   },
+   {
+    "n": 2,
+    "form": "ἥμερον",
+    "lemma": "ἥμερος",
+    "english": "mildness"
+   },
+   {
+    "n": 3,
+    "form": "μενετικὸν",
+    "lemma": "μενετικός",
+    "english": "resolution"
+   },
+   {
+    "n": 4,
+    "form": "ἀσαλεύτως",
+    "lemma": "ἀσάλευτος",
+    "english": "unchangeable"
+   },
+   {
+    "n": 5,
+    "form": "ἐξητασμένως",
+    "lemma": "ἐξητασμένως",
+    "english": "after due deliberation"
+   },
+   {
+    "n": 6,
+    "form": "κριθέντων",
+    "lemma": "κρίνω",
+    "english": "determined"
+   },
+   {
+    "n": 7,
+    "form": "ἀκενόδοξον",
+    "lemma": "ἀκενόδοξος",
+    "english": "no vain-glory"
+   },
+   {
+    "n": 8,
+    "form": "δοκούσας",
+    "lemma": "δοκέω",
+    "english": "which men call"
+   },
+   {
+    "n": 9,
+    "form": "τιμάς",
+    "lemma": "τιμή",
+    "english": "honors"
+   },
+   {
+    "n": 10,
+    "form": "φιλόπονον",
+    "lemma": "φιλόπονος",
+    "english": "love of labor"
+   },
+   {
+    "n": 11,
+    "form": "ἐνδελεχές",
+    "lemma": "ἐνδελεχής",
+    "english": "perseverance"
+   },
+   {
+    "n": 12,
+    "form": "ἀκουστικὸν",
+    "lemma": "ἀκουστικός",
+    "english": "readiness to listen"
+   },
+   {
+    "n": 13,
+    "form": "ἐχόντων",
+    "lemma": "ἔχω",
+    "english": "had"
+   },
+   {
+    "n": 14,
+    "form": "κοινωφελὲς",
+    "lemma": "κοινωφελής",
+    "english": "common weal"
+   },
+   {
+    "n": 15,
+    "form": "εἰσφέρειν",
+    "lemma": "εἰσφέρω",
+    "english": "propose"
+   },
+   {
+    "n": 16,
+    "form": "ἀπαρατρέπτως",
+    "lemma": "ἀπαράτρεπτος",
+    "english": "undeviating"
+   },
+   {
+    "n": 17,
+    "form": "ἀξίαν",
+    "lemma": "ἀξία",
+    "english": "deserts"
+   },
+   {
+    "n": 18,
+    "form": "ἀπονεμητικὸν",
+    "lemma": "ἀπονεμητικός",
+    "english": "giving"
+   },
+   {
+    "n": 19,
+    "form": "ἔμπειρον",
+    "lemma": "ἔμπειρος",
+    "english": "knowledge derived from experience"
+   },
+   {
+    "n": 21,
+    "form": "χρεία",
+    "lemma": "χρεία",
+    "english": "occasions"
+   },
+   {
+    "n": 22,
+    "form": "ἐντάσεως",
+    "lemma": "ἔντασις",
+    "english": "vigorous action"
+   },
+   {
+    "n": 23,
+    "form": "ἀνέσεως",
+    "lemma": "ἄνεσις",
+    "english": "remission"
+   },
+   {
+    "n": 24,
+    "form": "παῦσαι",
+    "lemma": "παύω",
+    "english": "overcome"
+   },
+   {
+    "n": 25,
+    "form": "ἔρωτας",
+    "lemma": "ἔρως",
+    "english": "passion"
+   },
+   {
+    "n": 26,
+    "form": "μειρακίων",
+    "lemma": "μειράκιον",
+    "english": "boys"
+   },
+   {
+    "n": 28,
+    "form": "ἐφεῖσθαι",
+    "lemma": "ἐφίημι",
+    "english": "released"
+   },
+   {
+    "n": 29,
+    "form": "φίλοις",
+    "lemma": "φίλος",
+    "english": "friends"
+   },
+   {
+    "n": 30,
+    "form": "συνδειπνεῖν",
+    "lemma": "συνδειπνέω",
+    "english": "sup with him"
+   },
+   {
+    "n": 32,
+    "form": "συναποδημεῖν",
+    "lemma": "συναποδημέω",
+    "english": "attend him"
+   },
+   {
+    "n": 33,
+    "form": "ἐπάναγκες",
+    "lemma": "ἐπανάγκης",
+    "english": "of necessity"
+   },
+   {
+    "n": 34,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί",
+    "english": "always"
+   },
+   {
+    "n": 35,
+    "form": "ὅμοιον",
+    "lemma": "ὅμοιος",
+    "english": "the same"
+   },
+   {
+    "n": 36,
+    "form": "καταλαμβάνεσθαι",
+    "lemma": "καταλαμβάνω",
+    "english": "found"
+   },
+   {
+    "n": 37,
+    "form": "ἀπολειφθέντων",
+    "lemma": "ἀπολιμπάνω",
+    "english": "failed to accompany him"
+   },
+   {
+    "n": 38,
+    "form": "ζητητικὸν",
+    "lemma": "ζητητικός",
+    "english": "inquiry"
+   },
+   {
+    "n": 39,
+    "form": "ἀκριβῶς",
+    "lemma": "ἀκριβής",
+    "english": "careful"
+   },
+   {
+    "n": 40,
+    "form": "συμβουλίοις",
+    "lemma": "συμβούλιον",
+    "english": "matters of deliberation"
+   },
+   {
+    "n": 41,
+    "form": "ἐπίμονον",
+    "lemma": "ἐπίμονος",
+    "english": "persistency"
+   },
+   {
+    "n": 42,
+    "form": "προαπέστη",
+    "lemma": "προαφίσταμαι",
+    "english": "stopped"
+   },
+   {
+    "n": 43,
+    "form": "ἐρεύνης",
+    "lemma": "ἔρευνα",
+    "english": "investigation"
+   },
+   {
+    "n": 44,
+    "form": "ἀρκεσθεὶς",
+    "lemma": "ἀρκέω",
+    "english": "satisfied"
+   },
+   {
+    "n": 45,
+    "form": "προχείροις",
+    "lemma": "πρόχειρος",
+    "english": "first present themselves"
+   },
+   {
+    "n": 46,
+    "form": "φαντασίαις",
+    "lemma": "φαντασία",
+    "english": "appearances"
+   },
+   {
+    "n": 47,
+    "form": "διατηρητικὸν",
+    "lemma": "διατηρητικός",
+    "english": "keep"
+   },
+   {
+    "n": 49,
+    "form": "ἁψίκορον",
+    "lemma": "ἁψίκορος",
+    "english": "soon tired of them"
+   },
+   {
+    "n": 50,
+    "form": "ἐπιμανές",
+    "lemma": "ἐπιμανής",
+    "english": "extravagant in his affection"
+   },
+   {
+    "n": 51,
+    "form": "αὔταρκες",
+    "lemma": "αὐτάρκης",
+    "english": "satisfied"
+   },
+   {
+    "n": 52,
+    "form": "φαιδρόν",
+    "lemma": "φαιδρός",
+    "english": "cheerful"
+   },
+   {
+    "n": 53,
+    "form": "πόρρωθεν",
+    "lemma": "πρόσωθεν",
+    "english": "a long way off"
+   },
+   {
+    "n": 54,
+    "form": "προνοητικὸν",
+    "lemma": "προνοητικός",
+    "english": "foresee"
+   },
+   {
+    "n": 55,
+    "form": "ἐλαχίστων",
+    "lemma": "ἐλάχιστος",
+    "english": "smallest"
+   },
+   {
+    "n": 56,
+    "form": "προδιοικητικὸν",
+    "lemma": "προδιοικητικός",
+    "english": "provide for"
+   },
+   {
+    "n": 57,
+    "form": "ἀτραγῴδως",
+    "lemma": "ἀτράγῳδος",
+    "english": "without display"
+   },
+   {
+    "n": 58,
+    "form": "ἐπιβοήσεις",
+    "lemma": "ἐπιβόησις",
+    "english": "popular applause"
+   },
+   {
+    "n": 59,
+    "form": "κολακείαν",
+    "lemma": "κολακεία",
+    "english": "flattery"
+   },
+   {
+    "n": 60,
+    "form": "συσταλῆναν",
+    "lemma": "συσταλήνω",
+    "english": "check"
+   },
+   {
+    "n": 61,
+    "form": "φυλακτικὸν",
+    "lemma": "φυλακτικός",
+    "english": "watchful"
+   },
+   {
+    "n": 62,
+    "form": "ἀναγκαίων",
+    "lemma": "ἀναγκαῖος",
+    "english": "necessary"
+   },
+   {
+    "n": 63,
+    "form": "ἀρχῇ",
+    "lemma": "ἀρχή",
+    "english": "administration of the empire"
+   },
+   {
+    "n": 64,
+    "form": "ταμιευτικὸν",
+    "lemma": "ταμιευτικός",
+    "english": "good manager"
+   },
+   {
+    "n": 65,
+    "form": "χορηγίας",
+    "lemma": "χορηγία",
+    "english": "expenditure"
+   },
+   {
+    "n": 66,
+    "form": "ὑπομενετικὸν",
+    "lemma": "ὑπομενετικός",
+    "english": "patiently to endure"
+   },
+   {
+    "n": 67,
+    "form": "καταιτιάσεως",
+    "lemma": "καταιτίασις",
+    "english": "blame"
+   },
+   {
+    "n": 68,
+    "form": "θεοὺς",
+    "lemma": "θεός",
+    "english": "gods"
+   },
+   {
+    "n": 69,
+    "form": "δεισίδαιμον",
+    "lemma": "δεισιδαίμων",
+    "english": "superstitious"
+   },
+   {
+    "n": 70,
+    "form": "ἀνθρώπους",
+    "lemma": "ἄνθρωπος",
+    "english": "men"
+   },
+   {
+    "n": 71,
+    "form": "δημοκοπικὸν",
+    "lemma": "δημοκοπικός",
+    "english": "court"
+   },
+   {
+    "n": 72,
+    "form": "ἀρεσκευτικὸν",
+    "lemma": "ἀρεσκευτικός",
+    "english": "trying to please"
+   },
+   {
+    "n": 73,
+    "form": "ὀχλοχαρές",
+    "lemma": "ὀχλοχαρής",
+    "english": "flattering the populace"
+   },
+   {
+    "n": 74,
+    "form": "νῆφον",
+    "lemma": "νήφων",
+    "english": "sobriety"
+   },
+   {
+    "n": 75,
+    "form": "βέβαιον",
+    "lemma": "βέβαιος",
+    "english": "firmness"
+   },
+   {
+    "n": 76,
+    "form": "ἀπειρόκαλον",
+    "lemma": "ἀπειρόκαλος",
+    "english": "mean thoughts or action"
+   },
+   {
+    "n": 77,
+    "form": "καινοτόμον",
+    "lemma": "καινοτόμος",
+    "english": "love of novelty"
+   },
+   {
+    "n": 78,
+    "form": "εὐμάρειαν",
+    "lemma": "εὐμάρεια",
+    "english": "commodity"
+   },
+   {
+    "n": 79,
+    "form": "βίου",
+    "lemma": "βίος",
+    "english": "life"
+   },
+   {
+    "n": 80,
+    "form": "φέρουσί",
+    "lemma": "φέρω",
+    "english": "conduce"
+   },
+   {
+    "n": 81,
+    "form": "τύχη",
+    "lemma": "τύχη",
+    "english": "fortune"
+   },
+   {
+    "n": 82,
+    "form": "παρεῖχε",
+    "lemma": "παρέχω",
+    "english": "gives"
+   },
+   {
+    "n": 83,
+    "form": "δαψίλειαν",
+    "lemma": "δαψίλεια",
+    "english": "abundant supply"
+   },
+   {
+    "n": 84,
+    "form": "χρηστικὸν",
+    "lemma": "χρηστικός",
+    "english": "used"
+   },
+   {
+    "n": 85,
+    "form": "ἀτύφως",
+    "lemma": "ἄτυφος",
+    "english": "without arrogance"
+   },
+   {
+    "n": 87,
+    "form": "ἀπροφασίστως",
+    "lemma": "ἀπροφάσιστος",
+    "english": "without excusing himself"
+   },
+   {
+    "n": 88,
+    "form": "παρόντων",
+    "lemma": "πάρειμι",
+    "english": "when he had them"
+   },
+   {
+    "n": 89,
+    "form": "ἀνεπιτηδεύτως",
+    "lemma": "ἀνεπιτήδευτος",
+    "english": "without affectation"
+   },
+   {
+    "n": 90,
+    "form": "ἅπτεσθαι",
+    "lemma": "ἅπτω",
+    "english": "enjoyed"
+   },
+   {
+    "n": 91,
+    "form": "ἀπόντων",
+    "lemma": "ἄπειμι",
+    "english": "had them not"
+   },
+   {
+    "n": 92,
+    "form": "δεῖσθαι",
+    "lemma": "δέω",
+    "english": "want"
+   },
+   {
+    "n": 93,
+    "form": "εἰπεῖν",
+    "lemma": "εἶπον",
+    "english": "say"
+   },
+   {
+    "n": 94,
+    "form": "σοφιστὴς",
+    "lemma": "σοφιστής",
+    "english": "sophist"
+   },
+   {
+    "n": 95,
+    "form": "οὐερνάκλος",
+    "lemma": "οὐερνάκλος",
+    "english": "flippant slave"
+   },
+   {
+    "n": 96,
+    "form": "σχολαστικός",
+    "lemma": "σχολαστικός",
+    "english": "pedant"
+   },
+   {
+    "n": 97,
+    "form": "ἀνὴρ",
+    "lemma": "ἀνήρ",
+    "english": "man"
+   },
+   {
+    "n": 98,
+    "form": "πέπειρος",
+    "lemma": "πέπειρος",
+    "english": "ripe"
+   },
+   {
+    "n": 99,
+    "form": "τέλειος",
+    "lemma": "τέλειος",
+    "english": "perfect"
+   },
+   {
+    "n": 100,
+    "form": "ἀκολάκευτος",
+    "lemma": "ἀκολάκευτος",
+    "english": "above flattery"
+   },
+   {
+    "n": 101,
+    "form": "προεστάναι",
+    "lemma": "προΐστημι",
+    "english": "manage"
+   },
+   {
+    "n": 102,
+    "form": "δυνάμενος",
+    "lemma": "δύναμαι",
+    "english": "able"
+   },
+   {
+    "n": 103,
+    "form": "τιμητικὸν",
+    "lemma": "τιμητικός",
+    "english": "honored"
+   },
+   {
+    "n": 104,
+    "form": "ἀληθῶς",
+    "lemma": "ἀληθής",
+    "english": "true"
+   },
+   {
+    "n": 105,
+    "form": "φιλοσοφούντων",
+    "lemma": "φιλοσοφέω",
+    "english": "philosophers"
+   },
+   {
+    "n": 106,
+    "form": "ἐξονειδιστικὸν",
+    "lemma": "ἐξονειδιστικός",
+    "english": "reproach"
+   },
+   {
+    "n": 107,
+    "form": "εὐπαράγωγον",
+    "lemma": "εὐπαράγωγος",
+    "english": "easily led"
+   },
+   {
+    "n": 109,
+    "form": "εὐόμιλον",
+    "lemma": "εὐόμιλος",
+    "english": "easy in conversation"
+   },
+   {
+    "n": 110,
+    "form": "εὔχαρι",
+    "lemma": "εὔχαρις",
+    "english": "agreeable"
+   },
+   {
+    "n": 113,
+    "form": "σώματος",
+    "lemma": "σῶμα",
+    "english": "body's"
+   },
+   {
+    "n": 114,
+    "form": "ἐπιμελητικὸν",
+    "lemma": "ἐπιμελητικός",
+    "english": "care"
+   },
+   {
+    "n": 115,
+    "form": "ἐμμέτρως",
+    "lemma": "ἔμμετρος",
+    "english": "reasonable"
+   },
+   {
+    "n": 116,
+    "form": "φιλόζωος",
+    "lemma": "φιλόζωος",
+    "english": "greatly attached to life"
+   },
+   {
+    "n": 117,
+    "form": "καλλωπισμὸν",
+    "lemma": "καλλωπισμός",
+    "english": "personal appearance"
+   },
+   {
+    "n": 118,
+    "form": "ὀλιγώρως",
+    "lemma": "ὀλίγωρος",
+    "english": "careless"
+   },
+   {
+    "n": 119,
+    "form": "προσοχὴν",
+    "lemma": "προσοχή",
+    "english": "attention"
+   },
+   {
+    "n": 120,
+    "form": "ὀλίγιστα",
+    "lemma": "ὀλίγιστος",
+    "english": "very seldom"
+   },
+   {
+    "n": 121,
+    "form": "ἰατρικῆς",
+    "lemma": "ἰατρικός",
+    "english": "physician's art"
+   },
+   {
+    "n": 122,
+    "form": "χρῄζειν",
+    "lemma": "χρῄζω",
+    "english": "stood in need"
+   },
+   {
+    "n": 123,
+    "form": "φαρμάκων",
+    "lemma": "φάρμακον",
+    "english": "medicine"
+   },
+   {
+    "n": 124,
+    "form": "ἐπιθεμάτων",
+    "lemma": "ἐπίθημα",
+    "english": "external applications"
+   },
+   {
+    "n": 125,
+    "form": "μάλιστα",
+    "lemma": "μάλιστα",
+    "english": "most"
+   },
+   {
+    "n": 126,
+    "form": "παραχωρητικὸν",
+    "lemma": "παραχωρητικός",
+    "english": "ready to give"
+   },
+   {
+    "n": 127,
+    "form": "ἀβασκάνως",
+    "lemma": "ἀβάσκανος",
+    "english": "without envy"
+   },
+   {
+    "n": 128,
+    "form": "δύναμίν",
+    "lemma": "δύναμις",
+    "english": "faculty"
+   },
+   {
+    "n": 129,
+    "form": "κεκτημένοις",
+    "lemma": "κτάομαι",
+    "english": "possessed"
+   },
+   {
+    "n": 130,
+    "form": "φραστικὴν",
+    "lemma": "φραστικός",
+    "english": "eloquence"
+   },
+   {
+    "n": 131,
+    "form": "ἱστορίας",
+    "lemma": "ἱστορία",
+    "english": "knowledge"
+   },
+   {
+    "n": 132,
+    "form": "νόμων",
+    "lemma": "νόμος",
+    "english": "law"
+   },
+   {
+    "n": 133,
+    "form": "ἐθῶν",
+    "lemma": "ἔθος",
+    "english": "morals"
+   },
+   {
+    "n": 135,
+    "form": "συσπουδαστικὸν",
+    "lemma": "συσπουδαστικός",
+    "english": "gave them his help"
+   },
+   {
+    "n": 136,
+    "form": "προτερήματα",
+    "lemma": "προτέρημα",
+    "english": "deserts"
+   },
+   {
+    "n": 137,
+    "form": "εὐδοκιμῶσι",
+    "lemma": "εὐδοκιμέω",
+    "english": "enjoy reputation"
+   },
+   {
+    "n": 138,
+    "form": "πάτρια",
+    "lemma": "πάτριος",
+    "english": "institutions of his country"
+   },
+   {
+    "n": 139,
+    "form": "πράσσων",
+    "lemma": "πράσσω",
+    "english": "acted"
+   },
+   {
+    "n": 141,
+    "form": "φαίνεσθαι",
+    "lemma": "φαίνω",
+    "english": "showing"
+   },
+   {
+    "n": 143,
+    "form": "εὐμετακίνητον",
+    "lemma": "εὐμετακίνητος",
+    "english": "fond of change"
+   },
+   {
+    "n": 144,
+    "form": "ῥιπταστικόν",
+    "lemma": "ῥιπταστικός",
+    "english": "unsteady"
+   },
+   {
+    "n": 145,
+    "form": "τόποις",
+    "lemma": "τόπος",
+    "english": "places"
+   },
+   {
+    "n": 146,
+    "form": "ἐνδιατριπτικόν",
+    "lemma": "ἐνδιατριπτικός",
+    "english": "loved to stay"
+   },
+   {
+    "n": 147,
+    "form": "παροξυσμοὺς",
+    "lemma": "παροξυσμός",
+    "english": "paroxysms"
+   },
+   {
+    "n": 148,
+    "form": "κεφαλαλγίας",
+    "lemma": "κεφαλαλγία",
+    "english": "headache"
+   },
+   {
+    "n": 149,
+    "form": "νεαρὸν",
+    "lemma": "νεαρός",
+    "english": "fresh"
+   },
+   {
+    "n": 150,
+    "form": "εὐθὺς",
+    "lemma": "εὐθύς",
+    "english": "immediately"
+   },
+   {
+    "n": 151,
+    "form": "ἀκμαῖον",
+    "lemma": "ἀκμαῖος",
+    "english": "vigorous"
+   },
+   {
+    "n": 152,
+    "form": "συνήθη",
+    "lemma": "συνήθης",
+    "english": "usual"
+   },
+   {
+    "n": 153,
+    "form": "ἔργα",
+    "lemma": "ἔργον",
+    "english": "occupations"
+   },
+   {
+    "n": 154,
+    "form": "πολλὰ",
+    "lemma": "πολύς",
+    "english": "many"
+   },
+   {
+    "n": 155,
+    "form": "ἀπόρρητα",
+    "lemma": "ἀπόρρητος",
+    "english": "secrets"
+   },
+   {
+    "n": 156,
+    "form": "σπανιώτατα",
+    "lemma": "σπάνιος",
+    "english": "very rare"
+   },
+   {
+    "n": 157,
+    "form": "κοινῶν",
+    "lemma": "κοινός",
+    "english": "public matters"
+   },
+   {
+    "n": 158,
+    "form": "μόνων",
+    "lemma": "μόνος",
+    "english": "only"
+   },
+   {
+    "n": 159,
+    "form": "ἔμφρον",
+    "lemma": "ἔμφρων",
+    "english": "prudence"
+   },
+   {
+    "n": 160,
+    "form": "μεμετρημένον",
+    "lemma": "μετρέω",
+    "english": "economy"
+   },
+   {
+    "n": 161,
+    "form": "θεωριῶν",
+    "lemma": "θεωρία",
+    "english": "public spectacles"
+   },
+   {
+    "n": 162,
+    "form": "ἐπιτελέσει",
+    "lemma": "ἐπιτέλεσις",
+    "english": "exhibition"
+   },
+   {
+    "n": 163,
+    "form": "κατασκευαῖς",
+    "lemma": "κατασκευή",
+    "english": "construction"
+   },
+   {
+    "n": 164,
+    "form": "διανομαῖς",
+    "lemma": "διανομή",
+    "english": "donations"
+   },
+   {
+    "n": 165,
+    "form": "δέον",
+    "lemma": "δεῖ",
+    "english": "ought to be done"
+   },
+   {
+    "n": 166,
+    "form": "δεδορκότος",
+    "lemma": "δέρκομαι",
+    "english": "looked"
+   },
+   {
+    "n": 167,
+    "form": "εὐδοξίαν",
+    "lemma": "εὐδοξία",
+    "english": "reputation"
+   },
+   {
+    "n": 168,
+    "form": "ἀωρὶ",
+    "lemma": "ἀωρί",
+    "english": "unseasonable hours"
+   },
+   {
+    "n": 169,
+    "form": "λούστης",
+    "lemma": "λούστης",
+    "english": "take the bath"
+   },
+   {
+    "n": 170,
+    "form": "φιλοικοδόμος",
+    "lemma": "φιλοικοδόμος",
+    "english": "fond of building houses"
+   },
+   {
+    "n": 171,
+    "form": "ἐδωδὰς",
+    "lemma": "ἐδωδή",
+    "english": "what he ate"
+   },
+   {
+    "n": 172,
+    "form": "ἐπινοητής",
+    "lemma": "ἐπινοητής",
+    "english": "curious"
+   },
+   {
+    "n": 173,
+    "form": "ἐσθήτων",
+    "lemma": "ἐσθής",
+    "english": "clothes"
+   },
+   {
+    "n": 174,
+    "form": "ὑφὰς",
+    "lemma": "ὑφή",
+    "english": "texture"
+   },
+   {
+    "n": 175,
+    "form": "χρόας",
+    "lemma": "χροιά",
+    "english": "color"
+   },
+   {
+    "n": 176,
+    "form": "ὥρας",
+    "lemma": "ὥρα",
+    "english": "beauty"
+   },
+   {
+    "n": 177,
+    "form": "στολὴ",
+    "lemma": "στολή",
+    "english": "dress"
+   },
+   {
+    "n": 180,
+    "form": "ἐπαύλεως",
+    "lemma": "ἔπαυλις",
+    "english": "villa"
+   },
+   {
+    "n": 182,
+    "form": "παραιτουμένῳ",
+    "lemma": "παραιτέομαι",
+    "english": "asked his pardon"
+   },
+   {
+    "n": 183,
+    "form": "ἐχρήσατο",
+    "lemma": "χράω",
+    "english": "behaved"
+   },
+   {
+    "n": 184,
+    "form": "τρόπος",
+    "lemma": "τρόπος",
+    "english": "behavior"
+   },
+   {
+    "n": 185,
+    "form": "ἀπηνὲς",
+    "lemma": "ἀπηνής",
+    "english": "harsh"
+   },
+   {
+    "n": 186,
+    "form": "ἀδυσώπητον",
+    "lemma": "ἀδυσώπητος",
+    "english": "implacable"
+   },
+   {
+    "n": 187,
+    "form": "λάβρον",
+    "lemma": "λάβρος",
+    "english": "violent"
+   },
+   {
+    "n": 189,
+    "form": "ἱδρῶτος",
+    "lemma": "ἱδρώς",
+    "english": "sweating point"
+   },
+   {
+    "n": 190,
+    "form": "διειλημμένα",
+    "lemma": "διαλαμβάνω",
+    "english": "severally"
+   },
+   {
+    "n": 191,
+    "form": "λελογίσθαι",
+    "lemma": "λογίζομαι",
+    "english": "examined"
+   },
+   {
+    "n": 192,
+    "form": "σχολῆς",
+    "lemma": "σχολή",
+    "english": "abundance of time"
+   },
+   {
+    "n": 193,
+    "form": "ἀταράχως",
+    "lemma": "ἀτάρακτος",
+    "english": "without confusion"
+   },
+   {
+    "n": 194,
+    "form": "τεταγμένως",
+    "lemma": "τεταγμένως",
+    "english": "in an orderly way"
+   },
+   {
+    "n": 195,
+    "form": "ἐρρωμένως",
+    "lemma": "ἐρρωμένος",
+    "english": "vigorously"
+   },
+   {
+    "n": 196,
+    "form": "συμφώνως",
+    "lemma": "συμφώνως",
+    "english": "consistently"
+   },
+   {
+    "n": 197,
+    "form": "ἐφαρμόσειε",
+    "lemma": "ἐφαρμόζω",
+    "english": "applied"
+   },
+   {
+    "n": 198,
+    "form": "μνημονευόμενον",
+    "lemma": "μνημονεύω",
+    "english": "recorded"
+   },
+   {
+    "n": 199,
+    "form": "ἀπέχεσθαι",
+    "lemma": "ἀπέχω",
+    "english": "abstain from"
+   },
+   {
+    "n": 200,
+    "form": "ἀπολαύειν",
+    "lemma": "ἀπολαύω",
+    "english": "enjoy"
+   },
+   {
+    "n": 201,
+    "form": "ἀποχὰς",
+    "lemma": "ἀποχή",
+    "english": "abstain"
+   },
+   {
+    "n": 202,
+    "form": "ἀσθενῶς",
+    "lemma": "ἀσθενής",
+    "english": "too weak"
+   },
+   {
+    "n": 205,
+    "form": "ἰσχύειν",
+    "lemma": "ἰσχύω",
+    "english": "strong enough"
+   },
+   {
+    "n": 206,
+    "form": "ἐγκαρτερεῖν",
+    "lemma": "ἐγκαρτερέω",
+    "english": "bear"
+   },
+   {
+    "n": 207,
+    "form": "ἐννήφειν",
+    "lemma": "ἐννήφω",
+    "english": "sober"
+   },
+   {
+    "n": 208,
+    "form": "ἄρτιον",
+    "lemma": "ἄρτιος",
+    "english": "perfect"
+   },
+   {
+    "n": 209,
+    "form": "ἀήττητον",
+    "lemma": "ἀήσσητος",
+    "english": "invincible"
+   },
+   {
+    "n": 210,
+    "form": "ψυχὴν",
+    "lemma": "ψυχή",
+    "english": "soul"
+   },
+   {
+    "n": 211,
+    "form": "νόσῳ",
+    "lemma": "νόσος",
+    "english": "illness"
+   }
+  ]
+ },
+ "1.17": {
+  "greek": "Παρὰ τῶν θεῶν τὸ ἀγαθοὺς πάππους, ἀγαθοὺς γονέας, ἀγαθὴν ἀδελφήν, ἀγαθοὺς διδασκάλους, ἀγαθοὺς οἰκείους, συγγενεῖς, φίλους σχεδὸν ἅπαντας ἔχειν καὶ ὅτι περὶ οὐδένα αὐτῶν προέπεσον πλημμελῆσαί τι, καίτοι διάθεσιν ἔχων τοιαύτην, ἀφ’ ἧς, εἰ ἔτυχε, κἂν ἔπραξά τι τοιοῦτο τῶν θεῶν δὲ εὐποιία τὸ μηδεμίαν συνδρομὴν πραγμάτων γενέσθαι, ἥτις ἔμελλέ με ἐλέγξειν. καὶ τὸ μὴ ἐπὶ πλέον τραφῆναι παρὰ τῇ παλλακῇ τοῦ πάππου καὶ τὸ τὴν ὥραν διασῶσαι καὶ τὸ μὴ πρὸ ὥρας ἀνδρωθῆναι, ἀλλ’ ἔτι καὶ ἐπιλαβεῖν τοῦ χρόνου. τὸ ἄρχοντι καὶ πατρὶ ὑποταχθῆναι, ὃς ἔμελλε πάντα τὸν τῦφον ἀφαιρήσειν μου καὶ εἰς ἔννοιαν ἄξειν τοῦ ὅτι δυνατόν ἐστιν ἐν αὐλῇ βιοῦντα μήτε δορυφορήσεων χρῄζειν μήτε ἐσθήτων σημειωδῶν μήτε λαμπάδων καὶ ἀνδριάντων τοιῶνδέ τινων καὶ τοῦ ὁμοίου κόμπου, ἀλλ̓ ἔξεστιν ἐγγυτάτω ἰδιώτου συστέλλειν ἑαυτὸν καὶ μὴ διὰ τοῦτο ταπεινότερον ἢ ῥᾳθυμότερον ἔχειν πρὸς τὰ ὑπὲρ τῶν κοινῶν ἡγεμονικῶς πραχθῆναι δέοντα. τὸ ἀδελφοῦ τοιούτου τυχεῖν, δυναμένου μὲν διὰ ἤθους ἐπεγεῖραί με πρὸς ἐπιμέλειαν ἐμαυτοῦ, ἅμα δὲ καὶ τιμῇ καὶ στοργῇ εὐφραίνοντός με τὸ παιδία μοι ἀφυῆ μὴ γενέσθαι μηδὲ κατὰ τὸ σωμάτιον διάστροφα τὸ μὴ ἐπὶ πλέον με προκόψαι ἐν ῥητορικῇ καὶ ποιητικῇ καὶ τοῖς ἄλλοις ἐπιτηδεύμασιν, ἐν οἷς ἴσως ἂν κατεσχέθην, εἰ ᾐσθόμην ἐμαυτὸν εὐόδως προιόντα. τὸ φθάσαι τοὺς τροφέας ἐν ἀξιώματι καταστῆσαι, οὗ δὴ ἐδόκουν μοι ἐπιθυμεῖν, καὶ μὴ ἀναβαλέσθαι ἐλπίδι τοῦ με, ἐπεὶ νέοι ἔτι ἦσαν, ὕστερον αὐτὸ πράξειν τὸ γνῶναι Ἀπολλώνιον, Ῥούστικον, Μάξιμον. τὸ φαντασθῆναι περὶ τοῦ κατὰ φύσιν βίου ἐναργῶς καὶ πολλάκις οἷός τίς ἐστιν, ὥστε, ὅσον ἐπὶ τοῖς θεοῖς καὶ ταῖς ἐκεῖθεν διαδόσεσι καὶ συλλήψεσι καὶ ἐπιπνοίαις, μηδὲν κωλύειν ἤδη κατὰ φύσιν ζῆν με, ἀπολείπεσθαι δὲ ἔτι τούτου παρὰ τὴν ἐμὴν αἰτίαν καὶ παρὰ τὸ μὴ διατηρεῖν τὰς ἐκ τῶν θεῶν ὑπομνήσεις καὶ μονονουχὶ διδασκαλίας· τὸ ἀντισχεῖν μοι τὸ σῶμα ἐπὶ τοσοῦτον ἐν τοιούτῳ βίῳ τὸ μήτε Βενεδίκτης ἅψασθαι μήτε Θεοδότου, ἀλλὰ καὶ ὕστερον ἐν ἐρωτικοῖς πάθεσι γενόμενον ὑγιᾶναι τὸ χαλεπήναντα πολλάκις Ῥουστίκῳ μηδὲν πλέον πρᾶξαι, ἐφ’ ᾧ ἂν μετέγνων τὸ μέλλουσαν νέαν τελευτᾶν τὴν τεκοῦσαν ὅμως οἰκῆσαι μετ’ ἐμοῦ τὰ τελευταῖα ἔτη. τὸ ὁσάκις ἐβουλήθην ἐπικουρῆσαί τινι πενομένῳ ἢ εἰς ἄλλο τι χρῄζοντι, μηδέποτε ἀκοῦσαί με, ὅτι οὐκ ἔστι μοι χρήματα, ὅθεν γένηται, καὶ τὸ αὐτῷ ἐμοὶ χρείαν ὁμοίαν, ὡς παρ’ ἑτέρου μεταλαβεῖν, μὴ συμπεσεῖν τὸ τὴν γυναῖκα τοιαύτην εἶναι, οὑτωσὶ μὲν πειθήνιον, οὕτω δὲ φιλόστοργον, οὕτω δὲ ἀφελῆ τὸ ἐπιτηδείων τροφέων εἰς τὰ παιδία εὐπορῆσαι. τὸ δι’ ὀνειράτων βοηθήματα δοθῆναι ἄλλα τε καὶ ὡς μὴ πτύειν αἷμα καὶ μὴ ἰλιγγιᾶν, καὶ τούτου ἐν Καιήτῃ ὥσπερ χρήσῃ τὸ ὅπως ἐπεθύμησα φιλοσοφίας, μὴ ἐμπεσεῖν εἴς τινα σοφιστὴν μηδὲ ἀποκαθίσαι ἐπὶ τὸ συγγράφειν ἢ συλλογισμοὺς ἀναλύειν ἢ περὶ τὰ μετεωρολογικὰ καταγίνεσθαι πάντα γὰρ ταῦτα ʽθεῶν βοηθῶν καὶ τύχης δεῖται.ʼ Τὰ ἐν Κουάδοις πρὸς τῷ Γρανούᾳ.",
+  "long": "To the gods I am indebted for having good grandfathers, good parents, a good sister, good teachers, good associates, good kinsmen and friends, nearly everything good. Further, I owe it to the gods that I was not hurried into any offence against any of them, though I had a disposition which, if opportunity had offered, might have led me to do something of this kind; but, through their favor, there never was such a concurrence of circumstances as put me to the trial. Further, I am thankful to the gods that I was not longer brought up with my grandfather's concubine, and that I preserved the flower of my youth, and that I did not make proof of my virility before the proper season, but even deferred the time; that I was subjected to a ruler and father who was able to take away all pride from me, and to bring me to the knowledge that it is possible for a man to live in a palace without wanting either guards or embroidered dresses, or torches and statues, and such-like show; but that it is in such a man's power to bring himself very near to the fashion of a private person, without being for this reason either meaner in thought, or more remiss in action, with respect to the things which must be done for the public interest in a manner that befits a ruler. I thank the gods for giving me such a brother,[A] who was able by his moral character to rouse me to vigilance over myself, and who at the same time pleased me by his respect and affection; that my children have not been stupid nor deformed in body; that I did not make more proficiency in rhetoric, poetry, and the other studies, in which I should perhaps have been completely engaged, if I had seen that I was making progress in them; that I made haste to place those who brought me up in the station of honor, which they seemed to desire, without putting them off with hope of my doing it some other time after, because they were then still young; that I knew Apollonius, Rusticus, Maximus; that I received clear and frequent impressions about living according to nature, and what kind of a life that is, so that, so far as depended on the gods, and their gifts, and help, and inspirations, nothing hindered me from forthwith living according to nature, though I still fall short of it through my own fault, and through not observing the admonitions of the gods, and, I may almost say, their direct instructions; that my body has held out so long in such a kind of life; that I never touched either Benedicta or Theodotus, and that, after having fallen into amatory passions, I was cured, and, though I was often out of humor with Rusticus, I never did anything of which I had occasion to repent; that, though it was my mother's fate to die young, she spent the last years of her life with me; that, whenever I wished to help any man in his need, or on any other occasion, I was never told that I had not the means of doing it; and that to myself the same necessity never happened, to receive anything from another; that I have such a wife,[B] so obedient, and so affectionate, and so simple; that I had abundance of good masters for my children; and that remedies have been shown to me by dreams, both others, and against bloodspitting and giddiness[C]...; and that, when I had an inclination to philosophy, I did not fall into the hands of any sophist, and that I did not waste my time on writers [of histories], or in the resolution of syllogisms, or occupy myself about the investigation of appearances in the heavens; for all these things require the help of the gods and fortune. Among the Quadi at the Granua.[D]",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "θεῶν",
+    "lemma": "θεός",
+    "english": "gods"
+   },
+   {
+    "n": 2,
+    "form": "ἀγαθοὺς",
+    "lemma": "ἀγαθός",
+    "english": "good"
+   },
+   {
+    "n": 3,
+    "form": "πάππους",
+    "lemma": "πάππος",
+    "english": "grandfathers"
+   },
+   {
+    "n": 4,
+    "form": "γονέας",
+    "lemma": "γονεύς",
+    "english": "parents"
+   },
+   {
+    "n": 5,
+    "form": "ἀδελφήν",
+    "lemma": "ἀδελφή",
+    "english": "sister"
+   },
+   {
+    "n": 6,
+    "form": "διδασκάλους",
+    "lemma": "διδάσκαλος",
+    "english": "teachers"
+   },
+   {
+    "n": 7,
+    "form": "οἰκείους",
+    "lemma": "οἰκεῖος",
+    "english": "associates"
+   },
+   {
+    "n": 8,
+    "form": "συγγενεῖς",
+    "lemma": "συγγενής",
+    "english": "kinsmen"
+   },
+   {
+    "n": 9,
+    "form": "φίλους",
+    "lemma": "φίλος",
+    "english": "friends"
+   },
+   {
+    "n": 10,
+    "form": "σχεδὸν",
+    "lemma": "σχεδόν",
+    "english": "nearly"
+   },
+   {
+    "n": 11,
+    "form": "ἔχειν",
+    "lemma": "ἔχω",
+    "english": "having"
+   },
+   {
+    "n": 12,
+    "form": "προέπεσον",
+    "lemma": "προπίπτω",
+    "english": "hurried"
+   },
+   {
+    "n": 13,
+    "form": "πλημμελῆσαί",
+    "lemma": "πλημμελέω",
+    "english": "offence"
+   },
+   {
+    "n": 14,
+    "form": "διάθεσιν",
+    "lemma": "διάθεσις",
+    "english": "disposition"
+   },
+   {
+    "n": 15,
+    "form": "ἔτυχε",
+    "lemma": "τυγχάνω",
+    "english": "opportunity had offered"
+   },
+   {
+    "n": 16,
+    "form": "ἔπραξά",
+    "lemma": "πράσσω",
+    "english": "do"
+   },
+   {
+    "n": 17,
+    "form": "εὐποιία",
+    "lemma": "εὐποιία",
+    "english": "favor"
+   },
+   {
+    "n": 18,
+    "form": "συνδρομὴν",
+    "lemma": "συνδρομή",
+    "english": "concurrence"
+   },
+   {
+    "n": 19,
+    "form": "πραγμάτων",
+    "lemma": "πρᾶγμα",
+    "english": "circumstances"
+   },
+   {
+    "n": 22,
+    "form": "ἐλέγξειν",
+    "lemma": "ἐλέγχω",
+    "english": "trial"
+   },
+   {
+    "n": 23,
+    "form": "πλέον",
+    "lemma": "πλέος",
+    "english": "longer"
+   },
+   {
+    "n": 24,
+    "form": "τραφῆναι",
+    "lemma": "τρέφω",
+    "english": "brought up"
+   },
+   {
+    "n": 25,
+    "form": "παλλακῇ",
+    "lemma": "παλλακή",
+    "english": "concubine"
+   },
+   {
+    "n": 26,
+    "form": "πάππου",
+    "lemma": "πάππης",
+    "english": "grandfather's"
+   },
+   {
+    "n": 27,
+    "form": "ὥραν",
+    "lemma": "ὥρα",
+    "english": "flower of my youth"
+   },
+   {
+    "n": 28,
+    "form": "διασῶσαι",
+    "lemma": "διασῴζω",
+    "english": "preserved"
+   },
+   {
+    "n": 29,
+    "form": "ἀνδρωθῆναι",
+    "lemma": "ἀνδρόω",
+    "english": "make proof of my virility"
+   },
+   {
+    "n": 30,
+    "form": "ἔτι",
+    "lemma": "ἔτι",
+    "english": "even"
+   },
+   {
+    "n": 31,
+    "form": "ἐπιλαβεῖν",
+    "lemma": "ἐπιλαμβάνω",
+    "english": "deferred"
+   },
+   {
+    "n": 32,
+    "form": "χρόνου",
+    "lemma": "χρόνος",
+    "english": "time"
+   },
+   {
+    "n": 33,
+    "form": "ἄρχοντι",
+    "lemma": "ἄρχων",
+    "english": "ruler"
+   },
+   {
+    "n": 34,
+    "form": "πατρὶ",
+    "lemma": "πατήρ",
+    "english": "father"
+   },
+   {
+    "n": 35,
+    "form": "ὑποταχθῆναι",
+    "lemma": "ὑποτάσσω",
+    "english": "subjected"
+   },
+   {
+    "n": 36,
+    "form": "τῦφον",
+    "lemma": "τῦφος",
+    "english": "pride"
+   },
+   {
+    "n": 37,
+    "form": "ἀφαιρήσειν",
+    "lemma": "ἀφαιρέω",
+    "english": "take away"
+   },
+   {
+    "n": 38,
+    "form": "ἔννοιαν",
+    "lemma": "ἔννοια",
+    "english": "knowledge"
+   },
+   {
+    "n": 39,
+    "form": "ἄξειν",
+    "lemma": "ἄγω",
+    "english": "bring"
+   },
+   {
+    "n": 40,
+    "form": "δυνατόν",
+    "lemma": "δυνατός",
+    "english": "possible"
+   },
+   {
+    "n": 41,
+    "form": "αὐλῇ",
+    "lemma": "αὐλή",
+    "english": "palace"
+   },
+   {
+    "n": 42,
+    "form": "βιοῦντα",
+    "lemma": "βιόω",
+    "english": "live"
+   },
+   {
+    "n": 43,
+    "form": "δορυφορήσεων",
+    "lemma": "δορυφόρησις",
+    "english": "guards"
+   },
+   {
+    "n": 44,
+    "form": "χρῄζειν",
+    "lemma": "χρῄζω",
+    "english": "wanting"
+   },
+   {
+    "n": 45,
+    "form": "ἐσθήτων",
+    "lemma": "ἐσθής",
+    "english": "dresses"
+   },
+   {
+    "n": 46,
+    "form": "σημειωδῶν",
+    "lemma": "σημειώδης",
+    "english": "embroidered"
+   },
+   {
+    "n": 47,
+    "form": "λαμπάδων",
+    "lemma": "λαμπάς",
+    "english": "torches"
+   },
+   {
+    "n": 48,
+    "form": "ἀνδριάντων",
+    "lemma": "ἀνδριάς",
+    "english": "statues"
+   },
+   {
+    "n": 49,
+    "form": "ὁμοίου",
+    "lemma": "ὅμοιος",
+    "english": "such-like"
+   },
+   {
+    "n": 50,
+    "form": "κόμπου",
+    "lemma": "κόμπος",
+    "english": "show"
+   },
+   {
+    "n": 51,
+    "form": "ἔξεστιν",
+    "lemma": "ἔξεστι",
+    "english": "power"
+   },
+   {
+    "n": 52,
+    "form": "ἐγγυτάτω",
+    "lemma": "ἐγγύς",
+    "english": "very near"
+   },
+   {
+    "n": 53,
+    "form": "ἰδιώτου",
+    "lemma": "ἰδιώτης",
+    "english": "private person"
+   },
+   {
+    "n": 55,
+    "form": "ταπεινότερον",
+    "lemma": "ταπεινός",
+    "english": "meaner"
+   },
+   {
+    "n": 56,
+    "form": "ῥᾳθυμότερον",
+    "lemma": "ῥᾴθυμος",
+    "english": "more remiss"
+   },
+   {
+    "n": 57,
+    "form": "κοινῶν",
+    "lemma": "κοινός",
+    "english": "public interest"
+   },
+   {
+    "n": 58,
+    "form": "ἡγεμονικῶς",
+    "lemma": "ἡγεμονικός",
+    "english": "befits a ruler"
+   },
+   {
+    "n": 59,
+    "form": "δέοντα",
+    "lemma": "δέω",
+    "english": "must"
+   },
+   {
+    "n": 60,
+    "form": "ἀδελφοῦ",
+    "lemma": "ἀδελφός",
+    "english": "brother"
+   },
+   {
+    "n": 61,
+    "form": "δυναμένου",
+    "lemma": "δύναμαι",
+    "english": "able"
+   },
+   {
+    "n": 62,
+    "form": "ἤθους",
+    "lemma": "ἦθος",
+    "english": "moral character"
+   },
+   {
+    "n": 63,
+    "form": "ἐπεγεῖραί",
+    "lemma": "ἐπεγείρω",
+    "english": "rouse"
+   },
+   {
+    "n": 64,
+    "form": "ἐπιμέλειαν",
+    "lemma": "ἐπιμέλεια",
+    "english": "vigilance"
+   },
+   {
+    "n": 65,
+    "form": "ἅμα",
+    "lemma": "ἅμα",
+    "english": "at the same time"
+   },
+   {
+    "n": 66,
+    "form": "τιμῇ",
+    "lemma": "τιμή",
+    "english": "respect"
+   },
+   {
+    "n": 67,
+    "form": "στοργῇ",
+    "lemma": "στοργή",
+    "english": "affection"
+   },
+   {
+    "n": 68,
+    "form": "εὐφραίνοντός",
+    "lemma": "εὐφραίνω",
+    "english": "pleased"
+   },
+   {
+    "n": 69,
+    "form": "παιδία",
+    "lemma": "παιδίον",
+    "english": "children"
+   },
+   {
+    "n": 70,
+    "form": "ἀφυῆ",
+    "lemma": "ἀφυής",
+    "english": "stupid"
+   },
+   {
+    "n": 71,
+    "form": "σωμάτιον",
+    "lemma": "σωμάτιον",
+    "english": "body"
+   },
+   {
+    "n": 72,
+    "form": "διάστροφα",
+    "lemma": "διάστροφος",
+    "english": "deformed"
+   },
+   {
+    "n": 73,
+    "form": "προκόψαι",
+    "lemma": "προκόπτω",
+    "english": "proficiency"
+   },
+   {
+    "n": 74,
+    "form": "ῥητορικῇ",
+    "lemma": "ῥητορικός",
+    "english": "rhetoric"
+   },
+   {
+    "n": 75,
+    "form": "ποιητικῇ",
+    "lemma": "ποιητικός",
+    "english": "poetry"
+   },
+   {
+    "n": 76,
+    "form": "ἐπιτηδεύμασιν",
+    "lemma": "ἐπιτήδευμα",
+    "english": "studies"
+   },
+   {
+    "n": 77,
+    "form": "ἴσως",
+    "lemma": "ἴσως",
+    "english": "perhaps"
+   },
+   {
+    "n": 78,
+    "form": "κατεσχέθην",
+    "lemma": "κατέχω",
+    "english": "completely engaged"
+   },
+   {
+    "n": 79,
+    "form": "ᾐσθόμην",
+    "lemma": "αἰσθάνομαι",
+    "english": "seen"
+   },
+   {
+    "n": 81,
+    "form": "προιόντα",
+    "lemma": "προέρχομαι",
+    "english": "making progress"
+   },
+   {
+    "n": 82,
+    "form": "φθάσαι",
+    "lemma": "φθάνω",
+    "english": "made haste"
+   },
+   {
+    "n": 83,
+    "form": "τροφέας",
+    "lemma": "τροφεύς",
+    "english": "those who brought me up"
+   },
+   {
+    "n": 84,
+    "form": "ἀξιώματι",
+    "lemma": "ἀξίωμα",
+    "english": "station of honor"
+   },
+   {
+    "n": 85,
+    "form": "καταστῆσαι",
+    "lemma": "καθίστημι",
+    "english": "place"
+   },
+   {
+    "n": 86,
+    "form": "ἐδόκουν",
+    "lemma": "δοκέω",
+    "english": "seemed"
+   },
+   {
+    "n": 87,
+    "form": "ἐπιθυμεῖν",
+    "lemma": "ἐπιθυμέω",
+    "english": "desire"
+   },
+   {
+    "n": 88,
+    "form": "ἀναβαλέσθαι",
+    "lemma": "ἀναβάλλω",
+    "english": "putting them off"
+   },
+   {
+    "n": 89,
+    "form": "ἐλπίδι",
+    "lemma": "ἐλπίς",
+    "english": "hope"
+   },
+   {
+    "n": 90,
+    "form": "νέοι",
+    "lemma": "νέος",
+    "english": "young"
+   },
+   {
+    "n": 91,
+    "form": "ὕστερον",
+    "lemma": "ὕστερος",
+    "english": "some other time after"
+   },
+   {
+    "n": 92,
+    "form": "γνῶναι",
+    "lemma": "γιγνώσκω",
+    "english": "knew"
+   },
+   {
+    "n": 93,
+    "form": "φαντασθῆναι",
+    "lemma": "φαντάζω",
+    "english": "impressions"
+   },
+   {
+    "n": 94,
+    "form": "φύσιν",
+    "lemma": "φύσις",
+    "english": "nature"
+   },
+   {
+    "n": 95,
+    "form": "βίου",
+    "lemma": "βίος",
+    "english": "living"
+   },
+   {
+    "n": 96,
+    "form": "ἐναργῶς",
+    "lemma": "ἐναργής",
+    "english": "clear"
+   },
+   {
+    "n": 97,
+    "form": "πολλάκις",
+    "lemma": "πολλάκις",
+    "english": "frequent"
+   },
+   {
+    "n": 99,
+    "form": "διαδόσεσι",
+    "lemma": "διάδοσις",
+    "english": "gifts"
+   },
+   {
+    "n": 100,
+    "form": "συλλήψεσι",
+    "lemma": "σύλληψις",
+    "english": "help"
+   },
+   {
+    "n": 101,
+    "form": "ἐπιπνοίαις",
+    "lemma": "ἐπίπνοια",
+    "english": "inspirations"
+   },
+   {
+    "n": 102,
+    "form": "κωλύειν",
+    "lemma": "κωλύω",
+    "english": "hindered"
+   },
+   {
+    "n": 103,
+    "form": "ἤδη",
+    "lemma": "ἤδη",
+    "english": "forthwith"
+   },
+   {
+    "n": 104,
+    "form": "ζῆν",
+    "lemma": "ζάω",
+    "english": "living"
+   },
+   {
+    "n": 105,
+    "form": "ἀπολείπεσθαι",
+    "lemma": "ἀπολιμπάνω",
+    "english": "fall short"
+   },
+   {
+    "n": 106,
+    "form": "ἐμὴν",
+    "lemma": "ἐμός",
+    "english": "my own"
+   },
+   {
+    "n": 107,
+    "form": "αἰτίαν",
+    "lemma": "αἰτία",
+    "english": "fault"
+   },
+   {
+    "n": 108,
+    "form": "διατηρεῖν",
+    "lemma": "διατηρέω",
+    "english": "observing"
+   },
+   {
+    "n": 109,
+    "form": "ὑπομνήσεις",
+    "lemma": "ὑπόμνησις",
+    "english": "admonitions"
+   },
+   {
+    "n": 110,
+    "form": "μονονουχὶ",
+    "lemma": "μονονού",
+    "english": "I may almost say"
+   },
+   {
+    "n": 111,
+    "form": "διδασκαλίας",
+    "lemma": "διδασκαλία",
+    "english": "instructions"
+   },
+   {
+    "n": 112,
+    "form": "ἀντισχεῖν",
+    "lemma": "ἀντέχω",
+    "english": "held out"
+   },
+   {
+    "n": 113,
+    "form": "σῶμα",
+    "lemma": "σῶμα",
+    "english": "body"
+   },
+   {
+    "n": 114,
+    "form": "ἅψασθαι",
+    "lemma": "ἅπτω",
+    "english": "touched"
+   },
+   {
+    "n": 115,
+    "form": "ἐρωτικοῖς",
+    "lemma": "ἐρωτικός",
+    "english": "amatory"
+   },
+   {
+    "n": 116,
+    "form": "πάθεσι",
+    "lemma": "πάθος",
+    "english": "passions"
+   },
+   {
+    "n": 117,
+    "form": "ὑγιᾶναι",
+    "lemma": "ὑγιαίνω",
+    "english": "cured"
+   },
+   {
+    "n": 118,
+    "form": "χαλεπήναντα",
+    "lemma": "χαλεπαίνω",
+    "english": "out of humor"
+   },
+   {
+    "n": 119,
+    "form": "μετέγνων",
+    "lemma": "μεταγιγνώσκω",
+    "english": "repent"
+   },
+   {
+    "n": 120,
+    "form": "τελευτᾶν",
+    "lemma": "τελευτάω",
+    "english": "die"
+   },
+   {
+    "n": 121,
+    "form": "τεκοῦσαν",
+    "lemma": "τίκτω",
+    "english": "mother"
+   },
+   {
+    "n": 123,
+    "form": "οἰκῆσαι",
+    "lemma": "οἰκέω",
+    "english": "spent"
+   },
+   {
+    "n": 124,
+    "form": "τελευταῖα",
+    "lemma": "τελευταῖος",
+    "english": "last"
+   },
+   {
+    "n": 125,
+    "form": "ἔτη",
+    "lemma": "ἔτος",
+    "english": "years"
+   },
+   {
+    "n": 126,
+    "form": "ὁσάκις",
+    "lemma": "ὁσάκις",
+    "english": "whenever"
+   },
+   {
+    "n": 127,
+    "form": "ἐβουλήθην",
+    "lemma": "βούλομαι",
+    "english": "wished"
+   },
+   {
+    "n": 128,
+    "form": "ἐπικουρῆσαί",
+    "lemma": "ἐπικουρέω",
+    "english": "help"
+   },
+   {
+    "n": 129,
+    "form": "πενομένῳ",
+    "lemma": "πένομαι",
+    "english": "need"
+   },
+   {
+    "n": 130,
+    "form": "μηδέποτε",
+    "lemma": "μηδέποτε",
+    "english": "never"
+   },
+   {
+    "n": 131,
+    "form": "ἀκοῦσαί",
+    "lemma": "ἀκούω",
+    "english": "told"
+   },
+   {
+    "n": 132,
+    "form": "χρήματα",
+    "lemma": "χρῆμα",
+    "english": "means"
+   },
+   {
+    "n": 134,
+    "form": "χρείαν",
+    "lemma": "χρεία",
+    "english": "necessity"
+   },
+   {
+    "n": 135,
+    "form": "μεταλαβεῖν",
+    "lemma": "μεταλαμβάνω",
+    "english": "receive"
+   },
+   {
+    "n": 136,
+    "form": "συμπεσεῖν",
+    "lemma": "συμπίπτω",
+    "english": "happened"
+   },
+   {
+    "n": 137,
+    "form": "γυναῖκα",
+    "lemma": "γυνή",
+    "english": "wife"
+   },
+   {
+    "n": 138,
+    "form": "οὑτωσὶ",
+    "lemma": "οὑτωσί",
+    "english": "so"
+   },
+   {
+    "n": 139,
+    "form": "πειθήνιον",
+    "lemma": "πειθήνιος",
+    "english": "obedient"
+   },
+   {
+    "n": 140,
+    "form": "φιλόστοργον",
+    "lemma": "φιλόστοργος",
+    "english": "affectionate"
+   },
+   {
+    "n": 141,
+    "form": "ἀφελῆ",
+    "lemma": "ἀφελής",
+    "english": "simple"
+   },
+   {
+    "n": 142,
+    "form": "ἐπιτηδείων",
+    "lemma": "ἐπιτήδειος",
+    "english": "good"
+   },
+   {
+    "n": 143,
+    "form": "τροφέων",
+    "lemma": "τροφή",
+    "english": "masters"
+   },
+   {
+    "n": 144,
+    "form": "εὐπορῆσαι",
+    "lemma": "εὐπορέω",
+    "english": "abundance"
+   },
+   {
+    "n": 145,
+    "form": "ὀνειράτων",
+    "lemma": "ὄνειρος",
+    "english": "dreams"
+   },
+   {
+    "n": 146,
+    "form": "βοηθήματα",
+    "lemma": "βοήθημα",
+    "english": "remedies"
+   },
+   {
+    "n": 147,
+    "form": "δοθῆναι",
+    "lemma": "δίδωμι",
+    "english": "shown"
+   },
+   {
+    "n": 150,
+    "form": "ἰλιγγιᾶν",
+    "lemma": "ἰλιγγιάω",
+    "english": "giddiness"
+   },
+   {
+    "n": 152,
+    "form": "φιλοσοφίας",
+    "lemma": "φιλοσοφία",
+    "english": "philosophy"
+   },
+   {
+    "n": 153,
+    "form": "ἐμπεσεῖν",
+    "lemma": "ἐμπίπτω",
+    "english": "fall into the hands of"
+   },
+   {
+    "n": 154,
+    "form": "σοφιστὴν",
+    "lemma": "σοφιστής",
+    "english": "sophist"
+   },
+   {
+    "n": 155,
+    "form": "ἀποκαθίσαι",
+    "lemma": "ἀποκαθίζω",
+    "english": "waste my time"
+   },
+   {
+    "n": 156,
+    "form": "συγγράφειν",
+    "lemma": "συγγράφω",
+    "english": "writers"
+   },
+   {
+    "n": 157,
+    "form": "συλλογισμοὺς",
+    "lemma": "συλλογισμός",
+    "english": "syllogisms"
+   },
+   {
+    "n": 158,
+    "form": "ἀναλύειν",
+    "lemma": "ἀναλύω",
+    "english": "resolution"
+   },
+   {
+    "n": 159,
+    "form": "μετεωρολογικὰ",
+    "lemma": "μετεωρολογικός",
+    "english": "appearances in the heavens"
+   },
+   {
+    "n": 160,
+    "form": "καταγίνεσθαι",
+    "lemma": "καταγίγνομαι",
+    "english": "occupy myself"
+   },
+   {
+    "n": 161,
+    "form": "βοηθῶν",
+    "lemma": "βοηθός",
+    "english": "help"
+   },
+   {
+    "n": 162,
+    "form": "τύχης",
+    "lemma": "τύχη",
+    "english": "fortune"
+   }
+  ]
+ },
+ "2.1": {
+  "greek": "Ἕωθεν προλέγειν ἑαυτῷ συντεύξομαι περιέργῳ, ἀχαρίστῳ, ὑβριστῇ, δολερῷ, βασκάνῳ, ἀκοινωνήτῳ πάντα ταῦτα συμβέβηκεν ἐκείνοις παρὰ τὴν ἄγνοιαν τῶν ἀγαθῶν καὶ κακῶν ἐγὼ δὲ τεθεωρηκὼς τὴν φύσιν τοῦ ἀγαθοῦ ὅτι καλόν, καὶ τοῦ κακοῦ ὅτι αἰσχρόν, καὶ τὴν αὐτοῦ τοῦ ἁμαρτάνοντος φύσιν ὅτι μοι συγγενής, οὐχὶ αἵματος ἢ σπέρματος τοῦ αὐτοῦ, ἀλλὰ νοῦ καὶ θείας ἀπομοίρας μέτοχος, οὔτε βλαβῆναι ὑπό τινος αὐτῶν δύναμαι αἰσχρῷ γάρ με οὐδεὶς περιβαλεῖ οὔτε ὀργίζεσθαι τῷ συγγενεῖ δύναμαι οὔτε ἀπέχθεσθαι αὐτῷ γεγόναμεν γὰρ πρὸς συνεργίαν ὡς πόδες, ὡς χεῖρες, ὡς βλέφαρα, ὡς οἱ στοῖχοι τῶν ἄνω καὶ κάτω ὀδόντων τὸ οὖν ἀντιπράσσειν ἀλλήλοις παρὰ φύσιν ἀντιπρακτικὸν δὲ τὸ ἀγανακτεῖν καὶ ἀποστρέφεσθαι.",
+  "long": "Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial. All these things happen to them by reason of their ignorance of what is good and evil. But I who have seen the nature of the good that it is beautiful, and of the bad that it is ugly, and the nature of him who does wrong, that it is akin to me; not [only] of the same blood or seed, but that it participates in [the same] intelligence and [the same] portion of the divinity, I can neither be injured by any of them, for no one can fix on me what is ugly, nor can I be angry with my kinsman, nor hate him. For we are made for co-operation, like feet, like hands, like eyelids, like the rows of the upper and lower teeth.[A] To act against one another, then, is contrary to nature; and it is acting against one another to be vexed and to turn away.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "Ἕωθεν",
+    "lemma": "ἕωθεν",
+    "english": "morning"
+   },
+   {
+    "n": 2,
+    "form": "προλέγειν",
+    "lemma": "προλέγω",
+    "english": "saying"
+   },
+   {
+    "n": 3,
+    "form": "συντεύξομαι",
+    "lemma": "συντυγχάνω",
+    "english": "meet with"
+   },
+   {
+    "n": 4,
+    "form": "περιέργῳ",
+    "lemma": "περίεργος",
+    "english": "busybody"
+   },
+   {
+    "n": 5,
+    "form": "ἀχαρίστῳ",
+    "lemma": "ἀχάριστος",
+    "english": "ungrateful"
+   },
+   {
+    "n": 6,
+    "form": "ὑβριστῇ",
+    "lemma": "ὑβριστής",
+    "english": "arrogant"
+   },
+   {
+    "n": 7,
+    "form": "δολερῷ",
+    "lemma": "δολερός",
+    "english": "deceitful"
+   },
+   {
+    "n": 8,
+    "form": "βασκάνῳ",
+    "lemma": "βάσκανος",
+    "english": "envious"
+   },
+   {
+    "n": 9,
+    "form": "ἀκοινωνήτῳ",
+    "lemma": "ἀκοινώνητος",
+    "english": "unsocial"
+   },
+   {
+    "n": 10,
+    "form": "συμβέβηκεν",
+    "lemma": "συμβαίνω",
+    "english": "happen"
+   },
+   {
+    "n": 11,
+    "form": "ἄγνοιαν",
+    "lemma": "ἄγνοια",
+    "english": "ignorance"
+   },
+   {
+    "n": 12,
+    "form": "ἀγαθῶν",
+    "lemma": "ἀγαθός",
+    "english": "good"
+   },
+   {
+    "n": 13,
+    "form": "κακῶν",
+    "lemma": "κακός",
+    "english": "evil"
+   },
+   {
+    "n": 14,
+    "form": "τεθεωρηκὼς",
+    "lemma": "θεωρέω",
+    "english": "seen"
+   },
+   {
+    "n": 15,
+    "form": "φύσιν",
+    "lemma": "φύσις",
+    "english": "nature"
+   },
+   {
+    "n": 16,
+    "form": "καλόν",
+    "lemma": "καλός",
+    "english": "beautiful"
+   },
+   {
+    "n": 17,
+    "form": "αἰσχρόν",
+    "lemma": "αἰσχρός",
+    "english": "ugly"
+   },
+   {
+    "n": 18,
+    "form": "ἁμαρτάνοντος",
+    "lemma": "ἁμαρτάνω",
+    "english": "does wrong"
+   },
+   {
+    "n": 19,
+    "form": "συγγενής",
+    "lemma": "συγγενής",
+    "english": "akin"
+   },
+   {
+    "n": 20,
+    "form": "αἵματος",
+    "lemma": "αἷμα",
+    "english": "blood"
+   },
+   {
+    "n": 21,
+    "form": "σπέρματος",
+    "lemma": "σπέρμα",
+    "english": "seed"
+   },
+   {
+    "n": 22,
+    "form": "νοῦ",
+    "lemma": "νόος",
+    "english": "intelligence"
+   },
+   {
+    "n": 23,
+    "form": "θείας",
+    "lemma": "θεῖος",
+    "english": "divinity"
+   },
+   {
+    "n": 24,
+    "form": "ἀπομοίρας",
+    "lemma": "ἀπόμοιρα",
+    "english": "portion"
+   },
+   {
+    "n": 25,
+    "form": "μέτοχος",
+    "lemma": "μέτοχος",
+    "english": "participates"
+   },
+   {
+    "n": 26,
+    "form": "βλαβῆναι",
+    "lemma": "βλάπτω",
+    "english": "injured"
+   },
+   {
+    "n": 27,
+    "form": "δύναμαι",
+    "lemma": "δύναμαι",
+    "english": "can"
+   },
+   {
+    "n": 28,
+    "form": "περιβαλεῖ",
+    "lemma": "περιβάλλω",
+    "english": "fix on"
+   },
+   {
+    "n": 29,
+    "form": "ὀργίζεσθαι",
+    "lemma": "ὀργίζω",
+    "english": "angry"
+   },
+   {
+    "n": 30,
+    "form": "ἀπέχθεσθαι",
+    "lemma": "ἀπέχθομαι",
+    "english": "hate"
+   },
+   {
+    "n": 31,
+    "form": "γεγόναμεν",
+    "lemma": "γίγνομαι",
+    "english": "made"
+   },
+   {
+    "n": 32,
+    "form": "συνεργίαν",
+    "lemma": "συνεργία",
+    "english": "co-operation"
+   },
+   {
+    "n": 33,
+    "form": "πόδες",
+    "lemma": "πούς",
+    "english": "feet"
+   },
+   {
+    "n": 34,
+    "form": "χεῖρες",
+    "lemma": "χείρ",
+    "english": "hands"
+   },
+   {
+    "n": 35,
+    "form": "βλέφαρα",
+    "lemma": "βλέφαρον",
+    "english": "eyelids"
+   },
+   {
+    "n": 36,
+    "form": "στοῖχοι",
+    "lemma": "στοῖχος",
+    "english": "rows"
+   },
+   {
+    "n": 37,
+    "form": "ἄνω",
+    "lemma": "ἄνω",
+    "english": "upper"
+   },
+   {
+    "n": 38,
+    "form": "κάτω",
+    "lemma": "κάτω",
+    "english": "lower"
+   },
+   {
+    "n": 39,
+    "form": "ὀδόντων",
+    "lemma": "ὀδούς",
+    "english": "teeth"
+   },
+   {
+    "n": 40,
+    "form": "ἀντιπράσσειν",
+    "lemma": "ἀντιπράσσω",
+    "english": "act against"
+   },
+   {
+    "n": 41,
+    "form": "ἀντιπρακτικὸν",
+    "lemma": "ἀντιπρακτικός",
+    "english": "acting against"
+   },
+   {
+    "n": 42,
+    "form": "ἀγανακτεῖν",
+    "lemma": "ἀγανακτέω",
+    "english": "vexed"
+   },
+   {
+    "n": 43,
+    "form": "ἀποστρέφεσθαι",
+    "lemma": "ἀποστρέφω",
+    "english": "turn away"
+   }
+  ]
+ },
+ "2.2": {
+  "greek": "Ὅ τί ποτε τοῦτό εἰμι, σαρκία ἐστὶ καὶ πνευμάτιον καὶ τὸ ἡγεμονικόν ἄφες τὰ βιβλία μηκέτι σπῶ οὐ δέδοται, ἀλλ’ ὡς ἤδη ἀποθνῄσκων τῶν μὲν σαρκίων καταφρόνησον λύθρος καὶ ὀστάρια καὶ κροκύφαντος, ἐκ νεύρων, φλεβίων, ἀρτηριῶν πλεγμάτιον θέασαι δὲ καὶ τὸ πνεῦμα ὁποῖόν τί ἐστιν ἄνεμος, οὐδὲ ἀεὶ τὸ αὐτό, ἀλλὰ πάσης ὥρας ἐξεμούμενον καὶ πάλιν ῥοφούμενον τρίτον οὖν ἐστι τὸ ἡγεμονικόν ὧδε ἐπινοήθητι γέρων εἶ μηκέτι τοῦτο ἐάσῃς δουλεῦσαι, μηκέτι καθ’ ὁρμὴν ἀκοινώνητον νευροσπαστηθῆναι, μηκέτι τὸ εἱμαρμένον ἢ παρὸν δυσχερᾶναι ἢ μέλλον ὑπιδέσθαι.",
+  "long": "Whatever this is that I am, it is a little flesh and breath, and the ruling part. Throw away thy books; no longer distract thyself: it is not allowed; but as if thou wast now dying, despise the flesh; it is blood and bones and network, a contexture of nerves, veins, and arteries. See the breath also, what kind of a thing it is; air, and not always the same, but every moment sent out and again sucked in. The third, then, is the ruling part; consider thus: Thou art an old man; no longer let this be a slave, no longer be pulled by the strings like a puppet to unsocial movements, no longer be either dissatisfied with thy present lot, or shrink from the future.",
+  "pairs": [
+   {
+    "n": 2,
+    "form": "σαρκία",
+    "lemma": "σαρκίον",
+    "english": "flesh"
+   },
+   {
+    "n": 3,
+    "form": "πνευμάτιον",
+    "lemma": "πνευμάτιον",
+    "english": "breath"
+   },
+   {
+    "n": 4,
+    "form": "ἡγεμονικόν",
+    "lemma": "ἡγεμονικός",
+    "english": "ruling part"
+   },
+   {
+    "n": 5,
+    "form": "ἄφες",
+    "lemma": "ἀφίημι",
+    "english": "Throw away"
+   },
+   {
+    "n": 6,
+    "form": "βιβλία",
+    "lemma": "βιβλίον",
+    "english": "books"
+   },
+   {
+    "n": 7,
+    "form": "μηκέτι",
+    "lemma": "μηκέτι",
+    "english": "no longer"
+   },
+   {
+    "n": 8,
+    "form": "σπῶ",
+    "lemma": "σπάω",
+    "english": "distract"
+   },
+   {
+    "n": 9,
+    "form": "δέδοται",
+    "lemma": "δίδωμι",
+    "english": "allowed"
+   },
+   {
+    "n": 10,
+    "form": "ἤδη",
+    "lemma": "ἤδη",
+    "english": "now"
+   },
+   {
+    "n": 11,
+    "form": "ἀποθνῄσκων",
+    "lemma": "ἀποθνήσκω",
+    "english": "dying"
+   },
+   {
+    "n": 12,
+    "form": "σαρκίων",
+    "lemma": "σάρξ",
+    "english": "flesh"
+   },
+   {
+    "n": 13,
+    "form": "καταφρόνησον",
+    "lemma": "καταφρονέω",
+    "english": "despise"
+   },
+   {
+    "n": 14,
+    "form": "λύθρος",
+    "lemma": "λύθρος",
+    "english": "blood"
+   },
+   {
+    "n": 15,
+    "form": "ὀστάρια",
+    "lemma": "ὀστάριον",
+    "english": "bones"
+   },
+   {
+    "n": 16,
+    "form": "κροκύφαντος",
+    "lemma": "κροκύφαντος",
+    "english": "network"
+   },
+   {
+    "n": 17,
+    "form": "νεύρων",
+    "lemma": "νεῦρον",
+    "english": "nerves"
+   },
+   {
+    "n": 18,
+    "form": "φλεβίων",
+    "lemma": "φλέβιον",
+    "english": "veins"
+   },
+   {
+    "n": 19,
+    "form": "ἀρτηριῶν",
+    "lemma": "ἀρτηρία",
+    "english": "arteries"
+   },
+   {
+    "n": 20,
+    "form": "πλεγμάτιον",
+    "lemma": "πλεγμάτιον",
+    "english": "contexture"
+   },
+   {
+    "n": 21,
+    "form": "θέασαι",
+    "lemma": "θεάομαι",
+    "english": "See"
+   },
+   {
+    "n": 22,
+    "form": "πνεῦμα",
+    "lemma": "πνεῦμα",
+    "english": "breath"
+   },
+   {
+    "n": 23,
+    "form": "ἄνεμος",
+    "lemma": "ἄνεμος",
+    "english": "air"
+   },
+   {
+    "n": 24,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί",
+    "english": "always"
+   },
+   {
+    "n": 25,
+    "form": "ὥρας",
+    "lemma": "ὥρα",
+    "english": "moment"
+   },
+   {
+    "n": 26,
+    "form": "ἐξεμούμενον",
+    "lemma": "ἐξεμέω",
+    "english": "sent out"
+   },
+   {
+    "n": 27,
+    "form": "πάλιν",
+    "lemma": "πάλιν",
+    "english": "again"
+   },
+   {
+    "n": 28,
+    "form": "ῥοφούμενον",
+    "lemma": "ῥοφέω",
+    "english": "sucked in"
+   },
+   {
+    "n": 29,
+    "form": "τρίτον",
+    "lemma": "τρίτος",
+    "english": "third"
+   },
+   {
+    "n": 30,
+    "form": "ὧδε",
+    "lemma": "ὧδε",
+    "english": "thus"
+   },
+   {
+    "n": 31,
+    "form": "ἐπινοήθητι",
+    "lemma": "ἐπινοέω",
+    "english": "consider"
+   },
+   {
+    "n": 32,
+    "form": "γέρων",
+    "lemma": "γέρων",
+    "english": "old man"
+   },
+   {
+    "n": 33,
+    "form": "ἐάσῃς",
+    "lemma": "ἐάω",
+    "english": "let"
+   },
+   {
+    "n": 34,
+    "form": "δουλεῦσαι",
+    "lemma": "δουλεύω",
+    "english": "be a slave"
+   },
+   {
+    "n": 35,
+    "form": "ὁρμὴν",
+    "lemma": "ὁρμή",
+    "english": "movements"
+   },
+   {
+    "n": 36,
+    "form": "ἀκοινώνητον",
+    "lemma": "ἀκοινώνητος",
+    "english": "unsocial"
+   },
+   {
+    "n": 38,
+    "form": "εἱμαρμένον",
+    "lemma": "μείρομαι",
+    "english": "lot"
+   },
+   {
+    "n": 39,
+    "form": "παρὸν",
+    "lemma": "πάρειμι",
+    "english": "present"
+   },
+   {
+    "n": 40,
+    "form": "δυσχερᾶναι",
+    "lemma": "δυσχεραίνω",
+    "english": "dissatisfied"
+   },
+   {
+    "n": 41,
+    "form": "μέλλον",
+    "lemma": "μέλλω",
+    "english": "future"
+   },
+   {
+    "n": 42,
+    "form": "ὑπιδέσθαι",
+    "lemma": "ὑπειδόμην",
+    "english": "shrink from"
+   }
+  ]
+ },
+ "2.3": {
+  "greek": "Τὰ τῶν θεῶν προνοίας μεστά τὰ τῆς τύχης οὐκ ἄνευ φύσεως ἢ συγκλώσεως καὶ ἐπιπλοκῆς τῶν προνοίᾳ διοικουμένων πάντα ἐκεῖθεν ῥεῖ πρόσεστι δὲ τὸ ἀναγκαῖον καὶ τὸ τῷ ὅλῳ κόσμῳ συμφέρον, οὗ μέρος εἶ παντὶ δὲ φύσεως μέρει ἀγαθόν, ὃ φέρει ἡ τοῦ ὅλου φύσις καὶ ὃ ἐκείνης ἐστὶ σωστικόν σῴζουσι δὲ κόσμον, ὥσπερ αἱ τῶν στοιχείων, οὕτως καὶ αἱ τῶν συγκριμάτων μεταβολαί ταῦτά σοι ἀρκείτω καὶ δόγματα ἔστω τὴν δὲ τῶν βιβλίων δίψαν ῥῖψον, ἵνα μὴ γογγύζων ἀποθάνῃς, ἀλλὰ ἵλεως ἀληθῶς καὶ ἀπὸ καρδίας εὐχάριστος τοῖς θεοῖς.",
+  "long": "All that is from the gods is full of providence. That which is from fortune is not separated from nature or without an interweaving and involution with the things which are ordered by providence. From thence all things flow; and there is besides necessity, and that which is for the advantage of the whole universe, of which thou art a part. But that is good for every part of nature which the nature of the whole brings, and what serves to maintain this nature. Now the universe is preserved, as by the changes of the elements so by the changes of things compounded of the elements. Let these principles be enough for thee; let them always be fixed opinions. But cast away the thirst after books, that thou mayest not die murmuring, but cheerfully, truly, and from thy heart thankful to the gods.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "θεῶν",
+    "lemma": "θεός",
+    "english": "gods"
+   },
+   {
+    "n": 2,
+    "form": "προνοίας",
+    "lemma": "πρόνοια",
+    "english": "providence"
+   },
+   {
+    "n": 3,
+    "form": "μεστά",
+    "lemma": "μεστός",
+    "english": "full"
+   },
+   {
+    "n": 4,
+    "form": "τύχης",
+    "lemma": "τύχη",
+    "english": "fortune"
+   },
+   {
+    "n": 5,
+    "form": "φύσεως",
+    "lemma": "φύσις",
+    "english": "nature"
+   },
+   {
+    "n": 6,
+    "form": "συγκλώσεως",
+    "lemma": "σύγκλωσις",
+    "english": "interweaving"
+   },
+   {
+    "n": 7,
+    "form": "ἐπιπλοκῆς",
+    "lemma": "ἐπιπλοκή",
+    "english": "involution"
+   },
+   {
+    "n": 8,
+    "form": "διοικουμένων",
+    "lemma": "διοικέω",
+    "english": "ordered"
+   },
+   {
+    "n": 9,
+    "form": "ἐκεῖθεν",
+    "lemma": "ἐκεῖθεν",
+    "english": "From thence"
+   },
+   {
+    "n": 10,
+    "form": "ῥεῖ",
+    "lemma": "ῥέω",
+    "english": "flow"
+   },
+   {
+    "n": 11,
+    "form": "πρόσεστι",
+    "lemma": "πρόσειμι",
+    "english": "there is besides"
+   },
+   {
+    "n": 12,
+    "form": "ἀναγκαῖον",
+    "lemma": "ἀναγκαῖος",
+    "english": "necessity"
+   },
+   {
+    "n": 13,
+    "form": "ὅλῳ",
+    "lemma": "ὅλος",
+    "english": "whole"
+   },
+   {
+    "n": 14,
+    "form": "κόσμῳ",
+    "lemma": "κόσμος",
+    "english": "universe"
+   },
+   {
+    "n": 15,
+    "form": "συμφέρον",
+    "lemma": "συμφέρω",
+    "english": "advantage"
+   },
+   {
+    "n": 16,
+    "form": "μέρος",
+    "lemma": "μέρος",
+    "english": "part"
+   },
+   {
+    "n": 17,
+    "form": "ἀγαθόν",
+    "lemma": "ἀγαθός",
+    "english": "good"
+   },
+   {
+    "n": 18,
+    "form": "φέρει",
+    "lemma": "φέρω",
+    "english": "brings"
+   },
+   {
+    "n": 19,
+    "form": "σωστικόν",
+    "lemma": "σωστικός",
+    "english": "serves to maintain"
+   },
+   {
+    "n": 20,
+    "form": "σῴζουσι",
+    "lemma": "σῴζω",
+    "english": "preserved"
+   },
+   {
+    "n": 21,
+    "form": "στοιχείων",
+    "lemma": "στοιχεῖον",
+    "english": "elements"
+   },
+   {
+    "n": 22,
+    "form": "συγκριμάτων",
+    "lemma": "σύγκριμα",
+    "english": "things compounded"
+   },
+   {
+    "n": 23,
+    "form": "μεταβολαί",
+    "lemma": "μεταβολή",
+    "english": "changes"
+   },
+   {
+    "n": 24,
+    "form": "ἀρκείτω",
+    "lemma": "ἀρκέω",
+    "english": "be enough"
+   },
+   {
+    "n": 25,
+    "form": "δόγματα",
+    "lemma": "δόγμα",
+    "english": "fixed opinions"
+   },
+   {
+    "n": 26,
+    "form": "βιβλίων",
+    "lemma": "βιβλίον",
+    "english": "books"
+   },
+   {
+    "n": 27,
+    "form": "δίψαν",
+    "lemma": "δίψα",
+    "english": "thirst"
+   },
+   {
+    "n": 28,
+    "form": "ῥῖψον",
+    "lemma": "ῥίπτω",
+    "english": "cast away"
+   },
+   {
+    "n": 29,
+    "form": "γογγύζων",
+    "lemma": "γογγύζω",
+    "english": "murmuring"
+   },
+   {
+    "n": 30,
+    "form": "ἀποθάνῃς",
+    "lemma": "ἀποθνῄσκω",
+    "english": "die"
+   },
+   {
+    "n": 31,
+    "form": "ἵλεως",
+    "lemma": "ἵλαος",
+    "english": "cheerfully"
+   },
+   {
+    "n": 32,
+    "form": "ἀληθῶς",
+    "lemma": "ἀληθής",
+    "english": "truly"
+   },
+   {
+    "n": 33,
+    "form": "καρδίας",
+    "lemma": "καρδία",
+    "english": "heart"
+   },
+   {
+    "n": 34,
+    "form": "εὐχάριστος",
+    "lemma": "εὐχάριστος",
+    "english": "thankful"
+   }
+  ]
+ },
+ "2.4": {
+  "greek": "Μέμνησο ἐκ πόσου ταῦτα ἀναβάλλῃ καὶ ὁποσάκις προθεσμίας λαβὼν παρὰ τῶν θεῶν οὐ χρᾷ αὐταῖς δεῖ δὲ ἤδη ποτὲ αἰσθέσθαι τίνος κόσμου μέρος εἶ καὶ τίνος διοικοῦντος τὸν κόσμον ἀπόρροια ὑπέστης καὶ ὅτι ὅρος ἐστί σοι περιγεγραμμένος τοῦ χρόνου, ᾧ ἐὰν εἰς τὸ ἀπαιθριάσαι μὴ χρήσῃ, οἰχήσεται οἰχήσῃ καὶ αὖθις οὐκ ἐξέσται.",
+  "long": "Remember how long thou hast been putting off these things, and how often thou hast received an opportunity from the gods, and yet dost not use it. Thou must now at last perceive of what universe thou art a part, and of what administrator of the universe thy existence is an efflux, and that a limit of time is fixed for thee, which if thou dost not use for clearing away the clouds from thy mind, it will go and thou wilt go, and it will never return.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "Μέμνησο",
+    "lemma": "μιμνῄσκω",
+    "english": "Remember"
+   },
+   {
+    "n": 2,
+    "form": "ἀναβάλλῃ",
+    "lemma": "ἀναβάλλω",
+    "english": "putting off"
+   },
+   {
+    "n": 3,
+    "form": "ὁποσάκις",
+    "lemma": "ὁποσάκις",
+    "english": "how often"
+   },
+   {
+    "n": 4,
+    "form": "προθεσμίας",
+    "lemma": "προθεσμία",
+    "english": "opportunity"
+   },
+   {
+    "n": 5,
+    "form": "λαβὼν",
+    "lemma": "λαμβάνω",
+    "english": "received"
+   },
+   {
+    "n": 6,
+    "form": "θεῶν",
+    "lemma": "θεός",
+    "english": "gods"
+   },
+   {
+    "n": 7,
+    "form": "χρᾷ",
+    "lemma": "χράω",
+    "english": "use"
+   },
+   {
+    "n": 8,
+    "form": "δεῖ",
+    "lemma": "δεῖ",
+    "english": "must"
+   },
+   {
+    "n": 9,
+    "form": "ἤδη",
+    "lemma": "ἤδη",
+    "english": "now"
+   },
+   {
+    "n": 10,
+    "form": "ποτὲ",
+    "lemma": "ποτέ",
+    "english": "at last"
+   },
+   {
+    "n": 11,
+    "form": "αἰσθέσθαι",
+    "lemma": "αἰσθάνομαι",
+    "english": "perceive"
+   },
+   {
+    "n": 12,
+    "form": "κόσμου",
+    "lemma": "κόσμος",
+    "english": "universe"
+   },
+   {
+    "n": 13,
+    "form": "μέρος",
+    "lemma": "μέρος",
+    "english": "part"
+   },
+   {
+    "n": 14,
+    "form": "διοικοῦντος",
+    "lemma": "διοικέω",
+    "english": "administrator"
+   },
+   {
+    "n": 15,
+    "form": "ἀπόρροια",
+    "lemma": "ἀπόρροια",
+    "english": "efflux"
+   },
+   {
+    "n": 16,
+    "form": "ὑπέστης",
+    "lemma": "ὑφίστημι",
+    "english": "existence"
+   },
+   {
+    "n": 17,
+    "form": "ὅρος",
+    "lemma": "ὅρος",
+    "english": "limit"
+   },
+   {
+    "n": 18,
+    "form": "περιγεγραμμένος",
+    "lemma": "περιγράφω",
+    "english": "fixed"
+   },
+   {
+    "n": 19,
+    "form": "χρόνου",
+    "lemma": "χρόνος",
+    "english": "time"
+   },
+   {
+    "n": 20,
+    "form": "ἀπαιθριάσαι",
+    "lemma": "ἀπαιθριάζω",
+    "english": "clearing away the clouds"
+   },
+   {
+    "n": 21,
+    "form": "οἰχήσεται",
+    "lemma": "οἴχομαι",
+    "english": "go"
+   }
+  ]
+ },
+ "2.5": {
+  "greek": "Πάσης ὥρας φρόντιζε στιβαρῶς ὡς Ῥωμαῖος καὶ ἄρρην τὸ ἐν χερσὶ μετὰ τῆς ἀκριβοῦς καὶ ἀπλάστου σεμνότητος καὶ φιλοστοργίας καὶ ἐλευθερίας καὶ δικαιότητος πράσσειν καὶ σχολὴν σαυτῷ ἀπὸ πασῶν τῶν ἄλλων φαντασιῶν πορίζειν ποριεῖς δέ, ἂν ὡς ἐσχάτην τοῦ βίου ἑκάστην πρᾶξιν ἐνεργῇς, ἀπηλλαγμένος πάσης εἰκαιότητος καὶ ἐμπαθοῦς ἀποστροφῆς ἀπὸ τοῦ αἱροῦντος λόγου καὶ ὑποκρίσεως καὶ φιλαυτίας καὶ δυσαρεστήσεως πρὸς τὰ συμμεμοιραμένα ὁρᾷς πῶς ὀλίγα ἐστίν, ὧν κρατήσας τις δύναται εὔρουν καὶ θεουδῆ βιῶσαι βίον καὶ γὰρ οἱ θεοὶ πλέον οὐδὲν ἀπαιτήσουσι παρὰ τοῦ ταῦτα φυλάσσοντος.",
+  "long": "Every moment think steadily as a Roman and a man to do what thou hast in hand with perfect and simple dignity, and feeling of affection, and freedom, and justice, and to give thyself relief from all other thoughts. And thou wilt give thyself relief if thou doest every act of thy life as if it were the last, laying aside all carelessness and passionate aversion from the commands of reason, and all hypocrisy, and self-love, and discontent with the portion which has been given to thee. Thou seest how few the things are, the which if a man lays hold of, he is able to live a life which flows in quiet, and is like the existence of the gods; for the gods on their part will require nothing more from him who observes these things.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ὥρας",
+    "lemma": "ὥρα",
+    "english": "moment"
+   },
+   {
+    "n": 2,
+    "form": "φρόντιζε",
+    "lemma": "φροντίζω",
+    "english": "think"
+   },
+   {
+    "n": 3,
+    "form": "στιβαρῶς",
+    "lemma": "στιβαρός",
+    "english": "steadily"
+   },
+   {
+    "n": 4,
+    "form": "ἄρρην",
+    "lemma": "ἄρσην",
+    "english": "man"
+   },
+   {
+    "n": 5,
+    "form": "χερσὶ",
+    "lemma": "χείρ",
+    "english": "in hand"
+   },
+   {
+    "n": 6,
+    "form": "ἀκριβοῦς",
+    "lemma": "ἀκριβής",
+    "english": "perfect"
+   },
+   {
+    "n": 7,
+    "form": "ἀπλάστου",
+    "lemma": "ἄπλαστος",
+    "english": "simple"
+   },
+   {
+    "n": 8,
+    "form": "σεμνότητος",
+    "lemma": "σεμνότης",
+    "english": "dignity"
+   },
+   {
+    "n": 9,
+    "form": "φιλοστοργίας",
+    "lemma": "φιλοστοργία",
+    "english": "feeling of affection"
+   },
+   {
+    "n": 10,
+    "form": "ἐλευθερίας",
+    "lemma": "ἐλευθερία",
+    "english": "freedom"
+   },
+   {
+    "n": 11,
+    "form": "δικαιότητος",
+    "lemma": "δικαιότης",
+    "english": "justice"
+   },
+   {
+    "n": 12,
+    "form": "πράσσειν",
+    "lemma": "πράσσω",
+    "english": "to do"
+   },
+   {
+    "n": 13,
+    "form": "σχολὴν",
+    "lemma": "σχολή",
+    "english": "relief"
+   },
+   {
+    "n": 14,
+    "form": "φαντασιῶν",
+    "lemma": "φαντασία",
+    "english": "thoughts"
+   },
+   {
+    "n": 15,
+    "form": "πορίζειν",
+    "lemma": "πορίζω",
+    "english": "to give"
+   },
+   {
+    "n": 16,
+    "form": "ἐσχάτην",
+    "lemma": "ἔσχατος",
+    "english": "last"
+   },
+   {
+    "n": 17,
+    "form": "βίου",
+    "lemma": "βίος",
+    "english": "life"
+   },
+   {
+    "n": 18,
+    "form": "πρᾶξιν",
+    "lemma": "πρᾶξις",
+    "english": "act"
+   },
+   {
+    "n": 19,
+    "form": "ἐνεργῇς",
+    "lemma": "ἐνεργέω",
+    "english": "doest"
+   },
+   {
+    "n": 20,
+    "form": "ἀπηλλαγμένος",
+    "lemma": "ἀπαλλαξείω",
+    "english": "laying aside"
+   },
+   {
+    "n": 21,
+    "form": "εἰκαιότητος",
+    "lemma": "εἰκαιότης",
+    "english": "carelessness"
+   },
+   {
+    "n": 22,
+    "form": "ἐμπαθοῦς",
+    "lemma": "ἐμπαθής",
+    "english": "passionate"
+   },
+   {
+    "n": 23,
+    "form": "ἀποστροφῆς",
+    "lemma": "ἀποστροφή",
+    "english": "aversion"
+   },
+   {
+    "n": 24,
+    "form": "αἱροῦντος",
+    "lemma": "αἱρέω",
+    "english": "commands"
+   },
+   {
+    "n": 25,
+    "form": "λόγου",
+    "lemma": "λόγος",
+    "english": "reason"
+   },
+   {
+    "n": 26,
+    "form": "ὑποκρίσεως",
+    "lemma": "ὑπόκρισις",
+    "english": "hypocrisy"
+   },
+   {
+    "n": 27,
+    "form": "φιλαυτίας",
+    "lemma": "φιλαυτία",
+    "english": "self-love"
+   },
+   {
+    "n": 28,
+    "form": "δυσαρεστήσεως",
+    "lemma": "δυσαρέστησις",
+    "english": "discontent"
+   },
+   {
+    "n": 29,
+    "form": "συμμεμοιραμένα",
+    "lemma": "συμμοιράω",
+    "english": "portion"
+   },
+   {
+    "n": 30,
+    "form": "ὁρᾷς",
+    "lemma": "ὁράω",
+    "english": "seest"
+   },
+   {
+    "n": 31,
+    "form": "πῶς",
+    "lemma": "πῶς",
+    "english": "how"
+   },
+   {
+    "n": 32,
+    "form": "ὀλίγα",
+    "lemma": "ὀλίγος",
+    "english": "few"
+   },
+   {
+    "n": 33,
+    "form": "κρατήσας",
+    "lemma": "κρατέω",
+    "english": "lays hold of"
+   },
+   {
+    "n": 34,
+    "form": "δύναται",
+    "lemma": "δύναμαι",
+    "english": "is able"
+   },
+   {
+    "n": 35,
+    "form": "εὔρουν",
+    "lemma": "ἐύρρους",
+    "english": "flows in quiet"
+   },
+   {
+    "n": 36,
+    "form": "θεουδῆ",
+    "lemma": "θεουδής",
+    "english": "like the existence of the gods"
+   },
+   {
+    "n": 37,
+    "form": "βιῶσαι",
+    "lemma": "βιόω",
+    "english": "live"
+   },
+   {
+    "n": 38,
+    "form": "θεοὶ",
+    "lemma": "θεός",
+    "english": "gods"
+   },
+   {
+    "n": 39,
+    "form": "πλέον",
+    "lemma": "πλέος",
+    "english": "more"
+   },
+   {
+    "n": 40,
+    "form": "ἀπαιτήσουσι",
+    "lemma": "ἀπαιτέω",
+    "english": "require"
+   },
+   {
+    "n": 41,
+    "form": "φυλάσσοντος",
+    "lemma": "φυλάσσω",
+    "english": "observes"
+   }
+  ]
+ },
+ "2.6": {
+  "greek": "Ὕβριζε, ὕβριζε σεαυτήν, ὦ ψυχή τοῦ δὲ τιμῆσαι σεαυτὴν οὐκέτι καιρὸν ἕξεις εἷς γὰρ ὁ βίος ἑκάστῳ, οὗτος δέ σοι σχεδὸν διήνυσται, μὴ αἰδουμένῃ σεαυτήν, ἀλλ’ ἐν ταῖς ἄλλων ψυχαῖς τιθεμένῃ τὴν σὴν εὐμοιρίαν.",
+  "long": "Do wrong[A] to thyself, do wrong to thyself, my soul; but thou wilt no longer have the opportunity of honoring thyself. Every man's life is sufficient.+ But thine is nearly finished, though thy soul reverences not itself, but places thy felicity in the souls of others.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "Ὕβριζε",
+    "lemma": "ὑβρίζω",
+    "english": "Do wrong"
+   },
+   {
+    "n": 2,
+    "form": "ψυχή",
+    "lemma": "ψυχή",
+    "english": "soul"
+   },
+   {
+    "n": 3,
+    "form": "τιμῆσαι",
+    "lemma": "τιμάω",
+    "english": "honoring"
+   },
+   {
+    "n": 4,
+    "form": "οὐκέτι",
+    "lemma": "οὐκέτι",
+    "english": "no longer"
+   },
+   {
+    "n": 5,
+    "form": "καιρὸν",
+    "lemma": "καιρός",
+    "english": "opportunity"
+   },
+   {
+    "n": 6,
+    "form": "ἕξεις",
+    "lemma": "ἔχω",
+    "english": "have"
+   },
+   {
+    "n": 7,
+    "form": "βίος",
+    "lemma": "βίος",
+    "english": "life"
+   },
+   {
+    "n": 8,
+    "form": "σχεδὸν",
+    "lemma": "σχεδόν",
+    "english": "nearly"
+   },
+   {
+    "n": 9,
+    "form": "διήνυσται",
+    "lemma": "διανύω",
+    "english": "finished"
+   },
+   {
+    "n": 10,
+    "form": "αἰδουμένῃ",
+    "lemma": "αἰδέομαι",
+    "english": "reverences"
+   },
+   {
+    "n": 11,
+    "form": "τιθεμένῃ",
+    "lemma": "τίθημι",
+    "english": "places"
+   },
+   {
+    "n": 12,
+    "form": "σὴν",
+    "lemma": "σός",
+    "english": "thy"
+   },
+   {
+    "n": 13,
+    "form": "εὐμοιρίαν",
+    "lemma": "εὐμοιρία",
+    "english": "felicity"
+   }
+  ]
+ },
+ "2.7": {
+  "greek": "Περισπᾷ τί σε τὰ ἔξωθεν ἐμπίπτοντα καὶ σχολὴν πάρεχε σεαυτῷ τοῦ προσμανθάνειν ἀγαθόν τι καὶ παῦσαι ῥεμβόμενος ἤδη δὲ καὶ τὴν ἑτέραν περιφορὰν φυλακτέον ληροῦσι γὰρ καὶ διὰ πράξεων οἱ κεκμηκότες τῷ βίῳ καὶ μὴ ἔχοντες σκοπόν, ἐφ’ ὃν πᾶσαν ὁρμὴν καὶ καθάπαξ φαντασίαν ἀπευθύνουσιν.",
+  "long": "Do the things external which fall upon thee distract thee? Give thyself time to learn something new and good, and cease to be whirled around. But then thou must also avoid being carried about the other way; for those too are triflers who have wearied themselves in life by their activity, and yet have no object to which to direct every movement, and, in a word, all their thoughts.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "Περισπᾷ",
+    "lemma": "περισπάω",
+    "english": "distract"
+   },
+   {
+    "n": 2,
+    "form": "ἔξωθεν",
+    "lemma": "ἔξωθεν",
+    "english": "external"
+   },
+   {
+    "n": 3,
+    "form": "ἐμπίπτοντα",
+    "lemma": "ἐμπίπτω",
+    "english": "fall upon"
+   },
+   {
+    "n": 4,
+    "form": "σχολὴν",
+    "lemma": "σχολή",
+    "english": "time"
+   },
+   {
+    "n": 5,
+    "form": "πάρεχε",
+    "lemma": "παρέχω",
+    "english": "Give"
+   },
+   {
+    "n": 6,
+    "form": "προσμανθάνειν",
+    "lemma": "προσμανθάνω",
+    "english": "to learn"
+   },
+   {
+    "n": 7,
+    "form": "ἀγαθόν",
+    "lemma": "ἀγαθός",
+    "english": "good"
+   },
+   {
+    "n": 8,
+    "form": "παῦσαι",
+    "lemma": "παύω",
+    "english": "cease"
+   },
+   {
+    "n": 9,
+    "form": "ῥεμβόμενος",
+    "lemma": "ῥέμβομαι",
+    "english": "whirled around"
+   },
+   {
+    "n": 11,
+    "form": "περιφορὰν",
+    "lemma": "περιφορά",
+    "english": "being carried about"
+   },
+   {
+    "n": 12,
+    "form": "φυλακτέον",
+    "lemma": "φυλακτέος",
+    "english": "avoid"
+   },
+   {
+    "n": 13,
+    "form": "ληροῦσι",
+    "lemma": "ληρέω",
+    "english": "triflers"
+   },
+   {
+    "n": 14,
+    "form": "πράξεων",
+    "lemma": "πρᾶξις",
+    "english": "activity"
+   },
+   {
+    "n": 15,
+    "form": "κεκμηκότες",
+    "lemma": "κάμνω",
+    "english": "wearied"
+   },
+   {
+    "n": 16,
+    "form": "βίῳ",
+    "lemma": "βίος",
+    "english": "life"
+   },
+   {
+    "n": 17,
+    "form": "ἔχοντες",
+    "lemma": "ἔχω",
+    "english": "have"
+   },
+   {
+    "n": 18,
+    "form": "σκοπόν",
+    "lemma": "σκοπός",
+    "english": "object"
+   },
+   {
+    "n": 19,
+    "form": "ὁρμὴν",
+    "lemma": "ὁρμή",
+    "english": "movement"
+   },
+   {
+    "n": 20,
+    "form": "καθάπαξ",
+    "lemma": "καθάπαξ",
+    "english": "in a word"
+   },
+   {
+    "n": 21,
+    "form": "φαντασίαν",
+    "lemma": "φαντασία",
+    "english": "thoughts"
+   },
+   {
+    "n": 22,
+    "form": "ἀπευθύνουσιν",
+    "lemma": "ἀπευθύνω",
+    "english": "direct"
+   }
+  ]
+ },
+ "2.8": {
+  "greek": "Παρὰ μὲν τὸ μὴ ἐφιστάνειν, τί ἐν τῇ ἄλλου ψυχῇ γίνεται, οὐ ῥᾳδίως τις ὤφθη κακοδαιμονῶν τοὺς δὲ τοῖς τῆς ἰδίας ψυχῆς κινήμασι μὴ παρακολουθοῦντας ἀνάγκη κακοδαιμονεῖν.",
+  "long": "Through not observing what is in the mind of another a man has seldom been seen to be unhappy; but those who do not observe the movements of their own minds must of necessity be unhappy.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἐφιστάνειν",
+    "lemma": "ἐφιστάνω",
+    "english": "observing"
+   },
+   {
+    "n": 2,
+    "form": "ψυχῇ",
+    "lemma": "ψυχή",
+    "english": "mind"
+   },
+   {
+    "n": 4,
+    "form": "ῥᾳδίως",
+    "lemma": "ῥᾴδιος",
+    "english": "seldom"
+   },
+   {
+    "n": 5,
+    "form": "ὤφθη",
+    "lemma": "ὁράω",
+    "english": "seen"
+   },
+   {
+    "n": 6,
+    "form": "κακοδαιμονῶν",
+    "lemma": "κακοδαιμονέω",
+    "english": "unhappy"
+   },
+   {
+    "n": 7,
+    "form": "ἰδίας",
+    "lemma": "ἴδιος",
+    "english": "own"
+   },
+   {
+    "n": 8,
+    "form": "κινήμασι",
+    "lemma": "κίνημα",
+    "english": "movements"
+   },
+   {
+    "n": 9,
+    "form": "παρακολουθοῦντας",
+    "lemma": "παρακολουθέω",
+    "english": "observe"
+   },
+   {
+    "n": 10,
+    "form": "ἀνάγκη",
+    "lemma": "ἀνάγκη",
+    "english": "of necessity"
+   },
+   {
+    "n": 11,
+    "form": "κακοδαιμονεῖν",
+    "lemma": "κακοδαιμονάω",
+    "english": "unhappy"
+   }
+  ]
+ },
+ "2.9": {
+  "greek": "Τούτων ἀεὶ δεῖ μεμνῆσθαι, τίς ἡ τῶν ὅλων φύσις καὶ τίς ἡ ἐμὴ καὶ πῶς αὕτη πρὸς ἐκείνην ἔχουσα καὶ ὁποῖόν τι μέρος ὁποίου τοῦ ὅλου οὖσα καὶ ὅτι οὐδεὶς ὁ κωλύων τὰ ἀκόλουθα τῇ φύσει, ἧς μέρος εἶ, πράσσειν τε ἀεὶ καὶ λέγειν.",
+  "long": "This thou must always bear in mind, what is the nature of the whole, and what is my nature, and how this is related to that, and what kind of a part it is of what kind of a whole, and that there is no one who hinders thee from always doing and saying the things which are according to the nature of which thou art a part.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί",
+    "english": "always"
+   },
+   {
+    "n": 2,
+    "form": "δεῖ",
+    "lemma": "δεῖ",
+    "english": "must"
+   },
+   {
+    "n": 3,
+    "form": "μεμνῆσθαι",
+    "lemma": "μιμνῄσκω",
+    "english": "bear in mind"
+   },
+   {
+    "n": 4,
+    "form": "ὅλων",
+    "lemma": "ὅλος",
+    "english": "whole"
+   },
+   {
+    "n": 5,
+    "form": "φύσις",
+    "lemma": "φύσις",
+    "english": "nature"
+   },
+   {
+    "n": 6,
+    "form": "ἐμὴ",
+    "lemma": "ἐμός",
+    "english": "my"
+   },
+   {
+    "n": 7,
+    "form": "πῶς",
+    "lemma": "πῶς",
+    "english": "how"
+   },
+   {
+    "n": 8,
+    "form": "ἔχουσα",
+    "lemma": "ἔχω",
+    "english": "related"
+   },
+   {
+    "n": 9,
+    "form": "μέρος",
+    "lemma": "μέρος",
+    "english": "part"
+   },
+   {
+    "n": 10,
+    "form": "κωλύων",
+    "lemma": "κωλύω",
+    "english": "hinders"
+   },
+   {
+    "n": 11,
+    "form": "ἀκόλουθα",
+    "lemma": "ἀκόλουθος",
+    "english": "according to"
+   },
+   {
+    "n": 12,
+    "form": "πράσσειν",
+    "lemma": "πράσσω",
+    "english": "doing"
+   },
+   {
+    "n": 13,
+    "form": "λέγειν",
+    "lemma": "λέγω",
+    "english": "saying"
+   }
+  ]
+ },
+ "2.10": {
+  "greek": "Φιλοσόφως ὁ Θεόφραστος ἐν τῇ συγκρίσει τῶν ἁμαρτημάτων, ὡς ἄν τις κοινότερον τὰ τοιαῦτα συγκρίνειε, φησὶ βαρύτερα εἶναι τὰ κατ’ ἐπιθυμίαν πλημμελούμενα τῶν κατὰ θυμόν ὁ γὰρ θυμούμενος μετά τινος λύπης καὶ λεληθυίας συστολῆς φαίνεται τὸν λόγον ἀποστρεφόμενος ὁ δὲ κατ’ ἐπιθυμίαν ἁμαρτάνων, ὑφ’ ἡδονῆς ἡττώμενος ἀκολαστότερός πως φαίνεται καὶ θηλύτερος ἐν ταῖς ἁμαρτίαις ὀρθῶς οὖν καὶ φιλοσοφίας ἀξίως ἔφη μείζονος ἐγκλήματος ἔχεσθαι τὸ μεθ’ ἡδονῆς ἁμαρτανόμενον ἤπερ τὸ μετὰ λύπης ὅλως τε ὁ μὲν προηδικημένῳ μᾶλλον ἔοικε καὶ διὰ λύπης ἠναγκασμένῳ θυμωθῆναι ὁ δὲ αὐτόθεν πρὸς τὸ ἀδικεῖν ὥρμηται, φερόμενος ἐπὶ τὸ πρᾶξαί τι κατ’ ἐπιθυμίαν.",
+  "long": "Theophrastus, in his comparison of bad acts--such a comparison as one would make in accordance with the common notions of mankind--says, like a true philosopher, that the offenses which are committed through desire are more blamable than those which are committed through anger. For he who is excited by anger seems to turn away from reason with a certain pain and unconscious contraction; but he who offends through desire, being overpowered by pleasure, seems to be in a manner more intemperate and more womanish in his offences. Rightly, then, and in a way worthy of philosophy, he said that the offence which is committed with pleasure is more blamable than that which is committed with pain; and on the whole the one is more like a person who has been first wronged and through pain is compelled to be angry, but the other is moved by his own impulse to do wrong, being carried towards doing something by desire.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "Φιλοσόφως",
+    "lemma": "φιλόσοφος",
+    "english": "like a true philosopher"
+   },
+   {
+    "n": 2,
+    "form": "συγκρίσει",
+    "lemma": "σύγκρισις",
+    "english": "comparison"
+   },
+   {
+    "n": 3,
+    "form": "ἁμαρτημάτων",
+    "lemma": "ἁμάρτημα",
+    "english": "bad acts"
+   },
+   {
+    "n": 4,
+    "form": "κοινότερον",
+    "lemma": "κοινός",
+    "english": "common notions"
+   },
+   {
+    "n": 6,
+    "form": "φησὶ",
+    "lemma": "φημί",
+    "english": "says"
+   },
+   {
+    "n": 7,
+    "form": "βαρύτερα",
+    "lemma": "βαρύς",
+    "english": "more blamable"
+   },
+   {
+    "n": 8,
+    "form": "ἐπιθυμίαν",
+    "lemma": "ἐπιθυμία",
+    "english": "desire"
+   },
+   {
+    "n": 9,
+    "form": "πλημμελούμενα",
+    "lemma": "πλημμελέω",
+    "english": "offenses"
+   },
+   {
+    "n": 10,
+    "form": "θυμόν",
+    "lemma": "θυμός",
+    "english": "anger"
+   },
+   {
+    "n": 11,
+    "form": "θυμούμενος",
+    "lemma": "θυμόω",
+    "english": "excited by anger"
+   },
+   {
+    "n": 12,
+    "form": "λύπης",
+    "lemma": "λύπη",
+    "english": "pain"
+   },
+   {
+    "n": 13,
+    "form": "λεληθυίας",
+    "lemma": "λανθάνω",
+    "english": "unconscious"
+   },
+   {
+    "n": 14,
+    "form": "συστολῆς",
+    "lemma": "συστολή",
+    "english": "contraction"
+   },
+   {
+    "n": 15,
+    "form": "φαίνεται",
+    "lemma": "φαίνω",
+    "english": "seems"
+   },
+   {
+    "n": 16,
+    "form": "λόγον",
+    "lemma": "λόγος",
+    "english": "reason"
+   },
+   {
+    "n": 17,
+    "form": "ἀποστρεφόμενος",
+    "lemma": "ἀποστρέφω",
+    "english": "turn away"
+   },
+   {
+    "n": 18,
+    "form": "ἁμαρτάνων",
+    "lemma": "ἁμαρτάνω",
+    "english": "offends"
+   },
+   {
+    "n": 19,
+    "form": "ἡδονῆς",
+    "lemma": "ἡδονή",
+    "english": "pleasure"
+   },
+   {
+    "n": 20,
+    "form": "ἡττώμενος",
+    "lemma": "ἡσσάομαι",
+    "english": "overpowered"
+   },
+   {
+    "n": 21,
+    "form": "ἀκολαστότερός",
+    "lemma": "ἀκόλαστος",
+    "english": "more intemperate"
+   },
+   {
+    "n": 22,
+    "form": "πως",
+    "lemma": "πως",
+    "english": "in a manner"
+   },
+   {
+    "n": 23,
+    "form": "θηλύτερος",
+    "lemma": "θῆλυς",
+    "english": "more womanish"
+   },
+   {
+    "n": 24,
+    "form": "ἁμαρτίαις",
+    "lemma": "ἁμαρτία",
+    "english": "offences"
+   },
+   {
+    "n": 25,
+    "form": "ὀρθῶς",
+    "lemma": "ὀρθός",
+    "english": "Rightly"
+   },
+   {
+    "n": 26,
+    "form": "φιλοσοφίας",
+    "lemma": "φιλοσοφία",
+    "english": "philosophy"
+   },
+   {
+    "n": 27,
+    "form": "ἀξίως",
+    "lemma": "ἄξιος",
+    "english": "worthy"
+   },
+   {
+    "n": 31,
+    "form": "ὅλως",
+    "lemma": "ὅλος",
+    "english": "on the whole"
+   },
+   {
+    "n": 32,
+    "form": "προηδικημένῳ",
+    "lemma": "προαδικέω",
+    "english": "first wronged"
+   },
+   {
+    "n": 33,
+    "form": "μᾶλλον",
+    "lemma": "μᾶλλον",
+    "english": "more"
+   },
+   {
+    "n": 34,
+    "form": "ἔοικε",
+    "lemma": "ἔοικα",
+    "english": "like"
+   },
+   {
+    "n": 35,
+    "form": "ἠναγκασμένῳ",
+    "lemma": "ἀναγκάζω",
+    "english": "compelled"
+   },
+   {
+    "n": 37,
+    "form": "ἀδικεῖν",
+    "lemma": "ἀδικέω",
+    "english": "do wrong"
+   },
+   {
+    "n": 38,
+    "form": "ὥρμηται",
+    "lemma": "ὁρμάω",
+    "english": "moved"
+   },
+   {
+    "n": 39,
+    "form": "φερόμενος",
+    "lemma": "φέρω",
+    "english": "carried"
+   },
+   {
+    "n": 40,
+    "form": "πρᾶξαί",
+    "lemma": "πράσσω",
+    "english": "doing"
+   }
+  ]
+ },
+ "2.11": {
+  "greek": "Ὡς ἤδη δυνατοῦ ὄντος ἐξιέναι τοῦ βίου, οὕτως ἕκαστα ποιεῖν καὶ λέγειν καὶ διανοεῖσθαι τὸ δὲ ἐξ ἀνθρώπων ἀπελθεῖν, εἰ μὲν θεοὶ εἰσίν, οὐδὲν δεινόν κακῷ γάρ σε οὐκ ἂν περιβάλοιεν εἰ δὲ ἤτοι οὐκ εἰσὶν ἢ οὐ μέλει αὐτοῖς τῶν ἀνθρωπείων, τί μοι ζῆν ἐν κόσμῳ κενῷ θεῶν ἢ προνοίας κενῷ; ἀλλὰ καὶ εἰσὶ καὶ μέλει αὐτοῖς τῶν ἀνθρωπείων καὶ τοῖς μὲν κατ’ ἀλήθειαν κακοῖς ἵνα μὴ περιπίπτῃ ὁ ἄνθρωπος, ἐπ’ αὐτῷ τὸ πᾶν ἔθεντο τῶν δὲ λοιπῶν εἴ τι κακὸν ἦν, καὶ τοῦτο ἂν προείδοντο, ἵνα ἐπὶ παντὶ ᾖ τὸ μὴ περιπίπτειν αὐτῷ ὃ δὲ χείρω μὴ ποιεῖ ἄνθρωπον, πῶς ἂν τοῦτο βίον ἀνθρώπου χείρω ποιήσειεν; οὔτε δὲ κατ’ ἄγνοιαν οὔτε εἰδυῖα μέν, μὴ δυναμένη δὲ προφυλάξασθαι ἢ διορθώσασθαι ταῦτα ἡ τῶν ὅλων φύσις παρεῖδεν ἄν, οὔτ’ ἂν τηλικοῦτον ἥμαρτεν ἤτοι παρ’ ἀδυναμίαν ἢ παρ’ ἀτεχνίαν, ἵνα τὰ ἀγαθὰ καὶ τὰ κακὰ ἐπίσης τοῖς τε ἀγαθοῖς ἀνθρώποις καὶ τοῖς κακοῖς πεφυρμένως συμβαίνῃ. θάνατος δέ γε καὶ ζωή, δόξα καὶ ἀδοξία, πόνος καὶ ἡδονή, πλοῦτος καὶ πενία, πάντα ταῦτα ἐπίσης συμβαίνει ἀνθρώπων τοῖς τε ἀγαθοῖς καὶ τοῖς κακοῖς, οὔτε καλὰ ὄντα οὔτε αἰσχρά οὔτ’ ἄρ’ ἀγαθὰ οὔτε κακά ἐστι.",
+  "long": "Since it is possible[A] that thou mayest depart from life this very moment, regulate every act and thought accordingly.[B] But to go away from among men, if there are gods, is not a thing to be afraid of, for the gods will not involve thee in evil; but if indeed they do not exist, or if they have no concern about human affairs, what is it to me to live in a universe devoid of gods or devoid of providence? But in truth they do exist, and they do care for human things, and they have put all the means in man's power to enable him not to fall into real evils. And as to the rest, if there was anything evil, they would have provided for this also, that it should be altogether in a man's power not to fall into it. Now that which does not make a man worse, how can it make a man's life worse? But neither through ignorance, nor--having the knowledge but not the power to guard against or correct these things, is it possible that the nature of the universe has overlooked them; nor is it possible that it has made so great a mistake, either through want of power or want of skill, that good and evil should happen indiscriminately to the good and the bad. But death certainly, and life, honor and dishonor, pain and pleasure,--all these things equally happen to good men and bad, being things which make us neither better nor worse. Therefore they are neither good nor evil.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἤδη",
+    "lemma": "ἤδη",
+    "english": "this very moment"
+   },
+   {
+    "n": 2,
+    "form": "δυνατοῦ",
+    "lemma": "δυνατός",
+    "english": "possible"
+   },
+   {
+    "n": 3,
+    "form": "ἐξιέναι",
+    "lemma": "ἐξίημι",
+    "english": "depart"
+   },
+   {
+    "n": 4,
+    "form": "βίου",
+    "lemma": "βίος",
+    "english": "life"
+   },
+   {
+    "n": 5,
+    "form": "ποιεῖν",
+    "lemma": "ποιέω",
+    "english": "act"
+   },
+   {
+    "n": 7,
+    "form": "διανοεῖσθαι",
+    "lemma": "διανοέομαι",
+    "english": "thought"
+   },
+   {
+    "n": 8,
+    "form": "ἀνθρώπων",
+    "lemma": "ἄνθρωπος",
+    "english": "men"
+   },
+   {
+    "n": 9,
+    "form": "ἀπελθεῖν",
+    "lemma": "ἀπέρχομαι",
+    "english": "go away"
+   },
+   {
+    "n": 10,
+    "form": "θεοὶ",
+    "lemma": "θεός",
+    "english": "gods"
+   },
+   {
+    "n": 11,
+    "form": "δεινόν",
+    "lemma": "δεινός",
+    "english": "a thing to be afraid of"
+   },
+   {
+    "n": 12,
+    "form": "κακῷ",
+    "lemma": "κακός",
+    "english": "evil"
+   },
+   {
+    "n": 13,
+    "form": "περιβάλοιεν",
+    "lemma": "περιβάλλω",
+    "english": "involve"
+   },
+   {
+    "n": 14,
+    "form": "μέλει",
+    "lemma": "μέλω",
+    "english": "concern"
+   },
+   {
+    "n": 15,
+    "form": "ἀνθρωπείων",
+    "lemma": "ἀνθρώπειος",
+    "english": "human affairs"
+   },
+   {
+    "n": 16,
+    "form": "ζῆν",
+    "lemma": "ζάω",
+    "english": "live"
+   },
+   {
+    "n": 17,
+    "form": "κόσμῳ",
+    "lemma": "κόσμος",
+    "english": "universe"
+   },
+   {
+    "n": 18,
+    "form": "κενῷ",
+    "lemma": "κενός",
+    "english": "devoid"
+   },
+   {
+    "n": 19,
+    "form": "προνοίας",
+    "lemma": "πρόνοια",
+    "english": "providence"
+   },
+   {
+    "n": 20,
+    "form": "ἀλήθειαν",
+    "lemma": "ἀλήθεια",
+    "english": "real"
+   },
+   {
+    "n": 21,
+    "form": "περιπίπτῃ",
+    "lemma": "περιπίπτω",
+    "english": "fall into"
+   },
+   {
+    "n": 22,
+    "form": "ἔθεντο",
+    "lemma": "τίθημι",
+    "english": "put"
+   },
+   {
+    "n": 23,
+    "form": "λοιπῶν",
+    "lemma": "λοιπός",
+    "english": "rest"
+   },
+   {
+    "n": 24,
+    "form": "προείδοντο",
+    "lemma": "προοράω",
+    "english": "provided"
+   },
+   {
+    "n": 25,
+    "form": "χείρω",
+    "lemma": "χείρων",
+    "english": "worse"
+   },
+   {
+    "n": 26,
+    "form": "πῶς",
+    "lemma": "πῶς",
+    "english": "how"
+   },
+   {
+    "n": 27,
+    "form": "ἄγνοιαν",
+    "lemma": "ἄγνοια",
+    "english": "ignorance"
+   },
+   {
+    "n": 28,
+    "form": "εἰδυῖα",
+    "lemma": "οἶδα",
+    "english": "having the knowledge"
+   },
+   {
+    "n": 29,
+    "form": "δυναμένη",
+    "lemma": "δύναμαι",
+    "english": "power"
+   },
+   {
+    "n": 30,
+    "form": "προφυλάξασθαι",
+    "lemma": "προφυλάσσω",
+    "english": "guard against"
+   },
+   {
+    "n": 31,
+    "form": "διορθώσασθαι",
+    "lemma": "διορθόω",
+    "english": "correct"
+   },
+   {
+    "n": 32,
+    "form": "ὅλων",
+    "lemma": "ὅλος",
+    "english": "universe"
+   },
+   {
+    "n": 33,
+    "form": "φύσις",
+    "lemma": "φύσις",
+    "english": "nature"
+   },
+   {
+    "n": 34,
+    "form": "παρεῖδεν",
+    "lemma": "παροράω",
+    "english": "overlooked"
+   },
+   {
+    "n": 35,
+    "form": "ἥμαρτεν",
+    "lemma": "ἁμαρτάνω",
+    "english": "mistake"
+   },
+   {
+    "n": 36,
+    "form": "ἀδυναμίαν",
+    "lemma": "ἀδυναμία",
+    "english": "want of power"
+   },
+   {
+    "n": 37,
+    "form": "ἀτεχνίαν",
+    "lemma": "ἀτεχνία",
+    "english": "want of skill"
+   },
+   {
+    "n": 38,
+    "form": "ἀγαθὰ",
+    "lemma": "ἀγαθός",
+    "english": "good"
+   },
+   {
+    "n": 39,
+    "form": "ἐπίσης",
+    "lemma": "ἐπίσης",
+    "english": "equally"
+   },
+   {
+    "n": 40,
+    "form": "πεφυρμένως",
+    "lemma": "πεφυρμένως",
+    "english": "indiscriminately"
+   },
+   {
+    "n": 41,
+    "form": "συμβαίνῃ",
+    "lemma": "συμβαίνω",
+    "english": "happen"
+   },
+   {
+    "n": 42,
+    "form": "θάνατος",
+    "lemma": "θάνατος",
+    "english": "death"
+   },
+   {
+    "n": 43,
+    "form": "ζωή",
+    "lemma": "ζωή",
+    "english": "life"
+   },
+   {
+    "n": 44,
+    "form": "δόξα",
+    "lemma": "δόξα",
+    "english": "honor"
+   },
+   {
+    "n": 45,
+    "form": "ἀδοξία",
+    "lemma": "ἀδοξία",
+    "english": "dishonor"
+   },
+   {
+    "n": 46,
+    "form": "πόνος",
+    "lemma": "πόνος",
+    "english": "pain"
+   },
+   {
+    "n": 47,
+    "form": "ἡδονή",
+    "lemma": "ἡδονή",
+    "english": "pleasure"
+   }
+  ]
+ },
+ "2.12": {
+  "greek": "Πῶς πάντα ταχέως ἐναφανίζεται, τῷ μὲν κόσμῳ αὐτὰ τὰ σώματα, τῷ δὲ αἰῶνι αἱ μνῆμαι αὐτῶν οἶά ἐστι τὰ αἰσθητὰ πάντα καὶ μάλιστα τὰ ἡδονῇ δελεάζοντα ἢ τῷ πόνῳ φοβοῦντα ἢ τῷ τύφῳ διαβεβοημένα πῶς εὐτελῆ καὶ εὐκαταφρόνητα καὶ ῥυπαρὰ καὶ εὔφθαρτα καὶ νεκρά, νοερᾶς δυνάμεως ἐφιστάναι τί εἰσιν οὗτοι, ὧν αἱ ὑπολήψεις καὶ αἱ φωναὶ τὴν εὐδοξίαν παρέχουσι τί ἐστι τὸ ἀποθανεῖν, καὶ ὅτι, ἐάν τις αὐτὸ μόνον ἴδῃ καὶ τῷ μερισμῷ τῆς ἐννοίας διαλύσῃ τὰ ἐμφανταζόμενα αὐτῷ, οὐκέτι ἄλλο τι ὑπολήψεται αὐτὸ εἶναι ἢ φύσεως ἔργον φύσεως δὲ ἔργον εἴ τις φοβεῖται, παιδίον ἐστί τοῦτο μέντοι οὐ μόνον φύσεως ἔργον ἐστίν, ἀλλὰ καὶ συμφέρον αὐτῇ πῶς ἅπτεται θεοῦ ἄνθρωπος καὶ κατὰ τί ἑαυτοῦ μέρος καὶ ὅταν πῶς ἔχῃ διακέηται τὸ τοῦ ἀνθρώπου τοῦτο μόριον.",
+  "long": "How quickly all things disappear,--in the universe the bodies themselves, but in time the remembrance of them. What is the nature of all sensible things, and particularly those which attract with the bait of pleasure or terrify by pain, or are noised abroad by vapory fame; how worthless, and contemptible, and sordid, and perishable, and dead they are,--all this it is the part of the intellectual faculty to observe. To observe too who these are whose opinions and voices give reputation; what death is, and the fact that, if a man looks at it in itself, and by the abstractive power of reflection resolves into their parts all the things which present themselves to the imagination in it, he will then consider it to be nothing else than an operation of nature; and if any one is afraid of an operation of nature, he is a child. This, however, is not only an operation of nature, but it is also a thing which conduces to the purposes of nature. To observe too how man comes near to the Deity, and by what part of him, and when this part of man is so disposed+[1].",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "Πῶς",
+    "lemma": "πῶς",
+    "english": "How"
+   },
+   {
+    "n": 2,
+    "form": "ταχέως",
+    "lemma": "ταχύς",
+    "english": "quickly"
+   },
+   {
+    "n": 3,
+    "form": "ἐναφανίζεται",
+    "lemma": "ἐναφανίζω",
+    "english": "disappear"
+   },
+   {
+    "n": 4,
+    "form": "κόσμῳ",
+    "lemma": "κόσμος",
+    "english": "universe"
+   },
+   {
+    "n": 5,
+    "form": "σώματα",
+    "lemma": "σῶμα",
+    "english": "bodies"
+   },
+   {
+    "n": 6,
+    "form": "αἰῶνι",
+    "lemma": "αἰών",
+    "english": "time"
+   },
+   {
+    "n": 7,
+    "form": "μνῆμαι",
+    "lemma": "μνήμη",
+    "english": "remembrance"
+   },
+   {
+    "n": 9,
+    "form": "αἰσθητὰ",
+    "lemma": "αἰσθητός",
+    "english": "sensible things"
+   },
+   {
+    "n": 10,
+    "form": "μάλιστα",
+    "lemma": "μάλιστα",
+    "english": "particularly"
+   },
+   {
+    "n": 11,
+    "form": "ἡδονῇ",
+    "lemma": "ἡδονή",
+    "english": "pleasure"
+   },
+   {
+    "n": 12,
+    "form": "δελεάζοντα",
+    "lemma": "δελεάζω",
+    "english": "attract with the bait"
+   },
+   {
+    "n": 13,
+    "form": "πόνῳ",
+    "lemma": "πόνος",
+    "english": "pain"
+   },
+   {
+    "n": 14,
+    "form": "φοβοῦντα",
+    "lemma": "φοβέω",
+    "english": "terrify"
+   },
+   {
+    "n": 15,
+    "form": "τύφῳ",
+    "lemma": "τῦφος",
+    "english": "vapory fame"
+   },
+   {
+    "n": 16,
+    "form": "διαβεβοημένα",
+    "lemma": "διαβοάω",
+    "english": "noised abroad"
+   },
+   {
+    "n": 17,
+    "form": "εὐτελῆ",
+    "lemma": "εὐτελής",
+    "english": "worthless"
+   },
+   {
+    "n": 18,
+    "form": "εὐκαταφρόνητα",
+    "lemma": "εὐκαταφρόνητος",
+    "english": "contemptible"
+   },
+   {
+    "n": 19,
+    "form": "ῥυπαρὰ",
+    "lemma": "ῥυπαρός",
+    "english": "sordid"
+   },
+   {
+    "n": 20,
+    "form": "εὔφθαρτα",
+    "lemma": "εὔφθαρτος",
+    "english": "perishable"
+   },
+   {
+    "n": 21,
+    "form": "νεκρά",
+    "lemma": "νεκρός",
+    "english": "dead"
+   },
+   {
+    "n": 22,
+    "form": "νοερᾶς",
+    "lemma": "νοερός",
+    "english": "intellectual"
+   },
+   {
+    "n": 23,
+    "form": "δυνάμεως",
+    "lemma": "δύναμις",
+    "english": "faculty"
+   },
+   {
+    "n": 24,
+    "form": "ἐφιστάναι",
+    "lemma": "ἐφίστημι",
+    "english": "observe"
+   },
+   {
+    "n": 25,
+    "form": "ὑπολήψεις",
+    "lemma": "ὑπόληψις",
+    "english": "opinions"
+   },
+   {
+    "n": 26,
+    "form": "φωναὶ",
+    "lemma": "φωνή",
+    "english": "voices"
+   },
+   {
+    "n": 27,
+    "form": "εὐδοξίαν",
+    "lemma": "εὐδοξία",
+    "english": "reputation"
+   },
+   {
+    "n": 28,
+    "form": "παρέχουσι",
+    "lemma": "παρέχω",
+    "english": "give"
+   },
+   {
+    "n": 29,
+    "form": "ἀποθανεῖν",
+    "lemma": "ἀποθνῄσκω",
+    "english": "death"
+   },
+   {
+    "n": 30,
+    "form": "μόνον",
+    "lemma": "μόνος",
+    "english": "in itself"
+   },
+   {
+    "n": 31,
+    "form": "ἴδῃ",
+    "lemma": "εἶδον",
+    "english": "looks at"
+   },
+   {
+    "n": 32,
+    "form": "μερισμῷ",
+    "lemma": "μερισμός",
+    "english": "abstractive power"
+   },
+   {
+    "n": 33,
+    "form": "ἐννοίας",
+    "lemma": "ἔννοια",
+    "english": "reflection"
+   },
+   {
+    "n": 34,
+    "form": "διαλύσῃ",
+    "lemma": "διαλύω",
+    "english": "resolves into their parts"
+   },
+   {
+    "n": 35,
+    "form": "ἐμφανταζόμενα",
+    "lemma": "ἐμφαντάζομαι",
+    "english": "present themselves to the imagination"
+   },
+   {
+    "n": 37,
+    "form": "ὑπολήψεται",
+    "lemma": "ὑπολαμβάνω",
+    "english": "consider"
+   },
+   {
+    "n": 38,
+    "form": "φύσεως",
+    "lemma": "φύσις",
+    "english": "nature"
+   },
+   {
+    "n": 39,
+    "form": "ἔργον",
+    "lemma": "ἔργον",
+    "english": "operation"
+   },
+   {
+    "n": 40,
+    "form": "παιδίον",
+    "lemma": "παιδίον",
+    "english": "child"
+   },
+   {
+    "n": 41,
+    "form": "συμφέρον",
+    "lemma": "συμφέρω",
+    "english": "conduces"
+   },
+   {
+    "n": 42,
+    "form": "ἅπτεται",
+    "lemma": "ἅπτω",
+    "english": "comes near"
+   },
+   {
+    "n": 43,
+    "form": "θεοῦ",
+    "lemma": "θεός",
+    "english": "Deity"
+   },
+   {
+    "n": 44,
+    "form": "ἄνθρωπος",
+    "lemma": "ἄνθρωπος",
+    "english": "man"
+   },
+   {
+    "n": 45,
+    "form": "μέρος",
+    "lemma": "μέρος",
+    "english": "part"
+   },
+   {
+    "n": 47,
+    "form": "διακέηται",
+    "lemma": "διάκειμαι",
+    "english": "disposed"
+   },
+   {
+    "n": 48,
+    "form": "μόριον",
+    "lemma": "μόριον",
+    "english": "part"
+   }
+  ]
+ },
+ "2.13": {
+  "greek": "Οὐδὲν ἀθλιώτερον τοῦ πάντα κύκλῳ ἐκπεριερχομένου καὶ ʽτὰ νέρθεν γᾶς (φησὶν) ἐρευνῶντοςʼ καὶ τὰ ἐν ταῖς ψυχαῖς τῶν πλησίον διὰ τεκμάρσεως ζητοῦντος, μὴ αἰσθομένου δέ, ὅτι ἀρκεῖ πρὸς μόνῳ τῷ ἔνδον ἑαυτοῦ δαίμονι εἶναι καὶ τοῦτον γνησίως θεραπεύειν θεραπεία δὲ αὐτοῦ, καθαρὸν πάθους διατηρεῖν καὶ εἰκαιότητος καὶ δυσαρεστήσεως τῆς πρὸς τὰ ἐκ θεῶν καὶ ἀνθρώπων γινόμενα τὰ μὲν γὰρ ἐκ θεῶν αἰδέσιμα δι’ ἀρετήν τὰ δὲ ἐξ ἀνθρώπων φίλα διὰ συγγένειαν, ἔστι δὲ ὅτε καὶ τρόπον τινὰ ἐλεεινὰ δι’ ἄγνοιαν ἀγαθῶν καὶ κακῶν οὐκ ἐλάττων ἡ πήρωσις αὕτη τῆς στερισκούσης τοῦ διακρίνειν τὰ λευκὰ καὶ μέλανα.",
+  "long": "Nothing is more wretched than a man who traverses everything in a round, and pries into the things beneath the earth, as the poet[A] says, and seeks by conjecture what is in the minds of his neighbors, without perceiving that it is sufficient to attend to the daemon within him, and to reverence it sincerely. And reverence of the daemon consists in keeping it pure from passion and thoughtlessness, and dissatisfaction with what comes from gods and men. For the things from the gods merit veneration for their excellence; and the things from men should be dear to us by reason of kinship; and sometimes even, in a manner, they move our pity by reason of men's ignorance of good and bad; this defect being not less than that which deprives us of the power of distinguishing things that are white and black.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "ἀθλιώτερον",
+    "lemma": "ἄθλιος",
+    "english": "more wretched"
+   },
+   {
+    "n": 2,
+    "form": "κύκλῳ",
+    "lemma": "κύκλος",
+    "english": "in a round"
+   },
+   {
+    "n": 3,
+    "form": "ἐκπεριερχομένου",
+    "lemma": "ἐκπεριέρχομαι",
+    "english": "traverses"
+   },
+   {
+    "n": 4,
+    "form": "γᾶς",
+    "lemma": "γῆ",
+    "english": "earth"
+   },
+   {
+    "n": 5,
+    "form": "φησὶν",
+    "lemma": "φημί",
+    "english": "says"
+   },
+   {
+    "n": 6,
+    "form": "ἐρευνῶντοςʼ",
+    "lemma": "ἐρευνάω",
+    "english": "pries"
+   },
+   {
+    "n": 7,
+    "form": "ψυχαῖς",
+    "lemma": "ψυχή",
+    "english": "minds"
+   },
+   {
+    "n": 8,
+    "form": "τεκμάρσεως",
+    "lemma": "τέκμαρσις",
+    "english": "conjecture"
+   },
+   {
+    "n": 9,
+    "form": "ζητοῦντος",
+    "lemma": "ζητέω",
+    "english": "seeks"
+   },
+   {
+    "n": 10,
+    "form": "αἰσθομένου",
+    "lemma": "αἰσθάνομαι",
+    "english": "perceiving"
+   },
+   {
+    "n": 11,
+    "form": "ἀρκεῖ",
+    "lemma": "ἀρκέω",
+    "english": "sufficient"
+   },
+   {
+    "n": 13,
+    "form": "ἔνδον",
+    "lemma": "ἔνδον",
+    "english": "within"
+   },
+   {
+    "n": 14,
+    "form": "δαίμονι",
+    "lemma": "δαίμων",
+    "english": "daemon"
+   },
+   {
+    "n": 15,
+    "form": "γνησίως",
+    "lemma": "γνήσιος",
+    "english": "sincerely"
+   },
+   {
+    "n": 16,
+    "form": "θεραπεύειν",
+    "lemma": "θεραπεύω",
+    "english": "reverence"
+   },
+   {
+    "n": 17,
+    "form": "θεραπεία",
+    "lemma": "θεραπεία",
+    "english": "reverence"
+   },
+   {
+    "n": 18,
+    "form": "καθαρὸν",
+    "lemma": "καθαρός",
+    "english": "pure"
+   },
+   {
+    "n": 19,
+    "form": "πάθους",
+    "lemma": "πάθος",
+    "english": "passion"
+   },
+   {
+    "n": 20,
+    "form": "διατηρεῖν",
+    "lemma": "διατηρέω",
+    "english": "keeping"
+   },
+   {
+    "n": 21,
+    "form": "εἰκαιότητος",
+    "lemma": "εἰκαιότης",
+    "english": "thoughtlessness"
+   },
+   {
+    "n": 22,
+    "form": "δυσαρεστήσεως",
+    "lemma": "δυσαρέστησις",
+    "english": "dissatisfaction"
+   },
+   {
+    "n": 23,
+    "form": "θεῶν",
+    "lemma": "θεός",
+    "english": "gods"
+   },
+   {
+    "n": 24,
+    "form": "ἀνθρώπων",
+    "lemma": "ἄνθρωπος",
+    "english": "men"
+   },
+   {
+    "n": 25,
+    "form": "γινόμενα",
+    "lemma": "γίγνομαι",
+    "english": "comes"
+   },
+   {
+    "n": 26,
+    "form": "αἰδέσιμα",
+    "lemma": "αἰδέσιμος",
+    "english": "merit veneration"
+   },
+   {
+    "n": 27,
+    "form": "ἀρετήν",
+    "lemma": "ἀρετή",
+    "english": "excellence"
+   },
+   {
+    "n": 28,
+    "form": "φίλα",
+    "lemma": "φίλος",
+    "english": "dear"
+   },
+   {
+    "n": 29,
+    "form": "συγγένειαν",
+    "lemma": "συγγένεια",
+    "english": "kinship"
+   },
+   {
+    "n": 30,
+    "form": "τρόπον",
+    "lemma": "τρόπος",
+    "english": "in a manner"
+   },
+   {
+    "n": 31,
+    "form": "ἐλεεινὰ",
+    "lemma": "ἐλεεινός",
+    "english": "move our pity"
+   },
+   {
+    "n": 32,
+    "form": "ἄγνοιαν",
+    "lemma": "ἄγνοια",
+    "english": "ignorance"
+   },
+   {
+    "n": 33,
+    "form": "ἀγαθῶν",
+    "lemma": "ἀγαθός",
+    "english": "good"
+   },
+   {
+    "n": 34,
+    "form": "κακῶν",
+    "lemma": "κακός",
+    "english": "bad"
+   },
+   {
+    "n": 35,
+    "form": "ἐλάττων",
+    "lemma": "ἐλάσσων",
+    "english": "less"
+   },
+   {
+    "n": 36,
+    "form": "πήρωσις",
+    "lemma": "πήρωσις",
+    "english": "defect"
+   },
+   {
+    "n": 37,
+    "form": "στερισκούσης",
+    "lemma": "στερίσκω",
+    "english": "deprives"
+   },
+   {
+    "n": 38,
+    "form": "διακρίνειν",
+    "lemma": "διακρίνω",
+    "english": "distinguishing"
+   },
+   {
+    "n": 39,
+    "form": "λευκὰ",
+    "lemma": "λευκός",
+    "english": "white"
+   },
+   {
+    "n": 40,
+    "form": "μέλανα",
+    "lemma": "μέλας",
+    "english": "black"
+   }
+  ]
+ },
+ "2.14": {
+  "greek": "Κἂν τρὶς χίλια ἔτη βιώσεσθαι μέλλῃς, κἂν τοσαυτάκις μύρια, ὅμως μέμνησο ὅτι οὐδεὶς ἄλλον ἀποβάλλει βίον ἢ τοῦτον ὃν ζῇ, οὐδὲ ἄλλον ζῇ ἢ ὃν ἀποβάλλει εἰς ταὐτὸν οὖν καθίσταται τὸ μήκιστον τῷ βραχυτάτῳ τὸ γὰρ παρὸν πᾶσιν ἴσον καὶ τὸ ἀπολλύμενον οὖν ἴσον καὶ τὸ ἀποβαλλόμενον οὕτως ἀκαριαῖον ἀναφαίνεται οὔτε γὰρ τὸ παρῳχηκὸς οὔτε τὸ μέλλον ἀποβάλοι ἄν τις ὃ γὰρ οὐκ ἔχει, πῶς ἄν τις τοῦτο αὐτοῦ ἀφέλοιτο; τούτων οὖν τῶν δύο δεῖ μεμνῆσθαι ἑνὸς μέν, ὅτι πάντα ἐξ ἀιδίου ὁμοειδῆ καὶ ἀνακυκλούμενα καὶ οὐδὲν διαφέρει, πότερον ἐν ἑκατὸν ἔτεσιν ἢ ἐν διακοσίοις ἢ ἐν τῷ ἀπείρῳ τὰ αὐτά τις ὄψεται ἑτέρου δέ, ὅτι καὶ ὁ πολυχρονιώτατος καὶ ὁ τάχιστα τεθνηξόμενος τὸ ἴσον ἀποβάλλει τὸ γὰρ παρόν ἐστι μόνον, οὗ στερίσκεσθαι μέλλει, εἴπερ γε ἔχει καὶ τοῦτο μόνον καὶ ὃ μὴ ἔχει τις οὐκ ἀποβάλλει.",
+  "long": "Though thou shouldest be going to live three thousand years and as many times ten thousand years, still remember that no man loses any other life than this which he now lives, nor lives any other than this which he now loses. The longest and shortest are thus brought to the same. For the present is the same to all, though that which perish is not the same;+[A] and so that which is lost appears to be a mere moment. For a man cannot lose either the past or the future: for what a man has not, how can any one take this from him? These two things then thou must bear in mind; the one, that all things from eternity are of like forms and come round in a circle, and that it makes no difference whether a man shall see the same things during a hundred years, or two hundred, or an infinite time; and the second, that the longest liver and he who will die soonest lose just the same. For the present is the only thing of which a man can be deprived, if it is true that this is the only thing which he has, and that a man cannot lose a thing if he has it not.",
+  "pairs": [
+   {
+    "n": 1,
+    "form": "τρὶς",
+    "lemma": "τρίς",
+    "english": "three"
+   },
+   {
+    "n": 2,
+    "form": "ἔτη",
+    "lemma": "ἔτος",
+    "english": "years"
+   },
+   {
+    "n": 3,
+    "form": "βιώσεσθαι",
+    "lemma": "βιόω",
+    "english": "live"
+   },
+   {
+    "n": 4,
+    "form": "μέλλῃς",
+    "lemma": "μέλλω",
+    "english": "be going"
+   },
+   {
+    "n": 5,
+    "form": "τοσαυτάκις",
+    "lemma": "τοσαυτάκις",
+    "english": "as many times"
+   },
+   {
+    "n": 6,
+    "form": "μύρια",
+    "lemma": "μυρίος",
+    "english": "ten thousand"
+   },
+   {
+    "n": 7,
+    "form": "ὅμως",
+    "lemma": "ὅμως",
+    "english": "still"
+   },
+   {
+    "n": 8,
+    "form": "μέμνησο",
+    "lemma": "μιμνῄσκω",
+    "english": "remember"
+   },
+   {
+    "n": 9,
+    "form": "ἀποβάλλει",
+    "lemma": "ἀποβάλλω",
+    "english": "loses"
+   },
+   {
+    "n": 10,
+    "form": "βίον",
+    "lemma": "βίος",
+    "english": "life"
+   },
+   {
+    "n": 11,
+    "form": "ζῇ",
+    "lemma": "ζάω",
+    "english": "lives"
+   },
+   {
+    "n": 12,
+    "form": "καθίσταται",
+    "lemma": "καθίστημι",
+    "english": "brought"
+   },
+   {
+    "n": 13,
+    "form": "μήκιστον",
+    "lemma": "μᾰκρός",
+    "english": "longest"
+   },
+   {
+    "n": 14,
+    "form": "βραχυτάτῳ",
+    "lemma": "βραχύς",
+    "english": "shortest"
+   },
+   {
+    "n": 15,
+    "form": "παρὸν",
+    "lemma": "πάρειμι",
+    "english": "present"
+   },
+   {
+    "n": 16,
+    "form": "ἴσον",
+    "lemma": "ἴσος",
+    "english": "same"
+   },
+   {
+    "n": 17,
+    "form": "ἀπολλύμενον",
+    "lemma": "ἀπόλλυμι",
+    "english": "perish"
+   },
+   {
+    "n": 18,
+    "form": "ἀκαριαῖον",
+    "lemma": "ἀκαριαῖος",
+    "english": "a mere moment"
+   },
+   {
+    "n": 19,
+    "form": "ἀναφαίνεται",
+    "lemma": "ἀναφαίνω",
+    "english": "appears"
+   },
+   {
+    "n": 20,
+    "form": "παρῳχηκὸς",
+    "lemma": "παρῳχακίσκω",
+    "english": "past"
+   },
+   {
+    "n": 21,
+    "form": "ἔχει",
+    "lemma": "ἔχω",
+    "english": "has"
+   },
+   {
+    "n": 22,
+    "form": "πῶς",
+    "lemma": "πῶς",
+    "english": "how"
+   },
+   {
+    "n": 23,
+    "form": "ἀφέλοιτο",
+    "lemma": "ἀφαιρέω",
+    "english": "take"
+   },
+   {
+    "n": 24,
+    "form": "δεῖ",
+    "lemma": "δεῖ",
+    "english": "must"
+   },
+   {
+    "n": 25,
+    "form": "ἀιδίου",
+    "lemma": "ἀίδιος",
+    "english": "eternity"
+   },
+   {
+    "n": 26,
+    "form": "ὁμοειδῆ",
+    "lemma": "ὁμοειδής",
+    "english": "of like forms"
+   },
+   {
+    "n": 27,
+    "form": "ἀνακυκλούμενα",
+    "lemma": "ἀνακυκλέω",
+    "english": "come round in a circle"
+   },
+   {
+    "n": 28,
+    "form": "διαφέρει",
+    "lemma": "διαφέρω",
+    "english": "difference"
+   },
+   {
+    "n": 29,
+    "form": "ἀπείρῳ",
+    "lemma": "ἄπειρος",
+    "english": "infinite"
+   },
+   {
+    "n": 30,
+    "form": "ὄψεται",
+    "lemma": "ὁράω",
+    "english": "see"
+   },
+   {
+    "n": 31,
+    "form": "πολυχρονιώτατος",
+    "lemma": "πολυχρόνιος",
+    "english": "longest liver"
+   },
+   {
+    "n": 32,
+    "form": "τάχιστα",
+    "lemma": "ταχύς",
+    "english": "soonest"
+   },
+   {
+    "n": 33,
+    "form": "τεθνηξόμενος",
+    "lemma": "τεθνήγω",
+    "english": "die"
+   },
+   {
+    "n": 34,
+    "form": "μόνον",
+    "lemma": "μόνος",
+    "english": "only"
+   },
+   {
+    "n": 35,
+    "form": "στερίσκεσθαι",
+    "lemma": "στερίσκω",
+    "english": "deprived"
+   }
+  ]
+ }
+}

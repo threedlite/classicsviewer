@@ -1,0 +1,2676 @@
+{
+ "12.2": {
+  "greek": "Ὁ θεὸς πάντα τὰ ἡγεμονικὰ γυμνὰ τῶν ὑλικῶν ἀγγείων καὶ φλοιῶν καὶ καθαρμάτων ὁρᾷ μόνῳ γὰρ τῷ ἑαυτοῦ νοερῷ μόνων ἅπτεται τῶν ἐξ ἑαυτοῦ εἰς ταῦτα ἐρρυηκότων καὶ ἀπωχετευμένων ἐὰν δὲ καὶ σὺ τοῦτο ἐθίσῃς ποιεῖν, τὸν πολὺν περισπασμὸν σεαυτοῦ περιαιρήσεις ὁ γὰρ μὴ τὰ περικείμενα κρεᾴδια ὁρῶν, ἦ πού γε ἐσθῆτα καὶ οἰκίαν καὶ δόξαν καὶ τὴν τοιαύτην περιβολὴν καὶ σκηνὴν θεώμενος, ἀσχολήσεται.",
+  "long": "God sees the minds [ruling principles] of all men bared of the material vesture and rind and impurities. For with his intellectual part alone he touches the intelligence only which has flowed and been derived from himself into these bodies. And if thou also usest thyself to do this, thou wilt rid thyself of thy much trouble. For he who regards not the poor flesh which envelops him, surely will not trouble himself by looking after raiment and dwelling and fame and such like externals and show.",
+  "words": [
+   {
+    "n": 1,
+    "form": "θεὸς",
+    "lemma": "θεός"
+   },
+   {
+    "n": 2,
+    "form": "ἡγεμονικὰ",
+    "lemma": "ἡγεμονικός"
+   },
+   {
+    "n": 3,
+    "form": "γυμνὰ",
+    "lemma": "γυμνός"
+   },
+   {
+    "n": 4,
+    "form": "ὑλικῶν",
+    "lemma": "ὑλικός"
+   },
+   {
+    "n": 5,
+    "form": "ἀγγείων",
+    "lemma": "ἀγγεῖον"
+   },
+   {
+    "n": 6,
+    "form": "φλοιῶν",
+    "lemma": "φλοιός"
+   },
+   {
+    "n": 7,
+    "form": "καθαρμάτων",
+    "lemma": "κάθαρμα"
+   },
+   {
+    "n": 8,
+    "form": "ὁρᾷ",
+    "lemma": "ὁράω"
+   },
+   {
+    "n": 9,
+    "form": "μόνῳ",
+    "lemma": "μόνος"
+   },
+   {
+    "n": 10,
+    "form": "νοερῷ",
+    "lemma": "νοερός"
+   },
+   {
+    "n": 11,
+    "form": "ἅπτεται",
+    "lemma": "ἅπτω"
+   },
+   {
+    "n": 12,
+    "form": "ἐρρυηκότων",
+    "lemma": "ῥέω"
+   },
+   {
+    "n": 13,
+    "form": "ἀπωχετευμένων",
+    "lemma": "ἀποχετεύω"
+   },
+   {
+    "n": 14,
+    "form": "ἐθίσῃς",
+    "lemma": "ἐθίζω"
+   },
+   {
+    "n": 15,
+    "form": "ποιεῖν",
+    "lemma": "ποιέω"
+   },
+   {
+    "n": 16,
+    "form": "πολὺν",
+    "lemma": "πολύς"
+   },
+   {
+    "n": 17,
+    "form": "περισπασμὸν",
+    "lemma": "περισπασμός"
+   },
+   {
+    "n": 18,
+    "form": "περιαιρήσεις",
+    "lemma": "περιαιρέω"
+   },
+   {
+    "n": 19,
+    "form": "περικείμενα",
+    "lemma": "περίκειμαι"
+   },
+   {
+    "n": 20,
+    "form": "κρεᾴδια",
+    "lemma": "κρεᾴδιον"
+   },
+   {
+    "n": 21,
+    "form": "πού",
+    "lemma": "που"
+   },
+   {
+    "n": 22,
+    "form": "ἐσθῆτα",
+    "lemma": "ἐσθής"
+   },
+   {
+    "n": 23,
+    "form": "οἰκίαν",
+    "lemma": "οἰκία"
+   },
+   {
+    "n": 24,
+    "form": "δόξαν",
+    "lemma": "δόξα"
+   },
+   {
+    "n": 25,
+    "form": "περιβολὴν",
+    "lemma": "περιβολή"
+   },
+   {
+    "n": 26,
+    "form": "σκηνὴν",
+    "lemma": "σκηνή"
+   },
+   {
+    "n": 27,
+    "form": "θεώμενος",
+    "lemma": "θεάομαι"
+   },
+   {
+    "n": 28,
+    "form": "ἀσχολήσεται",
+    "lemma": "ἀσχολέω"
+   }
+  ]
+ },
+ "12.3": {
+  "greek": "Τρία ἐστὶν ἐξ ὧν συνέστηκας σωμάτιον, πνευμάτιον, νοῦς τούτων τἄλλα μέχρι τοῦ ἐπιμελεῖσθαι δεῖν σά ἐστι, τὸ δὲ τρίτον μόνον κυρίως σόν ὃ ἐὰν χωρίσῃς ἀπὸ σεαυτοῦ, τουτέστιν ἀπὸ τῆς σῆς διανοίας, ὅσα ἄλλοι ποιοῦσιν ἢ λέγουσιν ἢ ὅσα αὐτὸς ἐποίησας ἢ εἶπας καὶ ὅσα ὡς μέλλοντα ταράσσει σε καὶ ὅσα τοῦ περικειμένου σοι σωματίου ἢ τοῦ συμφύτου πνευματίου ἀπροαίρετα πρόσεστιν καὶ ὅσα ἡ ἔξωθεν περιρρέουσα δίνη ἑλίσσει, ὥστε τῶν συνειμαρμένων ἐξῃρημένην καὶ καθαρὰν τὴν νοερὰν δύναμιν ἀπόλυτον ἐφ’ ἑαυτῆς ζῆν, ποιοῦσαν τὰ δίκαια καὶ θέλουσαν τὰ συμβαίνοντα καὶ λέγουσαν τἀληθῆ· ἐὰν χωρίσῃς, φημί, τοῦ ἡγεμονικοῦ τούτου τὰ προσηρτημένα ἐκ προσπαθείας καὶ τοῦ χρόνου τὰ ἐπέκεινα ἢ τὰ παρῳχηκότα, ποιήσῃς τε σεαυτόν, οἷος ὁ Ἐμπεδόκλειος σφαῖρος κυκλοτερὴς μονίῃ περιηγέι γαίων, μόνον τε ζῆν ἐκμελετήσῃς ὃ ζῇς, τουτέστι τὸ παρόν δυνήσῃ τό γε μέχρι τοῦ ἀποθανεῖν ὑπολειπόμενον ἀταράκτως καὶ εὐμενῶς καὶ ἵλεως τῷ σαυτοῦ δαίμονι διαβιῶναι.",
+  "long": "The things are three of which thou art composed: a little body, a little breath [life], intelligence. Of these the first two are thine, so far as it is thy duty to take care of them; but the third alone is properly thine. Therefore if thou shalt separate from thyself, that is, from thy understanding, whatever others do or say, and whatever thou hast done or said thyself, and whatever future things trouble thee because they may happen, and whatever in the body which envelops thee or in the breath [life], which is by nature associated with the body, is attached to thee independent of thy will, and whatever the external circumfluent vortex whirls round, so that the intellectual power exempt from the things of fate can live pure and free by itself, doing what is just and accepting what happens and saying the truth: if thou wilt separate, I say, from this ruling faculty the things which are attached to it by the impressions of sense, and the things of time to come and of time that is past, and wilt make thyself like Empedocles' sphere, \"All round and in its joyous rest reposing;\"[A] and if thou shalt strive to live only what is really thy life, that is, the present,--then thou wilt be able to pass that portion of life which remains for thee up to the time of thy death free from perturbations, nobly, and obedient to thy own daemon [to the god that is within thee] (ii. 13, 17; iii. 5, 6; xi. 12).",
+  "words": [
+   {
+    "n": 1,
+    "form": "συνέστηκας",
+    "lemma": "συνίστημι"
+   },
+   {
+    "n": 2,
+    "form": "σωμάτιον",
+    "lemma": "σωμάτιον"
+   },
+   {
+    "n": 3,
+    "form": "πνευμάτιον",
+    "lemma": "πνευμάτιον"
+   },
+   {
+    "n": 4,
+    "form": "νοῦς",
+    "lemma": "νόος"
+   },
+   {
+    "n": 5,
+    "form": "ἐπιμελεῖσθαι",
+    "lemma": "ἐπιμελέομαι"
+   },
+   {
+    "n": 6,
+    "form": "δεῖν",
+    "lemma": "δεῖ"
+   },
+   {
+    "n": 7,
+    "form": "σά",
+    "lemma": "σός"
+   },
+   {
+    "n": 8,
+    "form": "τρίτον",
+    "lemma": "τρίτος"
+   },
+   {
+    "n": 9,
+    "form": "μόνον",
+    "lemma": "μόνος"
+   },
+   {
+    "n": 10,
+    "form": "κυρίως",
+    "lemma": "κύριος"
+   },
+   {
+    "n": 11,
+    "form": "χωρίσῃς",
+    "lemma": "χωρίζω"
+   },
+   {
+    "n": 12,
+    "form": "τουτέστιν",
+    "lemma": "τουτέστι"
+   },
+   {
+    "n": 13,
+    "form": "διανοίας",
+    "lemma": "διάνοια"
+   },
+   {
+    "n": 14,
+    "form": "ποιοῦσιν",
+    "lemma": "ποιέω"
+   },
+   {
+    "n": 15,
+    "form": "λέγουσιν",
+    "lemma": "λέγω"
+   },
+   {
+    "n": 16,
+    "form": "εἶπας",
+    "lemma": "εἶπον"
+   },
+   {
+    "n": 17,
+    "form": "μέλλοντα",
+    "lemma": "μέλλω"
+   },
+   {
+    "n": 18,
+    "form": "ταράσσει",
+    "lemma": "ταράσσω"
+   },
+   {
+    "n": 19,
+    "form": "περικειμένου",
+    "lemma": "περίκειμαι"
+   },
+   {
+    "n": 20,
+    "form": "συμφύτου",
+    "lemma": "σύμφυτος"
+   },
+   {
+    "n": 21,
+    "form": "ἀπροαίρετα",
+    "lemma": "ἀπροαίρετος"
+   },
+   {
+    "n": 22,
+    "form": "πρόσεστιν",
+    "lemma": "πρόσειμι"
+   },
+   {
+    "n": 23,
+    "form": "ἔξωθεν",
+    "lemma": "ἔξωθεν"
+   },
+   {
+    "n": 24,
+    "form": "περιρρέουσα",
+    "lemma": "περιρρέω"
+   },
+   {
+    "n": 25,
+    "form": "δίνη",
+    "lemma": "δίνη"
+   },
+   {
+    "n": 26,
+    "form": "ἑλίσσει",
+    "lemma": "ἑλίσσω"
+   },
+   {
+    "n": 27,
+    "form": "συνειμαρμένων",
+    "lemma": "συμμείρομαι"
+   },
+   {
+    "n": 28,
+    "form": "ἐξῃρημένην",
+    "lemma": "ἐκλέγω"
+   },
+   {
+    "n": 29,
+    "form": "καθαρὰν",
+    "lemma": "καθαρός"
+   },
+   {
+    "n": 30,
+    "form": "νοερὰν",
+    "lemma": "νοερός"
+   },
+   {
+    "n": 31,
+    "form": "δύναμιν",
+    "lemma": "δύναμις"
+   },
+   {
+    "n": 32,
+    "form": "ἀπόλυτον",
+    "lemma": "ἀπόλυτος"
+   },
+   {
+    "n": 33,
+    "form": "ζῆν",
+    "lemma": "ζάω"
+   },
+   {
+    "n": 34,
+    "form": "δίκαια",
+    "lemma": "δίκαιος"
+   },
+   {
+    "n": 35,
+    "form": "θέλουσαν",
+    "lemma": "ἐθέλω"
+   },
+   {
+    "n": 36,
+    "form": "συμβαίνοντα",
+    "lemma": "συμβαίνω"
+   },
+   {
+    "n": 37,
+    "form": "τἀληθῆ",
+    "lemma": "ἀληθής"
+   },
+   {
+    "n": 38,
+    "form": "φημί",
+    "lemma": "φημί"
+   },
+   {
+    "n": 39,
+    "form": "ἡγεμονικοῦ",
+    "lemma": "ἡγεμονικός"
+   },
+   {
+    "n": 40,
+    "form": "προσηρτημένα",
+    "lemma": "προσαρτάω"
+   },
+   {
+    "n": 41,
+    "form": "προσπαθείας",
+    "lemma": "προσπάθεια"
+   },
+   {
+    "n": 42,
+    "form": "χρόνου",
+    "lemma": "χρόνος"
+   },
+   {
+    "n": 43,
+    "form": "παρῳχηκότα",
+    "lemma": "παρῳχ́οηκε"
+   },
+   {
+    "n": 44,
+    "form": "σφαῖρος",
+    "lemma": "σφαῖρος"
+   },
+   {
+    "n": 45,
+    "form": "κυκλοτερὴς",
+    "lemma": "κυκλοτερής"
+   },
+   {
+    "n": 46,
+    "form": "μονίῃ",
+    "lemma": "μονία"
+   },
+   {
+    "n": 47,
+    "form": "περιηγέι",
+    "lemma": "περιηγής"
+   },
+   {
+    "n": 48,
+    "form": "γαίων",
+    "lemma": "γαίω"
+   },
+   {
+    "n": 49,
+    "form": "ἐκμελετήσῃς",
+    "lemma": "ἐκμελετάω"
+   },
+   {
+    "n": 50,
+    "form": "παρόν",
+    "lemma": "πάρειμι"
+   },
+   {
+    "n": 51,
+    "form": "δυνήσῃ",
+    "lemma": "δύναμαι"
+   },
+   {
+    "n": 52,
+    "form": "ἀποθανεῖν",
+    "lemma": "ἀποθνῄσκω"
+   },
+   {
+    "n": 53,
+    "form": "ὑπολειπόμενον",
+    "lemma": "ὑπολείπω"
+   },
+   {
+    "n": 54,
+    "form": "ἀταράκτως",
+    "lemma": "ἀτάρακτος"
+   },
+   {
+    "n": 55,
+    "form": "εὐμενῶς",
+    "lemma": "εὐμενής"
+   },
+   {
+    "n": 56,
+    "form": "ἵλεως",
+    "lemma": "ἵλαος"
+   },
+   {
+    "n": 57,
+    "form": "δαίμονι",
+    "lemma": "δαίμων"
+   },
+   {
+    "n": 58,
+    "form": "διαβιῶναι",
+    "lemma": "διαβιόω"
+   }
+  ]
+ },
+ "12.4": {
+  "greek": "Πολλάκις ἐθαύμασα πῶς ἑαυτὸν μὲν ἕκαστος μᾶλλον πάντων φιλεῖ, τὴν δὲ ἑαυτοῦ περὶ αὑτοῦ ὑπόληψιν ἐν ἐλάττονι λόγῳ τίθεται ἢ τὴν τῶν ἄλλων ἐὰν γοῦν τινα θεὸς ἐπιστὰς ἢ διδάσκαλος ἔμφρων κελεύσῃ μηδὲν καθ’ ἑαυτὸν ἐνθυμεῖσθαι καὶ διανοεῖσθαι ὃ μὴ ἄμα καὶ γεγωνίσκων ἐξοίσει, οὐδὲ πρὸς μίαν ἡμέραν τοῦτο ὑπομενεῖ οὕτως τοὺς πέλας μᾶλλον αἰδούμεθα, τί ποτε περὶ ἡμῶν φρονήσουσιν, ἢ ἑαυτούς.",
+  "long": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others. If then a god or a wise teacher should present himself to a man and bid him to think of nothing and to design nothing which he would not express as soon as he conceived it, he could not endure it even for a single day.[B] So much more respect have we to what our neighbors shall think of us than to what we shall think of ourselves.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Πολλάκις",
+    "lemma": "πολλάκις"
+   },
+   {
+    "n": 2,
+    "form": "ἐθαύμασα",
+    "lemma": "θαυμάζω"
+   },
+   {
+    "n": 3,
+    "form": "πῶς",
+    "lemma": "πῶς"
+   },
+   {
+    "n": 4,
+    "form": "μᾶλλον",
+    "lemma": "μᾶλλον"
+   },
+   {
+    "n": 5,
+    "form": "φιλεῖ",
+    "lemma": "φιλέω"
+   },
+   {
+    "n": 6,
+    "form": "ὑπόληψιν",
+    "lemma": "ὑπόληψις"
+   },
+   {
+    "n": 7,
+    "form": "ἐλάττονι",
+    "lemma": "ἐλάσσων"
+   },
+   {
+    "n": 8,
+    "form": "λόγῳ",
+    "lemma": "λόγος"
+   },
+   {
+    "n": 9,
+    "form": "τίθεται",
+    "lemma": "τίθημι"
+   },
+   {
+    "n": 10,
+    "form": "θεὸς",
+    "lemma": "θεός"
+   },
+   {
+    "n": 11,
+    "form": "ἐπιστὰς",
+    "lemma": "ἐφίστημι"
+   },
+   {
+    "n": 12,
+    "form": "διδάσκαλος",
+    "lemma": "διδάσκαλος"
+   },
+   {
+    "n": 13,
+    "form": "ἔμφρων",
+    "lemma": "ἔμφρων"
+   },
+   {
+    "n": 14,
+    "form": "κελεύσῃ",
+    "lemma": "κελεύω"
+   },
+   {
+    "n": 15,
+    "form": "ἐνθυμεῖσθαι",
+    "lemma": "ἐνθυμέομαι"
+   },
+   {
+    "n": 16,
+    "form": "διανοεῖσθαι",
+    "lemma": "διανοέομαι"
+   },
+   {
+    "n": 17,
+    "form": "ἄμα",
+    "lemma": "ἅμα"
+   },
+   {
+    "n": 18,
+    "form": "γεγωνίσκων",
+    "lemma": "γεγωνίσκω"
+   },
+   {
+    "n": 19,
+    "form": "ἐξοίσει",
+    "lemma": "ἐκφέρω"
+   },
+   {
+    "n": 20,
+    "form": "ἡμέραν",
+    "lemma": "ἡμέρα"
+   },
+   {
+    "n": 21,
+    "form": "ὑπομενεῖ",
+    "lemma": "ὑπομένω"
+   },
+   {
+    "n": 22,
+    "form": "πέλας",
+    "lemma": "πέλας"
+   },
+   {
+    "n": 23,
+    "form": "αἰδούμεθα",
+    "lemma": "αἰδέομαι"
+   },
+   {
+    "n": 24,
+    "form": "ποτε",
+    "lemma": "ποτέ"
+   },
+   {
+    "n": 25,
+    "form": "φρονήσουσιν",
+    "lemma": "φρονέω"
+   }
+  ]
+ },
+ "12.5": {
+  "greek": "Πῶς ποτε πάντα καλῶς καὶ φιλανθρώπως διατάξαντες οἱ θεοὶ τοῦτο μόνον παρεῖδον, τὸ ἐνίους τῶν ἀνθρώπων καὶ πάνυ χρηστοὺς καὶ πλεῖστα πρὸς τὸ θεῖον ὥσπερ συμβόλαια θεμένους καὶ ἐπὶ πλεῖστον δι’ ἔργων ὁσίων καὶ ἱερουργιῶν συνήθεις τῷ θείῳ γενομένους, ἐπειδὰν ἅπαξ ἀποθάνωσι, μηκέτι αὖθις γίνεσθαι, ἀλλ’ εἰς τὸ παντελὲς ἀπεσβηκέναι τοῦτο δὲ εἴπερ ἄρα καὶ οὕτως ἔχει, εὖ ἴσθι ὅτι, εἰ ὡς ἑτέρως ἔχειν ἔδει, ἐποίησαν ἄν εἰ γὰρ δίκαιον ἦν, ἦν ἃν καὶ δυνατόν, καὶ εἰ κατὰ φύσιν, ἤνεγκεν ἂν αὐτὸ ἡ φύσις ἐκ δὴ τοῦ μὴ οὕτως ἔχειν, εἴπερ οὐχ οὕτως ἔχει, πιστούσθω σοι τὸ μὴ δεῆσαι οὕτως γίνεσθαι ὁρᾷς γὰρ καὶ αὐτὸς ὅτι τοῦτο παραζητῶν δικαιολογῇ πρὸς τὸν θεόν οὐκ ἂν δ’ οὕτως διελεγόμεθα τοῖς θεοῖς, εἰ μὴ ἄριστοι καὶ δικαιότατοί εἰσιν εἰ δὲ τοῦτο, οὐκ ἄν τι περιεῖδον ἀδίκως καὶ ἀλόγως ἠμελημένον τῶν ἐν τῇ διακοσμήσει.",
+  "long": "How can it be that the gods, after having arranged all things well and benevolently for mankind, have overlooked this alone, that some men, and very good men, and men who, as we may say, have had most communion with the divinity, and through pious acts and religious observances have been most intimate with the divinity, when they have once died should never exist again, but should be completely extinguished? But if this is so, be assured that if it ought to have been otherwise, the gods would have done it. For if it were just, it would also be possible; and if it were according to nature, nature would have had it so. But because it is not so, if in fact it is not so, be thou convinced that it ought not to have been so: for thou seest even of thyself that in this inquiry thou art disputing with the Deity; and we should not thus dispute with the gods, unless they were most excellent and most just; but if this is so, they would not have allowed anything in the ordering of the universe to be neglected unjustly and irrationally.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Πῶς",
+    "lemma": "πῶς"
+   },
+   {
+    "n": 2,
+    "form": "ποτε",
+    "lemma": "ποτέ"
+   },
+   {
+    "n": 3,
+    "form": "καλῶς",
+    "lemma": "καλός"
+   },
+   {
+    "n": 4,
+    "form": "φιλανθρώπως",
+    "lemma": "φιλάνθρωπος"
+   },
+   {
+    "n": 5,
+    "form": "διατάξαντες",
+    "lemma": "διατάσσω"
+   },
+   {
+    "n": 6,
+    "form": "θεοὶ",
+    "lemma": "θεός"
+   },
+   {
+    "n": 7,
+    "form": "μόνον",
+    "lemma": "μόνον"
+   },
+   {
+    "n": 8,
+    "form": "παρεῖδον",
+    "lemma": "παροράω"
+   },
+   {
+    "n": 9,
+    "form": "ἐνίους",
+    "lemma": "ἔνιοι"
+   },
+   {
+    "n": 10,
+    "form": "ἀνθρώπων",
+    "lemma": "ἄνθρωπος"
+   },
+   {
+    "n": 11,
+    "form": "πάνυ",
+    "lemma": "πάνυ"
+   },
+   {
+    "n": 12,
+    "form": "χρηστοὺς",
+    "lemma": "χρηστός"
+   },
+   {
+    "n": 13,
+    "form": "πλεῖστα",
+    "lemma": "πλεῖστος"
+   },
+   {
+    "n": 14,
+    "form": "θεῖον",
+    "lemma": "θεῖος"
+   },
+   {
+    "n": 15,
+    "form": "συμβόλαια",
+    "lemma": "συμβόλαιον"
+   },
+   {
+    "n": 16,
+    "form": "θεμένους",
+    "lemma": "τίθημι"
+   },
+   {
+    "n": 17,
+    "form": "ἔργων",
+    "lemma": "ἔργον"
+   },
+   {
+    "n": 18,
+    "form": "ὁσίων",
+    "lemma": "ὅσιος"
+   },
+   {
+    "n": 19,
+    "form": "ἱερουργιῶν",
+    "lemma": "ἱερουργία"
+   },
+   {
+    "n": 20,
+    "form": "συνήθεις",
+    "lemma": "συνήθης"
+   },
+   {
+    "n": 21,
+    "form": "γενομένους",
+    "lemma": "γίγνομαι"
+   },
+   {
+    "n": 22,
+    "form": "ἅπαξ",
+    "lemma": "ἅπαξ"
+   },
+   {
+    "n": 23,
+    "form": "ἀποθάνωσι",
+    "lemma": "ἀποθνῄσκω"
+   },
+   {
+    "n": 24,
+    "form": "μηκέτι",
+    "lemma": "μηκέτι"
+   },
+   {
+    "n": 25,
+    "form": "αὖθις",
+    "lemma": "αὖθις"
+   },
+   {
+    "n": 26,
+    "form": "παντελὲς",
+    "lemma": "παντελής"
+   },
+   {
+    "n": 27,
+    "form": "ἀπεσβηκέναι",
+    "lemma": "ἀποσβέννυμι"
+   },
+   {
+    "n": 28,
+    "form": "ἔχει",
+    "lemma": "ἔχω"
+   },
+   {
+    "n": 29,
+    "form": "εὖ",
+    "lemma": "εὖ"
+   },
+   {
+    "n": 30,
+    "form": "ἴσθι",
+    "lemma": "οἶδα"
+   },
+   {
+    "n": 31,
+    "form": "ἔδει",
+    "lemma": "δεῖ"
+   },
+   {
+    "n": 32,
+    "form": "ἐποίησαν",
+    "lemma": "ποιέω"
+   },
+   {
+    "n": 33,
+    "form": "δίκαιον",
+    "lemma": "δίκαιος"
+   },
+   {
+    "n": 34,
+    "form": "δυνατόν",
+    "lemma": "δυνατός"
+   },
+   {
+    "n": 35,
+    "form": "φύσιν",
+    "lemma": "φύσις"
+   },
+   {
+    "n": 36,
+    "form": "ἤνεγκεν",
+    "lemma": "φέρω"
+   },
+   {
+    "n": 37,
+    "form": "πιστούσθω",
+    "lemma": "πιστόω"
+   },
+   {
+    "n": 38,
+    "form": "δεῆσαι",
+    "lemma": "δέω"
+   },
+   {
+    "n": 39,
+    "form": "ὁρᾷς",
+    "lemma": "ὁράω"
+   },
+   {
+    "n": 40,
+    "form": "παραζητῶν",
+    "lemma": "παραζητέω"
+   },
+   {
+    "n": 41,
+    "form": "δικαιολογῇ",
+    "lemma": "δικαιολογέομαι"
+   },
+   {
+    "n": 42,
+    "form": "διελεγόμεθα",
+    "lemma": "διαλέγω"
+   },
+   {
+    "n": 43,
+    "form": "ἄριστοι",
+    "lemma": "ἄριστος"
+   },
+   {
+    "n": 44,
+    "form": "περιεῖδον",
+    "lemma": "περιοράω"
+   },
+   {
+    "n": 45,
+    "form": "ἀδίκως",
+    "lemma": "ἄδικος"
+   },
+   {
+    "n": 46,
+    "form": "ἀλόγως",
+    "lemma": "ἄλογος"
+   },
+   {
+    "n": 47,
+    "form": "ἠμελημένον",
+    "lemma": "ἀμελέω"
+   },
+   {
+    "n": 48,
+    "form": "διακοσμήσει",
+    "lemma": "διακόσμησις"
+   }
+  ]
+ },
+ "12.6": {
+  "greek": "Ἔθιζε καὶ ὅσα ἀπογινώσκεις καὶ γὰρ ἡ χεὶρ ἡ ἀριστερὰ πρὸς τὰ ἄλλα διὰ τὸ ἀνέθιστον ἀργὸς οὖσα τοῦ χαλινοῦ ἐρρωμενέστερον ἢ ἡ δεξιὰ κρατεῖ τοῦτο γὰρ εἴθισται.",
+  "long": "Practise thyself even in the things which thou despairest of accomplishing. For even the left hand, which is ineffectual for all other things for want of practice, holds the bridle more vigorously than the right hand; for it has been practised in this.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Ἔθιζε",
+    "lemma": "ἐθίζω"
+   },
+   {
+    "n": 2,
+    "form": "ἀπογινώσκεις",
+    "lemma": "ἀπογιγνώσκω"
+   },
+   {
+    "n": 3,
+    "form": "χεὶρ",
+    "lemma": "χείρ"
+   },
+   {
+    "n": 4,
+    "form": "ἀριστερὰ",
+    "lemma": "ἀριστερός"
+   },
+   {
+    "n": 5,
+    "form": "ἀνέθιστον",
+    "lemma": "ἀνέθιστος"
+   },
+   {
+    "n": 6,
+    "form": "ἀργὸς",
+    "lemma": "ἀργός"
+   },
+   {
+    "n": 7,
+    "form": "χαλινοῦ",
+    "lemma": "χαλινός"
+   },
+   {
+    "n": 8,
+    "form": "ἐρρωμενέστερον",
+    "lemma": "ἐρρωμένος"
+   },
+   {
+    "n": 9,
+    "form": "δεξιὰ",
+    "lemma": "δεξιός"
+   },
+   {
+    "n": 10,
+    "form": "κρατεῖ",
+    "lemma": "κρατέω"
+   }
+  ]
+ },
+ "12.7": {
+  "greek": "Ὁποῖον δεῖ καταληφθῆναι ὑπὸ τοῦ θανάτου καὶ σώματι καὶ ψυχῇ τὴν βραχύτητα τοῦ βίου τὴν ἀχάνειαν τοῦ ὀπίσω καὶ πρόσω αἰῶνος τὴν ἀσθένειαν πάσης ὕλης.",
+  "long": "Consider in what condition both in body and soul a man should be when he is overtaken by death; and consider the shortness of life, the boundless abyss of time past and future, the feebleness of all matter.",
+  "words": [
+   {
+    "n": 1,
+    "form": "δεῖ",
+    "lemma": "δεῖ"
+   },
+   {
+    "n": 2,
+    "form": "καταληφθῆναι",
+    "lemma": "καταλαμβάνω"
+   },
+   {
+    "n": 3,
+    "form": "θανάτου",
+    "lemma": "θάνατος"
+   },
+   {
+    "n": 4,
+    "form": "σώματι",
+    "lemma": "σῶμα"
+   },
+   {
+    "n": 5,
+    "form": "ψυχῇ",
+    "lemma": "ψυχή"
+   },
+   {
+    "n": 6,
+    "form": "βραχύτητα",
+    "lemma": "βραχύτης"
+   },
+   {
+    "n": 7,
+    "form": "βίου",
+    "lemma": "βίος"
+   },
+   {
+    "n": 8,
+    "form": "ἀχάνειαν",
+    "lemma": "ἀχάνεια"
+   },
+   {
+    "n": 9,
+    "form": "ὀπίσω",
+    "lemma": "ὀπίσω"
+   },
+   {
+    "n": 10,
+    "form": "πρόσω",
+    "lemma": "πρόσω"
+   },
+   {
+    "n": 11,
+    "form": "αἰῶνος",
+    "lemma": "αἰών"
+   },
+   {
+    "n": 12,
+    "form": "ἀσθένειαν",
+    "lemma": "ἀσθένεια"
+   },
+   {
+    "n": 13,
+    "form": "ὕλης",
+    "lemma": "ὕλη"
+   }
+  ]
+ },
+ "12.8": {
+  "greek": "Γυμνὰ τῶν φλοιῶν θεάσασθαι τὰ αἰτιώδη τὰς ἀναφορὰς τῶν πράξεων τί πόνος τί ἡδονή τί θάνατος τί δόξα τίς ὁ ἑαυτῷ ἀσχολίας αἴτιος πῶς οὐδεὶς ὑπ’ ἄλλου ἐμποδίζεται ὅτι πάντα ὑπόληψις.",
+  "long": "Contemplate the formative principles [forms] of things bare of their coverings; the purposes of actions; consider what pain is, what pleasure is, and death, and fame; who is to himself the cause of his uneasiness; how no man is hindered by another; that everything is opinion.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Γυμνὰ",
+    "lemma": "γυμνός"
+   },
+   {
+    "n": 2,
+    "form": "φλοιῶν",
+    "lemma": "φλοιός"
+   },
+   {
+    "n": 3,
+    "form": "θεάσασθαι",
+    "lemma": "θεάομαι"
+   },
+   {
+    "n": 4,
+    "form": "αἰτιώδη",
+    "lemma": "αἰτιώδης"
+   },
+   {
+    "n": 5,
+    "form": "ἀναφορὰς",
+    "lemma": "ἀναφορά"
+   },
+   {
+    "n": 6,
+    "form": "πράξεων",
+    "lemma": "πρᾶξις"
+   },
+   {
+    "n": 7,
+    "form": "πόνος",
+    "lemma": "πόνος"
+   },
+   {
+    "n": 8,
+    "form": "ἡδονή",
+    "lemma": "ἡδονή"
+   },
+   {
+    "n": 9,
+    "form": "θάνατος",
+    "lemma": "θάνατος"
+   },
+   {
+    "n": 10,
+    "form": "δόξα",
+    "lemma": "δόξα"
+   },
+   {
+    "n": 11,
+    "form": "ἀσχολίας",
+    "lemma": "ἀσχολία"
+   },
+   {
+    "n": 12,
+    "form": "αἴτιος",
+    "lemma": "αἴτιος"
+   },
+   {
+    "n": 13,
+    "form": "πῶς",
+    "lemma": "πῶς"
+   },
+   {
+    "n": 14,
+    "form": "ἐμποδίζεται",
+    "lemma": "ἐμποδίζω"
+   },
+   {
+    "n": 15,
+    "form": "ὑπόληψις",
+    "lemma": "ὑπόληψις"
+   }
+  ]
+ },
+ "12.9": {
+  "greek": "Ὅμοιον δ’ εἶναι δεῖ ἐν τῇ τῶν δογμάτων χρήσει παγκρατιαστῇ, οὐχὶ μονομάχῳ ὁ μὲν γὰρ τὸ ξίφος ᾧ χρῆται ἀποτίθεται καὶ ἀναιρεῖται ὁ δὲ τὴν χεῖρα ἀεὶ ἔχει καὶ οὐδὲν ἄλλο ἢ συστρέψαι αὐτὴν δεῖ.",
+  "long": "In the application of thy principles thou must be like the pancratiast, not like the gladiator; for the gladiator lets fall the sword which he uses and is killed; but the other always has his hand, and needs to do nothing else than use it.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Ὅμοιον",
+    "lemma": "ὅμοιος"
+   },
+   {
+    "n": 2,
+    "form": "δεῖ",
+    "lemma": "δεῖ"
+   },
+   {
+    "n": 3,
+    "form": "δογμάτων",
+    "lemma": "δόγμα"
+   },
+   {
+    "n": 4,
+    "form": "χρήσει",
+    "lemma": "χρῆσις"
+   },
+   {
+    "n": 5,
+    "form": "παγκρατιαστῇ",
+    "lemma": "παγκρατιαστής"
+   },
+   {
+    "n": 6,
+    "form": "μονομάχῳ",
+    "lemma": "μονόμαχος"
+   },
+   {
+    "n": 7,
+    "form": "ξίφος",
+    "lemma": "ξίφος"
+   },
+   {
+    "n": 8,
+    "form": "χρῆται",
+    "lemma": "χράομαι"
+   },
+   {
+    "n": 9,
+    "form": "ἀποτίθεται",
+    "lemma": "ἀποτίθημι"
+   },
+   {
+    "n": 10,
+    "form": "ἀναιρεῖται",
+    "lemma": "ἀναιρέω"
+   },
+   {
+    "n": 11,
+    "form": "χεῖρα",
+    "lemma": "χείρ"
+   },
+   {
+    "n": 12,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί"
+   },
+   {
+    "n": 13,
+    "form": "ἔχει",
+    "lemma": "ἔχω"
+   },
+   {
+    "n": 14,
+    "form": "συστρέψαι",
+    "lemma": "συστρέφω"
+   }
+  ]
+ },
+ "12.10": {
+  "greek": "Τοιαῦτα τὰ πράγματα ὁρᾶν, διαιροῦντα εἰς ὕλην, αἴτιον, ἀναφοράν.",
+  "long": "See what things are in themselves, dividing them into matter, form, and purpose.",
+  "words": [
+   {
+    "n": 1,
+    "form": "πράγματα",
+    "lemma": "πρᾶγμα"
+   },
+   {
+    "n": 2,
+    "form": "ὁρᾶν",
+    "lemma": "ὁράω"
+   },
+   {
+    "n": 3,
+    "form": "διαιροῦντα",
+    "lemma": "διαιρέω"
+   },
+   {
+    "n": 4,
+    "form": "ὕλην",
+    "lemma": "ὕλη"
+   },
+   {
+    "n": 5,
+    "form": "αἴτιον",
+    "lemma": "αἴτιος"
+   },
+   {
+    "n": 6,
+    "form": "ἀναφοράν",
+    "lemma": "ἀναφορά"
+   }
+  ]
+ },
+ "12.12": {
+  "greek": "Μήτε θεοῖς μεμπτέον οὐδὲν γὰρ ἑκόντες ἢ ἄκοντες ἁμαρτάνουσι μήτε ἀνθρώποις οὐδὲν γὰρ οὐχὶ ἄκοντες ὥστε οὐδενὶ μεμπτέον.",
+  "long": "With respect to that which happens conformably to nature, we ought to blame neither gods, for they do nothing wrong either voluntarily or involuntarily, nor men, for they do nothing wrong except involuntarily. Consequently we should blame nobody (ii. 11, 12, 13; vii. 62; 18 viii. 17).",
+  "words": [
+   {
+    "n": 1,
+    "form": "θεοῖς",
+    "lemma": "θεός"
+   },
+   {
+    "n": 2,
+    "form": "μεμπτέον",
+    "lemma": "μεμπτέος"
+   },
+   {
+    "n": 3,
+    "form": "ἑκόντες",
+    "lemma": "ἑκών"
+   },
+   {
+    "n": 4,
+    "form": "ἄκοντες",
+    "lemma": "ᾱ̓́κων"
+   },
+   {
+    "n": 5,
+    "form": "ἁμαρτάνουσι",
+    "lemma": "ἁμαρτάνω"
+   },
+   {
+    "n": 6,
+    "form": "ἀνθρώποις",
+    "lemma": "ἄνθρωπος"
+   }
+  ]
+ },
+ "12.13": {
+  "greek": "Πῶς γελοῖος καὶ ξένος ὁ θαυμάζων ὁτιοῦν τῶν ἐν τῷ βίῳ γινομένων.",
+  "long": "How ridiculous and what a stranger he is who is surprised at anything which happens in life.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Πῶς",
+    "lemma": "πῶς"
+   },
+   {
+    "n": 2,
+    "form": "γελοῖος",
+    "lemma": "γέλοιος"
+   },
+   {
+    "n": 3,
+    "form": "ξένος",
+    "lemma": "ξένος"
+   },
+   {
+    "n": 4,
+    "form": "θαυμάζων",
+    "lemma": "θαυμάζω"
+   },
+   {
+    "n": 5,
+    "form": "βίῳ",
+    "lemma": "βίος"
+   },
+   {
+    "n": 6,
+    "form": "γινομένων",
+    "lemma": "γίγνομαι"
+   }
+  ]
+ },
+ "12.14": {
+  "greek": "Ἤτοι ἀνάγκη εἱμαρμένης καὶ ἀπαράβατος τάξις ἢ πρόνοια ἱλάσιμος ἢ φυρμὸς εἰκαιότητος ἀπροστάτητος εἰ μὲν οὖν ἀπαράβατος ἀνάγκη, τί ἀντιτείνεις εἰ δὲ πρόνοια ἐπιδεχομένη τὸ ἱλάσκεσθαι, ἄξιον σαυτὸν ποίησον τῆς ἐκ τοῦ θείου βοηθείας εἰ δὲ φυρμὸς ἀνηγεμόνευτος, ἀσμένιζε ὅτι ἐν τοιούτῳ κλύδωνι αὐτὸς ἔχεις ἐν σαυτῷ τινα νοῦν ἡγεμονικόν, κἂν παραφέρῃ σε ὁ κλύδων, παραφερέτω τὸ σαρκίδιον, τὸ πνευμάτιον, τἄλλα τὸν γὰρ νοῦν οὐ παροίσει.",
+  "long": "Either there is a fatal necessity and invincible order, or a kind providence, or a confusion without a purpose and without a director (iv. 27). If then there is an invincible necessity, why dost thou resist? But if there is a providence which allows itself to be propitiated, make thyself worthy of the help of the divinity. But if there is a confusion without a governor, be content that in such a tempest thou hast in thyself a certain ruling intelligence. And even if the tempest carry thee away, let it carry away the poor flesh, the poor breath, everything else; for the intelligence at least it will not carry away.",
+  "words": [
+   {
+    "n": 1,
+    "form": "ἀνάγκη",
+    "lemma": "ἀνάγκη"
+   },
+   {
+    "n": 2,
+    "form": "εἱμαρμένης",
+    "lemma": "μείρομαι"
+   },
+   {
+    "n": 3,
+    "form": "ἀπαράβατος",
+    "lemma": "ἀπαράβατος"
+   },
+   {
+    "n": 4,
+    "form": "τάξις",
+    "lemma": "τάξις"
+   },
+   {
+    "n": 5,
+    "form": "πρόνοια",
+    "lemma": "πρόνοια"
+   },
+   {
+    "n": 6,
+    "form": "ἱλάσιμος",
+    "lemma": "ἱλάσιμος"
+   },
+   {
+    "n": 7,
+    "form": "φυρμὸς",
+    "lemma": "φυρμός"
+   },
+   {
+    "n": 8,
+    "form": "εἰκαιότητος",
+    "lemma": "εἰκαιότης"
+   },
+   {
+    "n": 9,
+    "form": "ἀπροστάτητος",
+    "lemma": "ἀπροστάτητος"
+   },
+   {
+    "n": 10,
+    "form": "ἀντιτείνεις",
+    "lemma": "ἀντιτείνω"
+   },
+   {
+    "n": 11,
+    "form": "ἐπιδεχομένη",
+    "lemma": "ἐπιδέχομαι"
+   },
+   {
+    "n": 12,
+    "form": "ἱλάσκεσθαι",
+    "lemma": "ἱλάσκομαι"
+   },
+   {
+    "n": 13,
+    "form": "ἄξιον",
+    "lemma": "ἄξιος"
+   },
+   {
+    "n": 14,
+    "form": "ποίησον",
+    "lemma": "ποιέω"
+   },
+   {
+    "n": 15,
+    "form": "θείου",
+    "lemma": "θεῖος"
+   },
+   {
+    "n": 16,
+    "form": "βοηθείας",
+    "lemma": "βοήθεια"
+   },
+   {
+    "n": 17,
+    "form": "ἀνηγεμόνευτος",
+    "lemma": "ἀνηγεμόνευτος"
+   },
+   {
+    "n": 18,
+    "form": "ἀσμένιζε",
+    "lemma": "ἀσμενίζω"
+   },
+   {
+    "n": 19,
+    "form": "κλύδωνι",
+    "lemma": "κλύδων"
+   },
+   {
+    "n": 20,
+    "form": "ἔχεις",
+    "lemma": "ἔχω"
+   },
+   {
+    "n": 21,
+    "form": "νοῦν",
+    "lemma": "νόος"
+   },
+   {
+    "n": 22,
+    "form": "ἡγεμονικόν",
+    "lemma": "ἡγεμονικός"
+   },
+   {
+    "n": 23,
+    "form": "παραφέρῃ",
+    "lemma": "παραφέρω"
+   },
+   {
+    "n": 24,
+    "form": "σαρκίδιον",
+    "lemma": "σαρκίδιον"
+   },
+   {
+    "n": 25,
+    "form": "πνευμάτιον",
+    "lemma": "πνευμάτιον"
+   }
+  ]
+ },
+ "12.15": {
+  "greek": "ἢ τὸ μὲν τοῦ λύχνου φῶς, μέχρι σβεσθῇ, φαίνει καὶ τὴν αὐγὴν οὐκ ἀποβάλλει ἡ δὲ ἐν σοὶ ἀλήθεια καὶ δικαιοσύνη καὶ σωφροσύνη προαποσβήσεται;",
+  "long": "Does the light of the lamp shine without losing its splendor until it is extinguished? and shall the truth which is in thee and justice and temperance be extinguished [before thy death]?",
+  "words": [
+   {
+    "n": 1,
+    "form": "λύχνου",
+    "lemma": "λύχνος"
+   },
+   {
+    "n": 2,
+    "form": "φῶς",
+    "lemma": "φάος"
+   },
+   {
+    "n": 3,
+    "form": "σβεσθῇ",
+    "lemma": "σβέννυμι"
+   },
+   {
+    "n": 4,
+    "form": "φαίνει",
+    "lemma": "φαίνω"
+   },
+   {
+    "n": 5,
+    "form": "αὐγὴν",
+    "lemma": "αὐγή"
+   },
+   {
+    "n": 6,
+    "form": "ἀποβάλλει",
+    "lemma": "ἀποβάλλω"
+   },
+   {
+    "n": 7,
+    "form": "ἀλήθεια",
+    "lemma": "ἀλήθεια"
+   },
+   {
+    "n": 8,
+    "form": "δικαιοσύνη",
+    "lemma": "δικαιοσύνη"
+   },
+   {
+    "n": 9,
+    "form": "σωφροσύνη",
+    "lemma": "σωφροσύνη"
+   },
+   {
+    "n": 10,
+    "form": "προαποσβήσεται",
+    "lemma": "προαποσβέννυμι"
+   }
+  ]
+ },
+ "12.16": {
+  "greek": "Ἐπὶ τοῦ φαντασίαν παρασχόντος ὅτι ἥμαρτε τί δαὶ οἶδα εἰ τοῦτο ἁμάρτημα εἰ δὲ καὶ ἥμαρτεν, ὅτι κατέκρινεν αὐτὸς ἑαυτόν, καὶ οὕτως ὅμοιον τοῦτο τῷ καταδρύπτειν τὴν ἑαυτοῦ ὄψιν. Ὅτι ὁ μὴ θέλων τὸν φαῦλον ἁμαρτάνειν ὅμοιος τῷ μὴ θέλοντι τὴν συκῆν ὀπὸν ἐν τοῖς σύκοις φέρειν καὶ τὰ βρέφη κλαυθμυρίζεσθαι καὶ τὸν ἵππον χρεμετίζειν καὶ ὅσα ἄλλα ἀναγκαῖα τί γὰρ πάθῃ τὴν ἕξιν ἔχων τοιαύτην εἰ οὖν γοργὸς εἶ, ταύτην θεράπευσον.",
+  "long": "When a man has presented the appearance of having done wrong [say], How then do I know if this is a wrongful act? And even if he has done wrong, how do I know that he has not condemned himself? And so this is like tearing his own face. Consider that he who would not have the bad man do wrong, is like the man who would not have the fig-tree to bear juice in the figs, and infants to cry, and the horse to neigh, and whatever else must of necessity be. For what must a man do who has such a character? If then thou art irritable, + cure this man's disposition.[A]",
+  "words": [
+   {
+    "n": 1,
+    "form": "φαντασίαν",
+    "lemma": "φαντασία"
+   },
+   {
+    "n": 2,
+    "form": "παρασχόντος",
+    "lemma": "παρέχω"
+   },
+   {
+    "n": 3,
+    "form": "ἥμαρτε",
+    "lemma": "ἁμαρτάνω"
+   },
+   {
+    "n": 4,
+    "form": "οἶδα",
+    "lemma": "οἶδα"
+   },
+   {
+    "n": 5,
+    "form": "ἁμάρτημα",
+    "lemma": "ἁμάρτημα"
+   },
+   {
+    "n": 6,
+    "form": "κατέκρινεν",
+    "lemma": "κατακρίνω"
+   },
+   {
+    "n": 7,
+    "form": "ὅμοιον",
+    "lemma": "ὅμοιος"
+   },
+   {
+    "n": 8,
+    "form": "καταδρύπτειν",
+    "lemma": "καταδρύπτω"
+   },
+   {
+    "n": 9,
+    "form": "ὄψιν",
+    "lemma": "ὄψις"
+   },
+   {
+    "n": 10,
+    "form": "θέλων",
+    "lemma": "ἐθέλω"
+   },
+   {
+    "n": 11,
+    "form": "φαῦλον",
+    "lemma": "φαῦλος"
+   },
+   {
+    "n": 12,
+    "form": "συκῆν",
+    "lemma": "σῡκέᾱ"
+   },
+   {
+    "n": 13,
+    "form": "ὀπὸν",
+    "lemma": "ὀπός"
+   },
+   {
+    "n": 14,
+    "form": "σύκοις",
+    "lemma": "σῦκον"
+   },
+   {
+    "n": 15,
+    "form": "φέρειν",
+    "lemma": "φέρω"
+   },
+   {
+    "n": 16,
+    "form": "βρέφη",
+    "lemma": "βρέφος"
+   },
+   {
+    "n": 17,
+    "form": "κλαυθμυρίζεσθαι",
+    "lemma": "κλαυθμυρίζω"
+   },
+   {
+    "n": 18,
+    "form": "ἵππον",
+    "lemma": "ἵππος"
+   },
+   {
+    "n": 19,
+    "form": "χρεμετίζειν",
+    "lemma": "χρεμετίζω"
+   },
+   {
+    "n": 20,
+    "form": "ἀναγκαῖα",
+    "lemma": "ἀναγκαῖος"
+   },
+   {
+    "n": 21,
+    "form": "πάθῃ",
+    "lemma": "πάσχω"
+   },
+   {
+    "n": 22,
+    "form": "ἕξιν",
+    "lemma": "ἕξις"
+   },
+   {
+    "n": 23,
+    "form": "ἔχων",
+    "lemma": "ἔχω"
+   },
+   {
+    "n": 24,
+    "form": "γοργὸς",
+    "lemma": "γοργός"
+   },
+   {
+    "n": 25,
+    "form": "θεράπευσον",
+    "lemma": "θεραπεύω"
+   }
+  ]
+ },
+ "12.17": {
+  "greek": "Εἰ μὴ καθήκει, μὴ πράξῃς εἰ μὴ ἀληθές ἐστι, μὴ εἴπῃς ἡ γὰρ ὁρμή σου ἔστω ιη′ εἰς τὸ πᾶν ἀεὶ ὁρᾶν, τί ἐστιν αὐτὸ ἐκεῖνο τὸ τὴν φαντασίαν σοι ποιοῦν, καὶ ἀναπτύσσειν διαιροῦντα εἰς τὸ αἴτιον, εἰς τὸ ὑλικόν, εἰς τὴν ἀναφοράν, εἰς τὸν χρόνον, ἐντὸς οὗ πεπαῦσθαι αὐτὸ δεήσει.",
+  "long": "If it is not right, do not do it: if it is not true, do not say it. [For let thy efforts be--][B] In everything always observe what the thing is which produces for thee an appearance, and resolve it by dividing it into the formal, the material, the purpose, and the time within which it must end.",
+  "words": [
+   {
+    "n": 1,
+    "form": "καθήκει",
+    "lemma": "καθήκω"
+   },
+   {
+    "n": 2,
+    "form": "πράξῃς",
+    "lemma": "πράσσω"
+   },
+   {
+    "n": 3,
+    "form": "ἀληθές",
+    "lemma": "ἀληθής"
+   },
+   {
+    "n": 4,
+    "form": "εἴπῃς",
+    "lemma": "εἶπον"
+   },
+   {
+    "n": 5,
+    "form": "ὁρμή",
+    "lemma": "ὁρμή"
+   },
+   {
+    "n": 6,
+    "form": "ιη′",
+    "lemma": "εἶμι"
+   },
+   {
+    "n": 7,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί"
+   },
+   {
+    "n": 8,
+    "form": "ὁρᾶν",
+    "lemma": "ὁράω"
+   },
+   {
+    "n": 9,
+    "form": "φαντασίαν",
+    "lemma": "φαντασία"
+   },
+   {
+    "n": 10,
+    "form": "ποιοῦν",
+    "lemma": "ποιέω"
+   },
+   {
+    "n": 11,
+    "form": "ἀναπτύσσειν",
+    "lemma": "ἀναπτύσσω"
+   },
+   {
+    "n": 12,
+    "form": "διαιροῦντα",
+    "lemma": "διαιρέω"
+   },
+   {
+    "n": 13,
+    "form": "αἴτιον",
+    "lemma": "αἴτιος"
+   },
+   {
+    "n": 14,
+    "form": "ὑλικόν",
+    "lemma": "ὑλικός"
+   },
+   {
+    "n": 15,
+    "form": "ἀναφοράν",
+    "lemma": "ἀναφορά"
+   },
+   {
+    "n": 16,
+    "form": "χρόνον",
+    "lemma": "χρόνος"
+   },
+   {
+    "n": 17,
+    "form": "πεπαῦσθαι",
+    "lemma": "παύω"
+   },
+   {
+    "n": 18,
+    "form": "δεήσει",
+    "lemma": "δέω"
+   }
+  ]
+ },
+ "12.19": {
+  "greek": "Αἴσθου ποτὲ ὅτι κρεῖττόν τι καὶ δαιμονιώτερον ἔχεις ἐν σαυτῷ τῶν τὰ πάθη ποιούντων καὶ καθάπαξ τῶν νευροσπαστούντων σε τί μου νῦν ἐστιν ἡ διάνοια μὴ φόβος μὴ ὑποψία μὴ ἐπιθυμία μὴ ἄλλο τι τοιοῦτον;",
+  "long": "Perceive at last that thou hast in thee something better and more divine than the things which cause the various affects, and as it were pull thee by the strings. What is there now in my mind,--is it fear, or suspicion, or desire, or anything of the kind (v. 11)?",
+  "words": [
+   {
+    "n": 1,
+    "form": "Αἴσθου",
+    "lemma": "αἰσθάνομαι"
+   },
+   {
+    "n": 2,
+    "form": "ποτὲ",
+    "lemma": "ποτέ"
+   },
+   {
+    "n": 3,
+    "form": "κρεῖττόν",
+    "lemma": "κρείσσων"
+   },
+   {
+    "n": 4,
+    "form": "δαιμονιώτερον",
+    "lemma": "δαιμόνιος"
+   },
+   {
+    "n": 5,
+    "form": "ἔχεις",
+    "lemma": "ἔχω"
+   },
+   {
+    "n": 6,
+    "form": "πάθη",
+    "lemma": "πάθος"
+   },
+   {
+    "n": 7,
+    "form": "ποιούντων",
+    "lemma": "ποιέω"
+   },
+   {
+    "n": 8,
+    "form": "καθάπαξ",
+    "lemma": "καθάπαξ"
+   },
+   {
+    "n": 9,
+    "form": "νευροσπαστούντων",
+    "lemma": "νευροσπαστέω"
+   },
+   {
+    "n": 10,
+    "form": "νῦν",
+    "lemma": "νῦν"
+   },
+   {
+    "n": 11,
+    "form": "διάνοια",
+    "lemma": "διάνοια"
+   },
+   {
+    "n": 12,
+    "form": "φόβος",
+    "lemma": "φόβος"
+   },
+   {
+    "n": 13,
+    "form": "ὑποψία",
+    "lemma": "ὑποψία"
+   },
+   {
+    "n": 14,
+    "form": "ἐπιθυμία",
+    "lemma": "ἐπιθυμία"
+   }
+  ]
+ },
+ "12.20": {
+  "greek": "Πρῶτον τὸ μὴ εἰκῇ μηδὲ ἄνευ ἀναφορᾶς δεύτερον τὸ μὴ ἐπ’ ἄλλο τι ἢ ἐπὶ τὸ κοινωνικὸν τέλος τὴν ἀναγωγὴν ποιεῖσθαι.",
+  "long": "First, do nothing inconsiderately, nor without a purpose. Second, make thy acts refer to nothing else than to a social end.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Πρῶτον",
+    "lemma": "πρῶτος"
+   },
+   {
+    "n": 2,
+    "form": "εἰκῇ",
+    "lemma": "εἰκῇ"
+   },
+   {
+    "n": 3,
+    "form": "ἀναφορᾶς",
+    "lemma": "ἀναφορά"
+   },
+   {
+    "n": 4,
+    "form": "δεύτερον",
+    "lemma": "δεύτερος"
+   },
+   {
+    "n": 5,
+    "form": "κοινωνικὸν",
+    "lemma": "κοινωνικός"
+   },
+   {
+    "n": 6,
+    "form": "τέλος",
+    "lemma": "τέλος"
+   },
+   {
+    "n": 7,
+    "form": "ἀναγωγὴν",
+    "lemma": "ἀναγωγή"
+   },
+   {
+    "n": 8,
+    "form": "ποιεῖσθαι",
+    "lemma": "ποιέω"
+   }
+  ]
+ },
+ "12.21": {
+  "greek": "Ὅτι μετ’ οὐ πολὺ οὐδεὶς οὐδαμοῦ ἔσῃ οὐδὲ τούτων τι ἃ νῦν βλέπεις οὐδὲ τούτων τις τῶν νῦν βιούντων ἅπαντα γὰρ μεταβάλλειν καὶ τρέπεσθαι καὶ φθείρεσθαι πέφυκεν, ἵνα ἕτερα ἐφεξῆς γίνηται.",
+  "long": "Consider that before long thou wilt be nobody and nowhere, nor will any of the things exist which thou now seest, nor any of those who are now living. For all things are formed by nature to change and be turned and to perish, in order that other things in continuous succession may exist (ix. 28).",
+  "words": [
+   {
+    "n": 1,
+    "form": "πολὺ",
+    "lemma": "πολύς"
+   },
+   {
+    "n": 2,
+    "form": "οὐδαμοῦ",
+    "lemma": "οὐδαμοῦ"
+   },
+   {
+    "n": 3,
+    "form": "νῦν",
+    "lemma": "νῦν"
+   },
+   {
+    "n": 4,
+    "form": "βλέπεις",
+    "lemma": "βλέπω"
+   },
+   {
+    "n": 5,
+    "form": "βιούντων",
+    "lemma": "βιάω"
+   },
+   {
+    "n": 6,
+    "form": "μεταβάλλειν",
+    "lemma": "μεταβάλλω"
+   },
+   {
+    "n": 7,
+    "form": "τρέπεσθαι",
+    "lemma": "τρέπω"
+   },
+   {
+    "n": 8,
+    "form": "φθείρεσθαι",
+    "lemma": "φθείρω"
+   },
+   {
+    "n": 9,
+    "form": "πέφυκεν",
+    "lemma": "φύω"
+   },
+   {
+    "n": 10,
+    "form": "ἐφεξῆς",
+    "lemma": "ἐφεξῆς"
+   },
+   {
+    "n": 11,
+    "form": "γίνηται",
+    "lemma": "γίγνομαι"
+   }
+  ]
+ },
+ "12.22": {
+  "greek": "Ὅτι πάντα ὑπόληψις καὶ αὕτη ἐπὶ σοί ἆρον οὖν ὅτε θέλεις τὴν ὑπόληψιν καὶ ὥσπερ κάμψαντι τὴν ἄκραν γαλήνη, σταθερὰ πάντα καὶ κόλπος ἀκύμων.",
+  "long": "Consider that everything is opinion, and opinion is in thy power. Take away then, when thou choosest, thy opinion, and like a mariner who has doubled the promontory, thou wilt find calm, everything stable, and a waveless bay.",
+  "words": [
+   {
+    "n": 1,
+    "form": "ὑπόληψις",
+    "lemma": "ὑπόληψις"
+   },
+   {
+    "n": 2,
+    "form": "ἆρον",
+    "lemma": "αἴρω"
+   },
+   {
+    "n": 3,
+    "form": "θέλεις",
+    "lemma": "ἐθέλω"
+   },
+   {
+    "n": 4,
+    "form": "κάμψαντι",
+    "lemma": "κάμπτω"
+   },
+   {
+    "n": 5,
+    "form": "ἄκραν",
+    "lemma": "ἄκρα"
+   },
+   {
+    "n": 6,
+    "form": "γαλήνη",
+    "lemma": "γαλήνη"
+   },
+   {
+    "n": 7,
+    "form": "σταθερὰ",
+    "lemma": "σταθερός"
+   },
+   {
+    "n": 8,
+    "form": "κόλπος",
+    "lemma": "κόλπος"
+   },
+   {
+    "n": 9,
+    "form": "ἀκύμων",
+    "lemma": "ἀκύμων"
+   }
+  ]
+ },
+ "12.23": {
+  "greek": "Μία καὶ ἡτισοῦν ἐνέργεια κατὰ καιρὸν παυσαμένη οὐδὲν κακὸν πάσχει, καθὸ πέπαυται οὐδὲ ὁ πράξας τὴν πρᾶξιν ταύτην κατ’ αὐτὸ τοῦτο, καθὸ πέπαυται, κακόν τι πέπονθεν ὁμοίως οὖν τὸ ἐκ πασῶν τῶν πράξεων σύστημα, ὅπερ ἐστὶν ὁ βίος, ἐὰν ἐν καιρῷ παύσηται, οὐδὲν κακὸν πάσχει κατ’ αὐτὸ τοῦτο, καθὸ πέπαυται οὐδὲ ὁ καταπαύσας ἐν καιρῷ τὸν εἱρμὸν τοῦτον κακῶς διετέθη τὸν δὲ καιρὸν καὶ τὸν ὅρον δίδωσιν ἡ φύσις, ποτὲ μὲν καὶ ἡ ἰδία, ὅταν ἐν γήρᾳ, πάντως δὲ ἡ τῶν ὅλων, ἧς τῶν μερῶν μεταβαλλόντων νεαρὸς ἀεὶ καὶ ἀκμαῖος ὁ σύμπας κόσμος διαμένει καλὸν δὲ ἀεὶ πᾶν καὶ ὡραῖον τὸ συμφέρον τῷ ὅλῳ ἡ οὖν κατάπαυσις τοῦ βίου ἑκάστῳ οὐ κακὸν μὲν ὅτι οὐδὲ αἰσχρόν, εἴπερ καὶ ἀπροαίρετον καὶ οὐκ ἀκοινώνητον ἀγαθὸν δὲ εἴπερ τῷ ὅλῳ καίριον καὶ συμφέρον καὶ συμφερόμενον οὕτως γὰρ καὶ θεοφόρητος ὁ φερόμενος κατὰ ταὐτὰ θεῷ καὶ ἐπὶ ταὐτὰ τῇ γνώμῃ φερόμενος.",
+  "long": "Any one activity, whatever it may be, when it has ceased at its proper time, suffers no evil because it has ceased; nor he who has done this act, does he suffer any evil for this reason, that the act has ceased. In like manner then the whole, which consists of all the acts, which is our life, if it cease at its proper time, suffers no evil for this reason, that it has ceased; nor he who has terminated this series at the proper time, has he been ill dealt with. But the proper time and the limit nature fixes, sometimes as in old age the peculiar nature of man, but always the universal nature, by the change of whose parts the whole universe continues ever young and perfect.[A] And everything which is useful to the universal is always good and in season. Therefore the termination of life for every man is no evil, because neither is it shameful, since it is both independent of the will and not opposed to the general interest, but it is good, since it is seasonable, and profitable to and congruent with the universal. For thus too he is moved by the Deity who is moved in the same manner with the Deity, and moved towards the same thing in his mind.",
+  "words": [
+   {
+    "n": 1,
+    "form": "ἐνέργεια",
+    "lemma": "ἐνέργεια"
+   },
+   {
+    "n": 2,
+    "form": "καιρὸν",
+    "lemma": "καιρός"
+   },
+   {
+    "n": 3,
+    "form": "παυσαμένη",
+    "lemma": "παύω"
+   },
+   {
+    "n": 4,
+    "form": "κακὸν",
+    "lemma": "κακός"
+   },
+   {
+    "n": 5,
+    "form": "πάσχει",
+    "lemma": "πάσχω"
+   },
+   {
+    "n": 6,
+    "form": "καθὸ",
+    "lemma": "καθό"
+   },
+   {
+    "n": 7,
+    "form": "πράξας",
+    "lemma": "πράσσω"
+   },
+   {
+    "n": 8,
+    "form": "πρᾶξιν",
+    "lemma": "πρᾶξις"
+   },
+   {
+    "n": 9,
+    "form": "ὁμοίως",
+    "lemma": "ὅμοιος"
+   },
+   {
+    "n": 10,
+    "form": "σύστημα",
+    "lemma": "σύστημα"
+   },
+   {
+    "n": 11,
+    "form": "βίος",
+    "lemma": "βίος"
+   },
+   {
+    "n": 12,
+    "form": "καταπαύσας",
+    "lemma": "καταπαύω"
+   },
+   {
+    "n": 13,
+    "form": "εἱρμὸν",
+    "lemma": "εἱρμός"
+   },
+   {
+    "n": 14,
+    "form": "διετέθη",
+    "lemma": "διατίθημι"
+   },
+   {
+    "n": 15,
+    "form": "ὅρον",
+    "lemma": "ὅρος"
+   },
+   {
+    "n": 16,
+    "form": "δίδωσιν",
+    "lemma": "δίδωμι"
+   },
+   {
+    "n": 17,
+    "form": "φύσις",
+    "lemma": "φύσις"
+   },
+   {
+    "n": 18,
+    "form": "ποτὲ",
+    "lemma": "ποτέ"
+   },
+   {
+    "n": 19,
+    "form": "ἰδία",
+    "lemma": "ἴδιος"
+   },
+   {
+    "n": 20,
+    "form": "γήρᾳ",
+    "lemma": "γῆρας"
+   },
+   {
+    "n": 21,
+    "form": "πάντως",
+    "lemma": "πάντως"
+   },
+   {
+    "n": 22,
+    "form": "ὅλων",
+    "lemma": "ὅλος"
+   },
+   {
+    "n": 23,
+    "form": "μερῶν",
+    "lemma": "μέρος"
+   },
+   {
+    "n": 24,
+    "form": "μεταβαλλόντων",
+    "lemma": "μεταβάλλω"
+   },
+   {
+    "n": 25,
+    "form": "νεαρὸς",
+    "lemma": "νεαρός"
+   },
+   {
+    "n": 26,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί"
+   },
+   {
+    "n": 27,
+    "form": "ἀκμαῖος",
+    "lemma": "ἀκμαῖος"
+   },
+   {
+    "n": 28,
+    "form": "σύμπας",
+    "lemma": "σύμπας"
+   },
+   {
+    "n": 29,
+    "form": "κόσμος",
+    "lemma": "κόσμος"
+   },
+   {
+    "n": 30,
+    "form": "διαμένει",
+    "lemma": "διαμένω"
+   },
+   {
+    "n": 31,
+    "form": "καλὸν",
+    "lemma": "καλός"
+   },
+   {
+    "n": 32,
+    "form": "ὡραῖον",
+    "lemma": "ὡραῖος"
+   },
+   {
+    "n": 33,
+    "form": "συμφέρον",
+    "lemma": "συμφέρω"
+   },
+   {
+    "n": 34,
+    "form": "κατάπαυσις",
+    "lemma": "κατάπαυσις"
+   },
+   {
+    "n": 35,
+    "form": "αἰσχρόν",
+    "lemma": "αἰσχρός"
+   },
+   {
+    "n": 36,
+    "form": "ἀπροαίρετον",
+    "lemma": "ἀπροαίρετος"
+   },
+   {
+    "n": 37,
+    "form": "ἀκοινώνητον",
+    "lemma": "ἀκοινώνητος"
+   },
+   {
+    "n": 38,
+    "form": "ἀγαθὸν",
+    "lemma": "ἀγαθός"
+   },
+   {
+    "n": 39,
+    "form": "καίριον",
+    "lemma": "καίριος"
+   },
+   {
+    "n": 40,
+    "form": "θεοφόρητος",
+    "lemma": "θεοφόρητος"
+   },
+   {
+    "n": 41,
+    "form": "φερόμενος",
+    "lemma": "φέρω"
+   },
+   {
+    "n": 42,
+    "form": "θεῷ",
+    "lemma": "θεός"
+   },
+   {
+    "n": 43,
+    "form": "γνώμῃ",
+    "lemma": "γνώμη"
+   }
+  ]
+ },
+ "12.24": {
+  "greek": "Τρία ταῦτα δεῖ πρόχειρα ἔχειν ἐπὶ μὲν ὧν ποιεῖς, εἰ μήτε εἰκῇ μήτε ἄλλως ἢ ὡς ἂν ἡ Δίκη αὐτὴ ἐνήργησεν ἐπὶ δὲ τῶν ἔξωθεν συμβαινόντων, ὅτι ἤτοι κατ’ ἐπιτυχίαν ἢ κατὰ πρόνοιαν οὔτε δὲ τῇ ἐπιτυχίᾳ μεμπτέον οὔτε τῇ προνοίᾳ ἐγκλητέον δεύτερον τό ὁποῖον ἕκαστον ἀπὸ σπέρματος μέχρι ψυχώσεως καὶ ἀπὸ ψυχώσεως μέχρι τοῦ τὴν ψυχὴν ἀποδοῦναι καὶ ἐξ οἵων ἡ σύγκρισις καὶ εἰς οἷα ἡ λύσις τρίτον, εἰ ἄφνω μετέωρος ἐξαρθεὶς κατασκέψαιο τὰ ἀνθρώπεια καὶ τὴν πολυτροπίαν, ὅτι καταφρονήσεις συνιδὼν ἅμα καὶ ὅσον τὸ περιοικοῦν ἐναερίων καὶ ἐναιθερίων καὶ ὅτι, ὁσάκις ἂν ἐξαρθῇς, ταὐτὰ ὄψῃ, τὸ ὁμοειδές, τὸ ὀλιγοχρόνιον ἐπὶ τούτοις ὁ τῦφος.",
+  "long": "These three principles thou must have in readiness: In the things which thou doest, do nothing either inconsiderately or otherwise than as justice herself would act; but with respect to what may happen to thee from without, consider that it happens either by chance or according to providence, and thou must neither blame chance nor accuse providence. Second, consider what every being is from the seed to the time of its receiving a soul, and from the reception of a soul to the giving back of the same, and of what things every being is compounded, and into what things it is resolved. Third, if thou shouldst suddenly be raised up above the earth, and shouldst look down on human things, and observe the variety of them how great it is, and at the same time also shouldst see at a glance how great is the number of beings who dwell all around in the air and the ether, consider that as often as thou shouldst be raised up, thou wouldst see the same things, sameness of form and shortness of duration. Are these things to be proud of?",
+  "words": [
+   {
+    "n": 1,
+    "form": "δεῖ",
+    "lemma": "δεῖ"
+   },
+   {
+    "n": 2,
+    "form": "πρόχειρα",
+    "lemma": "πρόχειρος"
+   },
+   {
+    "n": 3,
+    "form": "ἔχειν",
+    "lemma": "ἔχω"
+   },
+   {
+    "n": 4,
+    "form": "ποιεῖς",
+    "lemma": "ποιέω"
+   },
+   {
+    "n": 5,
+    "form": "εἰκῇ",
+    "lemma": "εἰκῇ"
+   },
+   {
+    "n": 6,
+    "form": "ἄλλως",
+    "lemma": "ἄλλως"
+   },
+   {
+    "n": 7,
+    "form": "Δίκη",
+    "lemma": "Δίκη"
+   },
+   {
+    "n": 8,
+    "form": "ἐνήργησεν",
+    "lemma": "ἐνεργέω"
+   },
+   {
+    "n": 9,
+    "form": "ἔξωθεν",
+    "lemma": "ἔξωθεν"
+   },
+   {
+    "n": 10,
+    "form": "συμβαινόντων",
+    "lemma": "συμβαίνω"
+   },
+   {
+    "n": 11,
+    "form": "ἐπιτυχίαν",
+    "lemma": "ἐπιτυχία"
+   },
+   {
+    "n": 12,
+    "form": "πρόνοιαν",
+    "lemma": "πρόνοια"
+   },
+   {
+    "n": 13,
+    "form": "μεμπτέον",
+    "lemma": "μεμπτέος"
+   },
+   {
+    "n": 14,
+    "form": "ἐγκλητέον",
+    "lemma": "ἐγκλητέος"
+   },
+   {
+    "n": 15,
+    "form": "δεύτερον",
+    "lemma": "δεύτερος"
+   },
+   {
+    "n": 16,
+    "form": "σπέρματος",
+    "lemma": "σπέρμα"
+   },
+   {
+    "n": 17,
+    "form": "ψυχώσεως",
+    "lemma": "ψύχωσις"
+   },
+   {
+    "n": 18,
+    "form": "ψυχὴν",
+    "lemma": "ψυχή"
+   },
+   {
+    "n": 19,
+    "form": "ἀποδοῦναι",
+    "lemma": "ἀποδίδωμι"
+   },
+   {
+    "n": 20,
+    "form": "σύγκρισις",
+    "lemma": "σύγκρισις"
+   },
+   {
+    "n": 21,
+    "form": "λύσις",
+    "lemma": "λύσις"
+   },
+   {
+    "n": 22,
+    "form": "τρίτον",
+    "lemma": "τρίτος"
+   },
+   {
+    "n": 23,
+    "form": "ἄφνω",
+    "lemma": "ἄφνω"
+   },
+   {
+    "n": 24,
+    "form": "μετέωρος",
+    "lemma": "μετέωρος"
+   },
+   {
+    "n": 25,
+    "form": "ἐξαρθεὶς",
+    "lemma": "ἐξαίρω"
+   },
+   {
+    "n": 26,
+    "form": "κατασκέψαιο",
+    "lemma": "κατασκέπτομαι"
+   },
+   {
+    "n": 27,
+    "form": "ἀνθρώπεια",
+    "lemma": "ἀνθρώπειος"
+   },
+   {
+    "n": 28,
+    "form": "πολυτροπίαν",
+    "lemma": "πολυτροπία"
+   },
+   {
+    "n": 29,
+    "form": "καταφρονήσεις",
+    "lemma": "καταφρονέω"
+   },
+   {
+    "n": 30,
+    "form": "συνιδὼν",
+    "lemma": "συνοράω"
+   },
+   {
+    "n": 31,
+    "form": "ἅμα",
+    "lemma": "ἅμα"
+   },
+   {
+    "n": 32,
+    "form": "περιοικοῦν",
+    "lemma": "περιοικέω"
+   },
+   {
+    "n": 33,
+    "form": "ἐναερίων",
+    "lemma": "ἐναέριος"
+   },
+   {
+    "n": 34,
+    "form": "ἐναιθερίων",
+    "lemma": "ἐναιθέριος"
+   },
+   {
+    "n": 35,
+    "form": "ὁσάκις",
+    "lemma": "ὁσάκις"
+   },
+   {
+    "n": 36,
+    "form": "ὄψῃ",
+    "lemma": "ὁράω"
+   },
+   {
+    "n": 37,
+    "form": "ὁμοειδές",
+    "lemma": "ὁμοειδής"
+   },
+   {
+    "n": 38,
+    "form": "ὀλιγοχρόνιον",
+    "lemma": "ὀλιγοχρόνιος"
+   },
+   {
+    "n": 39,
+    "form": "τῦφος",
+    "lemma": "τῦφος"
+   }
+  ]
+ },
+ "12.25": {
+  "greek": "Βάλε ἔξω τὴν ὑπόληψιν σέσωσαι τίς οὖν ὁ κωλύων ἐκβάλλειν;",
+  "long": "Cast away opinion: thou art saved. Who then hinders thee from casting it away?",
+  "words": [
+   {
+    "n": 1,
+    "form": "Βάλε",
+    "lemma": "βάλλω"
+   },
+   {
+    "n": 2,
+    "form": "ἔξω",
+    "lemma": "ἔξω"
+   },
+   {
+    "n": 3,
+    "form": "ὑπόληψιν",
+    "lemma": "ὑπόληψις"
+   },
+   {
+    "n": 4,
+    "form": "σέσωσαι",
+    "lemma": "σῴζω"
+   },
+   {
+    "n": 5,
+    "form": "κωλύων",
+    "lemma": "κωλύω"
+   },
+   {
+    "n": 6,
+    "form": "ἐκβάλλειν",
+    "lemma": "ἐκβάλλω"
+   }
+  ]
+ },
+ "12.26": {
+  "greek": "Ὅταν δυσφορῇς ἐπί τινι, ἐπελάθου τοῦ, ὅτι πάντα κατὰ τὴν τῶν ὅλων φύσιν γίνεται, καὶ τοῦ, ὅτι τὸ ἁμαρτανόμενον ἀλλότριον, καὶ ἐπὶ τούτοις τοῦ, ὅτι πᾶν τὸ γινόμενον οὕτως ἀεὶ ἐγίνετο καὶ γενήσεται καὶ νῦν πανταχοῦ γίνεται τοῦ, ὅση ἡ συγγένεια ἀνθρώπου πρὸς πᾶν τὸ ἀνθρώπειον γένος οὐ γὰρ αἱματίου ἢ σπερματίου, ἀλλὰ νοῦ κοινωνία ἐπελάθου δὲ καὶ τοῦ, ὅτι ὁ ἑκάστου νοῦς θεὸς καὶ ἐκεῖθεν ἐρρύηκεν τοῦ, ὅτι οὐδὲν ἴδιον οὐδενός, ἀλλὰ καὶ τὸ τεκνίον καὶ τὸ σωμάτιον καὶ αὐτὸ τὸ ψυχάριον ἐκεῖθεν ἐλήλυθεν τοῦ, ὅτι πάνθ’ ὑπόληψις τοῦ, ὅτι τὸ παρὸν μόνον ἕκαστος ζῇ καὶ τοῦτο ἀποβάλλει.",
+  "long": "When thou art troubled about anything, thou hast forgotten this, that all things happen according to the universal nature; and forgotten this, that a man's wrongful act is nothing to thee; and further thou hast forgotten this, that everything which happens, always happened so and will happen so, and now happens so everywhere; forgotten this too, how close is the kinship between a man and the whole human race, for it is a community, not of a little blood or seed, but of intelligence. And thou hast forgotten this too, that every man's intelligence is a god and is an efflux of the Deity;[A] and forgotten this, that nothing is a man's own, but that his child and his body and his very soul came from the Deity; forgotten this, that everything is opinion; and lastly thou hast forgotten that every man lives the present time only, and loses only this.",
+  "words": [
+   {
+    "n": 1,
+    "form": "δυσφορῇς",
+    "lemma": "δυσφορέω"
+   },
+   {
+    "n": 2,
+    "form": "ἐπελάθου",
+    "lemma": "ἐπιλανθάνομαι"
+   },
+   {
+    "n": 3,
+    "form": "ὅλων",
+    "lemma": "ὅλος"
+   },
+   {
+    "n": 4,
+    "form": "φύσιν",
+    "lemma": "φύσις"
+   },
+   {
+    "n": 5,
+    "form": "γίνεται",
+    "lemma": "γίγνομαι"
+   },
+   {
+    "n": 6,
+    "form": "ἁμαρτανόμενον",
+    "lemma": "ἁμαρτάνω"
+   },
+   {
+    "n": 7,
+    "form": "ἀλλότριον",
+    "lemma": "ἀλλότριος"
+   },
+   {
+    "n": 8,
+    "form": "ἀεὶ",
+    "lemma": "ἀεί"
+   },
+   {
+    "n": 9,
+    "form": "νῦν",
+    "lemma": "νῦν"
+   },
+   {
+    "n": 10,
+    "form": "πανταχοῦ",
+    "lemma": "πανταχοῦ"
+   },
+   {
+    "n": 11,
+    "form": "συγγένεια",
+    "lemma": "συγγένεια"
+   },
+   {
+    "n": 12,
+    "form": "ἀνθρώπου",
+    "lemma": "ἄνθρωπος"
+   },
+   {
+    "n": 13,
+    "form": "ἀνθρώπειον",
+    "lemma": "ἀνθρώπειος"
+   },
+   {
+    "n": 14,
+    "form": "γένος",
+    "lemma": "γένος"
+   },
+   {
+    "n": 15,
+    "form": "αἱματίου",
+    "lemma": "αἱμάτιον"
+   },
+   {
+    "n": 16,
+    "form": "σπερματίου",
+    "lemma": "σπερμάτιον"
+   },
+   {
+    "n": 17,
+    "form": "νοῦ",
+    "lemma": "νόος"
+   },
+   {
+    "n": 18,
+    "form": "κοινωνία",
+    "lemma": "κοινωνία"
+   },
+   {
+    "n": 19,
+    "form": "θεὸς",
+    "lemma": "θεός"
+   },
+   {
+    "n": 20,
+    "form": "ἐκεῖθεν",
+    "lemma": "ἐκεῖθεν"
+   },
+   {
+    "n": 21,
+    "form": "ἐρρύηκεν",
+    "lemma": "ῥέω"
+   },
+   {
+    "n": 22,
+    "form": "ἴδιον",
+    "lemma": "ἴδιος"
+   },
+   {
+    "n": 23,
+    "form": "τεκνίον",
+    "lemma": "τεκνίον"
+   },
+   {
+    "n": 24,
+    "form": "σωμάτιον",
+    "lemma": "σωμάτιον"
+   },
+   {
+    "n": 25,
+    "form": "ψυχάριον",
+    "lemma": "ψυχάριον"
+   },
+   {
+    "n": 26,
+    "form": "ἐλήλυθεν",
+    "lemma": "ἔρχομαι"
+   },
+   {
+    "n": 27,
+    "form": "ὑπόληψις",
+    "lemma": "ὑπόληψις"
+   },
+   {
+    "n": 28,
+    "form": "παρὸν",
+    "lemma": "πάρειμι"
+   },
+   {
+    "n": 29,
+    "form": "μόνον",
+    "lemma": "μόνος"
+   },
+   {
+    "n": 30,
+    "form": "ζῇ",
+    "lemma": "ζάω"
+   },
+   {
+    "n": 31,
+    "form": "ἀποβάλλει",
+    "lemma": "ἀποβάλλω"
+   }
+  ]
+ },
+ "12.27": {
+  "greek": "Συνεχῶς ἀναπολεῖν τοὺς ἐπί τινι λίαν ἀγανακτήσαντας, τοὺς ἐν μεγίσταις δόξαις ἢ συμφοραῖς ἢ ἔχθραις ἢ ὁποιαισοῦν τύχαις ἀκμάσαντας εἶτα ἐφιστάνειν ποῦ νῦν πάντα ἐκεῖνα καπνὸς καὶ σποδὸς καὶ μῦθος ἢ οὐδὲ μῦθος συμπροσπιπτέτω δὲ καὶ τὸ τοιοῦτο πᾶν, οἷον Φάβιος Κατουλλῖνος ἐπ’ ἀγροῦ καὶ Λούσιος Δοῦπος ἐν τοῖς κήποις καὶ Στερτίνιος ἐν Βαίαις καὶ Τιβέριος ἐν Καπρίαις καὶ Οὐήλιος Ῥοῦφος καὶ ὅλως ἡ πρὸς ὁτιοῦν μετ’ οἰήσεως διαφορά καὶ ὡς εὐτελὲς πᾶν τὸ κατεντεινόμενον καὶ ὅσῳ φιλοσοφώτερον τὸ ἐπὶ τῆς δοθείσης ὕλης ἑαυτὸν δίκαιον, σώφρονα, θεοῖς ἑπόμενον ἀφελῶς παρέχειν ὁ γὰρ ὑπὸ ἀτυφίᾳ τῦφος τυφόμενος πάντων χαλεπώτατος.",
+  "long": "Constantly bring to thy recollection those who have complained greatly about anything, those who have been most conspicuous by the greatest fame or misfortunes or enmities or fortunes of any kind: then think where are they all now? Smoke and ash and a tale, or not even a tale. And let there be present to thy mind also everything of this sort, how Fabius Catellinus lived in the country, and Lucius Lupus in his gardens, and Stertinius at Briae, and Tiberius at Capreae, and Velius Rufus [or Rufus at Velia]; and in fine think of the eager pursuit of anything conjoined with pride;[A] and how worthless everything is after which men violently strain; and how much more philosophical it is for a man in the opportunities presented to him to show himself just, temperate, obedient to the gods, and to do this with all simplicity: for the pride which is proud of its want of pride is the most intolerable of all.",
+  "words": [
+   {
+    "n": 1,
+    "form": "Συνεχῶς",
+    "lemma": "συνεχής"
+   },
+   {
+    "n": 2,
+    "form": "ἀναπολεῖν",
+    "lemma": "ἀναπολέω"
+   },
+   {
+    "n": 3,
+    "form": "λίαν",
+    "lemma": "λίαν"
+   },
+   {
+    "n": 4,
+    "form": "ἀγανακτήσαντας",
+    "lemma": "ἀγανακτέω"
+   },
+   {
+    "n": 5,
+    "form": "μεγίσταις",
+    "lemma": "μέγας"
+   },
+   {
+    "n": 6,
+    "form": "δόξαις",
+    "lemma": "δόξα"
+   },
+   {
+    "n": 7,
+    "form": "συμφοραῖς",
+    "lemma": "συμφορά"
+   },
+   {
+    "n": 8,
+    "form": "ἔχθραις",
+    "lemma": "ἔχθρα"
+   },
+   {
+    "n": 9,
+    "form": "τύχαις",
+    "lemma": "τύχη"
+   },
+   {
+    "n": 10,
+    "form": "ἀκμάσαντας",
+    "lemma": "ἀκμάζω"
+   },
+   {
+    "n": 11,
+    "form": "εἶτα",
+    "lemma": "εἶτα"
+   },
+   {
+    "n": 12,
+    "form": "ἐφιστάνειν",
+    "lemma": "ἐφιστάνω"
+   },
+   {
+    "n": 13,
+    "form": "ποῦ",
+    "lemma": "ποῦ"
+   },
+   {
+    "n": 14,
+    "form": "νῦν",
+    "lemma": "νῦν"
+   },
+   {
+    "n": 15,
+    "form": "καπνὸς",
+    "lemma": "καπνός"
+   },
+   {
+    "n": 16,
+    "form": "σποδὸς",
+    "lemma": "σποδός"
+   },
+   {
+    "n": 17,
+    "form": "μῦθος",
+    "lemma": "μῦθος"
+   },
+   {
+    "n": 18,
+    "form": "συμπροσπιπτέτω",
+    "lemma": "συμπροσπίτνω"
+   },
+   {
+    "n": 19,
+    "form": "ἀγροῦ",
+    "lemma": "ἀγρός"
+   },
+   {
+    "n": 20,
+    "form": "κήποις",
+    "lemma": "κῆπος"
+   },
+   {
+    "n": 21,
+    "form": "ὅλως",
+    "lemma": "ὅλος"
+   },
+   {
+    "n": 22,
+    "form": "οἰήσεως",
+    "lemma": "οἴησις"
+   },
+   {
+    "n": 23,
+    "form": "διαφορά",
+    "lemma": "διαφορά"
+   },
+   {
+    "n": 24,
+    "form": "εὐτελὲς",
+    "lemma": "εὐτελής"
+   },
+   {
+    "n": 25,
+    "form": "κατεντεινόμενον",
+    "lemma": "κατεντείνω"
+   },
+   {
+    "n": 26,
+    "form": "φιλοσοφώτερον",
+    "lemma": "φιλόσοφος"
+   },
+   {
+    "n": 27,
+    "form": "δοθείσης",
+    "lemma": "δίδωμι"
+   },
+   {
+    "n": 28,
+    "form": "ὕλης",
+    "lemma": "ὕλη"
+   },
+   {
+    "n": 29,
+    "form": "δίκαιον",
+    "lemma": "δίκαιος"
+   },
+   {
+    "n": 30,
+    "form": "σώφρονα",
+    "lemma": "σώφρων"
+   },
+   {
+    "n": 31,
+    "form": "θεοῖς",
+    "lemma": "θεός"
+   },
+   {
+    "n": 32,
+    "form": "ἑπόμενον",
+    "lemma": "ἕπομαι"
+   },
+   {
+    "n": 33,
+    "form": "ἀφελῶς",
+    "lemma": "ἀφελής"
+   },
+   {
+    "n": 34,
+    "form": "παρέχειν",
+    "lemma": "παρέχω"
+   },
+   {
+    "n": 35,
+    "form": "ἀτυφίᾳ",
+    "lemma": "ἀτυφία"
+   },
+   {
+    "n": 36,
+    "form": "τῦφος",
+    "lemma": "τῦφος"
+   },
+   {
+    "n": 37,
+    "form": "τυφόμενος",
+    "lemma": "τύφω"
+   },
+   {
+    "n": 38,
+    "form": "χαλεπώτατος",
+    "lemma": "χαλεπός"
+   }
+  ]
+ }
+}

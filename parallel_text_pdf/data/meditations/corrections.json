@@ -1,0 +1,111 @@
+{
+  "_about": "Proofreading corrections applied by scripts/meditations_vocab_ai.py (2026-11-19). 'english' and 'greek': each 'find' must occur exactly once in that chapter ('greek' applies to the Perseus source text, data-sources/canonical-greekLit/.../tlg0562.tlg001.perseus-grc2.xml), or the build stops. 'english' corrections also apply to word-list answers in that chapter that contain the same text. 'wordlist': 'n' is the entry number in the chapter's word list; 'form' and 'original' must match, or the build stops; 'english' null means the entry is left out (no counterpart shown). Sources of the findings: data/meditations/proofread/out_NN.json and the proofreading notes in README section 9.",
+  "english": [
+    {
+      "chapter": "5.15",
+      "find": "snowed",
+      "replace": "showed",
+      "reason": "typo in source text"
+    },
+    {
+      "chapter": "5.29",
+      "find": "them art gone out",
+      "replace": "thou art gone out",
+      "reason": "typo in source text"
+    },
+    {
+      "chapter": "8.45",
+      "find": "comformably",
+      "replace": "conformably",
+      "reason": "typo in source text"
+    },
+    {
+      "chapter": "10.15",
+      "find": "Let me see",
+      "replace": "Let men see",
+      "reason": "typo in source text; Greek ἰδέτωσαν … οἱ ἄνθρωποι"
+    },
+    {
+      "chapter": "11.18",
+      "find": "nattering",
+      "replace": "flattering",
+      "reason": "typo in source text; Greek κολακεύειν"
+    }
+  ],
+  "greek": [
+    {
+      "chapter": "7.51",
+      "find": ". .θεόθεν",
+      "replace": ". . θεόθεν",
+      "reason": "the source's row of dots (omitted lines) runs into the next word across <lb/>"
+    },
+    {
+      "chapter": "7.74",
+      "find": "φύσιν·μὴ",
+      "replace": "φύσιν· μὴ",
+      "reason": "missing space after raised dot in the source"
+    },
+    {
+      "chapter": "8.10",
+      "find": "ἄρα ·χρήσιμον",
+      "replace": "ἄρα χρήσιμον",
+      "reason": "stray raised dot in the source; it would split οὔτε … οὔτε"
+    },
+    {
+      "chapter": "8.17",
+      "find": "ἐπὶ ·σοί",
+      "replace": "ἐπὶ σοί",
+      "reason": "stray raised dot in the source; a comma follows σοί"
+    }
+  ],
+  "wordlist": [
+    {
+      "chapter": "1.6",
+      "n": 1,
+      "form": "ἀκενόσπουδον",
+      "original": "busy myself about trifling things",
+      "english": "not to busy myself about trifling things",
+      "reason": "privative ἀ-: printed gloss meant the opposite"
+    },
+    {
+      "chapter": "1.15",
+      "n": 19,
+      "form": "ἀνέκπληκτον",
+      "original": "surprise",
+      "english": null,
+      "reason": "Greek means 'not surprised'; Long's 'never' is shared with another word"
+    },
+    {
+      "chapter": "4.24",
+      "n": 20,
+      "form": "περιέλῃ",
+      "original": "takes",
+      "english": "takes this away",
+      "reason": "Long: 'takes this away'"
+    },
+    {
+      "chapter": "7.63",
+      "n": 12,
+      "form": "μεμνῆσθαι",
+      "original": "bear",
+      "english": null,
+      "reason": "Long: 'bear this constantly in mind'; 'constantly' belongs to διηνεκῶς"
+    },
+    {
+      "chapter": "7.67",
+      "n": 13,
+      "form": "μέμνησο",
+      "original": "bear",
+      "english": "bear this in mind",
+      "reason": "Long: 'bear this in mind'"
+    },
+    {
+      "chapter": "8.7",
+      "n": 26,
+      "form": "ἀλόγου",
+      "original": "reason",
+      "english": null,
+      "reason": "Greek means 'without reason'; Long's 'has not' is shared with ἀναισθήτου"
+    }
+  ]
+}

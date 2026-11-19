@@ -1,0 +1,5 @@
+# Versions used to build the Meditations PDFs (2026-11-18).
+reportlab==5.1.0
+pypdfium2==5.15.2
+nltk==3.10.4
+pyaegean[neural]==0.61.0

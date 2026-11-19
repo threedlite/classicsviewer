@@ -1,0 +1,10 @@
+# Build logs and side files written next to each PDF in output/.
+# The PDFs themselves are not ignored.
+output/*.log
+output/*.pdf.chapters.json
+output/*.pdf.vocab.tsv
+output/*.pdf.names.txt
+output/*.pdf.lemma_changes.tsv
+
+# Local venv (see requirements.txt).
+venv/

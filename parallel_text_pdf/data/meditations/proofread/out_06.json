@@ -1,0 +1,5 @@
+{
+ "7.63": {"12": {"verdict": "too_short", "english": "bear", "suggest": null, "reason": "Long renders μεμνῆσθαι as 'bear ... in mind' split around other words; 'bear' alone reads as carry/endure."}},
+ "7.67": {"13": {"verdict": "too_short", "english": "bear", "suggest": "bear this in mind", "reason": "μέμνησο is rendered 'bear this in mind'; 'bear' alone is misleading."}},
+ "8.7": {"26": {"verdict": "too_short", "english": "reason", "suggest": null, "reason": "ἀλόγου means without reason (Long: 'has not ... reason'); 'reason' alone inverts the meaning."}}
+}
