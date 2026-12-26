@@ -38,11 +38,45 @@ class EntityResolver:
         return "&amp;" + sysid + ";"
 
 
+def space_titles(tree):
+    """Keep <title> text apart from the words next to it.
+
+    A title in running text has its spaces, but one that serves as a heading
+    (<quote><title>Ψήφισμα</title>) would be joined to the text around it.
+    No space is added after a full stop: the prose importers split lines there,
+    and that would renumber the text.
+    """
+    def is_a(elem, *names):
+        return isinstance(elem.tag, str) and elem.tag.split('}')[-1] in names
+
+    for parent in tree.iter():
+        previous = None
+        for child in parent:
+            opens_with_title = is_a(child, 'title') or (
+                is_a(child, 'quote', 'q', 'p') and len(child)
+                and not (child.text or '').strip() and is_a(child[0], 'title'))
+            follows_title = previous is not None and is_a(previous, 'title') and is_a(
+                child, 'title', 'quote', 'q', 'p', 'l', 'lg')
+            if opens_with_title or follows_title:
+                before = parent.text if previous is None else previous.tail
+                if not before and previous is not None:
+                    before = ''.join(previous.itertext())
+                if (before or '')[-1:].isalnum() and ''.join(child.itertext()).strip()[:1].isalnum():
+                    if previous is None:
+                        parent.text += ' '
+                    else:
+                        previous.tail = (previous.tail or '') + ' '
+            if is_a(child, 'title') and (child.tail or '')[:1].isalnum():
+                child.tail = ' ' + child.tail
+            previous = child
+    return tree
+
+
 def parse_xml_with_entity_resolver(xml_path):
     """Parse XML file with custom entity resolver to handle undefined entities"""
     try:
         # First try normal parsing
-        return ET.parse(xml_path), False
+        return space_titles(ET.parse(xml_path)), False
     except ET.ParseError as e:
         if "undefined entity" in str(e):
             # Read file and escape all non-standard entities in one pass
@@ -63,7 +97,7 @@ def parse_xml_with_entity_resolver(xml_path):
 
             # Parse the fixed content
             from io import StringIO
-            return ET.parse(StringIO(content)), True
+            return space_titles(ET.parse(StringIO(content))), True
         else:
             raise e
 
@@ -943,7 +977,7 @@ def get_text_content(elem, preserve_milestones=False, bekker_page_state=None):
         bekker_page_state = [None]
 
     # Skip editorial elements entirely
-    excluded_tags = {'note', 'foreign', 'ref', 'bibl', 'editorialDecl', 'teiHeader', 'gloss', 'title', 'rdg', 'del'}
+    excluded_tags = {'note', 'foreign', 'ref', 'bibl', 'editorialDecl', 'teiHeader', 'gloss', 'rdg', 'del'}
     tag_name = elem.tag.split('}')[-1] if '}' in elem.tag else elem.tag
 
     if tag_name in excluded_tags:
