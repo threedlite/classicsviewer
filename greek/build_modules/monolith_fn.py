@@ -6367,8 +6367,20 @@ def process_prose_with_books(root, work_id, cursor, language, uses_old_tei=False
     if books_processed == 0:
         print(f"      Warning: No books found for {work_id}")
 
-def process_prose_text(root, work_id, cursor, language):
-    """Process prose texts which have sections instead of lines"""
+def get_innermost_textpart_subtypes(root):
+    """Return the subtypes of the textparts that contain no further textparts."""
+    textparts = [e for e in root.iter() if is_div_tag(e.tag) and e.get('type') == 'textpart']
+    return sorted({e.get('subtype') for e in textparts if e.get('subtype') and
+                   not any(d is not e and is_div_tag(d.tag) and d.get('type') == 'textpart' for d in e.iter())})
+
+
+def process_prose_text(root, work_id, cursor, language, section_subtypes=None):
+    """Process prose texts which have sections instead of lines
+
+    Args:
+        section_subtypes: Textpart subtypes to read instead of the standard ones.
+                          Set only by the last-resort fallback at the end.
+    """
     import re
     
     # Check if this is Plato or Aristotle for milestone tracking
@@ -6436,6 +6448,11 @@ def process_prose_text(root, work_id, cursor, language):
     letter_opener_dateline = None
     letter_opener_applied = False  # Track if we've applied the opener to the first paragraph
 
+    # Subtypes to read, and those whose nested divs hold their own paragraphs
+    is_fallback = section_subtypes is not None
+    nested_subtypes = section_subtypes or ['section', 'chapter', 'fragment']
+    section_subtypes = section_subtypes or ['section', 'chapter', 'fragment', 'entry', 'work', 'excerpt']
+
     # Find all sections (divs with type="textpart" and subtype="section" or "chapter")
     for elem in root.iter():
         # Check for letter divs and extract opener info
@@ -6487,7 +6504,7 @@ def process_prose_text(root, work_id, cursor, language):
         # Handle EpiDoc format sections
         is_section_div = (is_div_tag(elem.tag) and
                          elem.get('type') == 'textpart' and
-                         elem.get('subtype') in ['section', 'chapter', 'fragment', 'entry', 'work', 'excerpt'])
+                         elem.get('subtype') in section_subtypes)
 
         # Also handle old TEI format sections (div2 type="section" or "chapter")
         if not is_section_div and is_old_tei_div_tag(elem.tag):
@@ -6502,7 +6519,7 @@ def process_prose_text(root, work_id, cursor, language):
             # First try to extract paragraphs from this section
             # Use get_paragraphs_for_div() to prevent duplication when divs are nested
             # Pass processable subtypes so we only skip when nested divs will be processed
-            paragraphs_to_process = get_paragraphs_for_div(elem, ['section', 'chapter', 'fragment'])
+            paragraphs_to_process = get_paragraphs_for_div(elem, nested_subtypes)
             paragraphs_found = len(paragraphs_to_process) > 0
 
             # Build a mapping from paragraph elements to their speakers
@@ -6633,7 +6650,7 @@ def process_prose_text(root, work_id, cursor, language):
             # twice (once collapsed here from .iter(), once again when the
             # nested sections are visited). See FIX_PLAN.md Issue 1.
             if not paragraphs_found and not has_nested_textpart_divs(
-                    elem, ['section', 'chapter', 'fragment']):
+                    elem, nested_subtypes):
                 # Extract label/salute/dateline/speaker from this section div
                 section_label = None
                 section_salute = None
@@ -6759,6 +6776,16 @@ def process_prose_text(root, work_id, cursor, language):
                                 'milestone': None,
                                 'speaker': None
                             })
+
+    # Last resort: some works use none of the subtypes above (Aelius Aristides
+    # "Jebb_page", Basil "letter", Epictetus' Gnomology "sentence") and would end
+    # up without any text. Read their innermost textparts, whatever they are called.
+    if not all_lines and not is_fallback:
+        subtypes = get_innermost_textpart_subtypes(root)
+        if subtypes:
+            print(f"      No standard sections; using textparts of subtype {', '.join(subtypes)}")
+            process_prose_text(root, work_id, cursor, language, section_subtypes=subtypes)
+            return
 
     if all_lines:
         # Insert book with actual line count
@@ -7354,6 +7381,31 @@ def update_book_extents(cursor, work_id):
             cursor.execute("UPDATE books SET end_line = ?, line_count = ? WHERE id = ?", (last, last, book_id))
 
 
+def number_unnumbered_lines(root):
+    """Give verse lines without an n attribute the number of the line before them.
+
+    The verse importers skip <l> elements that have no number. Some editions
+    leave it off the second half of a divided line (Seneca, Octavia), so the
+    text was dropped. Lines inside <quote> are left alone, as in
+    count_l_tags_excluding_quotes().
+    """
+    previous = None
+
+    def walk(elem):
+        nonlocal previous
+        for child in elem:
+            if is_l_tag(child.tag):
+                if child.get('n') is None:
+                    if previous is not None:
+                        child.set('n', previous)
+                elif parse_line_number(child.get('n')) is not None:
+                    previous = child.get('n')
+            elif not is_quote_tag(child.tag):
+                walk(child)
+
+    walk(root)
+
+
 def process_text_file(xml_path, work_id, cursor, language):
     """Process a single text file and extract books/lines"""
     try:
@@ -7419,7 +7471,10 @@ def process_text_file(xml_path, work_id, cursor, language):
             # For prose texts, process sections as the main unit
             process_prose_text(root, work_id, cursor, language)
             return
-        elif is_drama:
+
+        number_unnumbered_lines(root)
+
+        if is_drama:
             # For dramatic texts, treat the entire play as one book
             book_id = f"{work_id}.001"
             lines = []
