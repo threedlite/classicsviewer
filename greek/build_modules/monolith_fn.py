@@ -3468,6 +3468,54 @@ def get_element_hierarchy_type(elem):
     else:
         return 'empty'      # No relevant content
 
+def get_verse_card_ranges(book_elem, cursor, book_id):
+    """Return [(card_divs, start_line, end_line)] if a verse translation has to be
+    aligned by its card divisions, else None.
+
+    A Perseus card is numbered after the source line it starts at, but the <l>
+    elements inside may have no number at all (Leonard's Lucretius) or count the
+    verses of the translation (Williams' Aeneid, More's Metamorphoses). Used as
+    line numbers, those put the text next to the wrong lines, up to several
+    hundred lines off, or past the end of the book.
+    """
+    cards = [(parse_line_number(d.get('n')), d) for d in book_elem.iter()
+             if is_div_tag(d.tag) and d.get('type') == 'textpart' and d.get('subtype') == 'card']
+    if not cards or any(n is None for n, _ in cards):
+        return None
+    last = cursor.execute("SELECT line_count FROM books WHERE id = ?", (book_id,)).fetchone()
+    last = last[0] if last else None
+    if not last or max(n for n, _ in cards) > last:
+        return None
+
+    # Every verse must be inside a card, or it would be lost
+    verses = sum(1 for e in book_elem.iter() if is_l_tag(e.tag))
+    in_cards = [[parse_line_number(e.get('n')) for e in d.iter() if is_l_tag(e.tag)] for _, d in cards]
+    if not verses or sum(len(c) for c in in_cards) != verses:
+        return None
+
+    # Verse numbers that follow the source agree with the number of their card
+    if all(None not in verse_ns and (not verse_ns or abs(verse_ns[0] - card_n) <= 5)
+           for verse_ns, (card_n, _) in zip(in_cards, cards)):
+        return None
+
+    # One card out of order is a misprint (Georgics 3: 295, 239, 349); its verses
+    # join the card before it. More than that is not a numbering to rely on.
+    groups = []
+    misprints = 0
+    for card_n, div in cards:
+        if groups and card_n < groups[-1][0]:
+            misprints += 1
+            groups[-1][1].append(div)
+        else:
+            groups.append((card_n, [div]))
+    if misprints > 1:
+        return None
+
+    starts = [1] + [card_n for card_n, _ in groups[1:]]
+    ends = [max(start, following - 1) for start, following in zip(starts, starts[1:])] + [last]
+    return [(divs, start, end) for (_, divs), start, end in zip(groups, starts, ends)]
+
+
 def extract_translation_segments(book_elem, book_id, cursor, translator, is_aligned=False):
     """Extract translation segments based on milestone markers"""
     segments = []
@@ -4272,6 +4320,31 @@ def extract_translation_segments(book_elem, book_id, cursor, translator, is_alig
     
     # Check if we need to extract lines from poems/epigrams within this book
     # This handles poetry books that contain poem subdivisions
+    card_ranges = get_verse_card_ranges(book_elem, cursor, book_id) if len(segments) == 0 else None
+    if card_ranges:
+        print(f"          Verse numbers do not follow the source; aligning by {len(card_ranges)} cards")
+        for card_divs, card_start, card_end in card_ranges:
+            pending_head = None
+            texts = []
+            for elem in (e for card in card_divs for e in card.iter()):
+                if is_head_tag(elem.tag):
+                    pending_head = get_text_content(elem).strip() or None
+                elif is_l_tag(elem.tag):
+                    line_text = get_text_content(elem).strip()
+                    if line_text:
+                        texts.append((line_text, pending_head))
+                        pending_head = None
+            # Spread the verses of the card evenly over its source lines
+            for i, (line_text, head) in enumerate(texts):
+                line_num = card_start + i * (card_end - card_start + 1) // len(texts)
+                segments.append({
+                    'start_line': line_num,
+                    'end_line': line_num,
+                    'text': line_text,
+                    'translator': translator,
+                    'speaker': head
+                })
+
     if len(segments) == 0:  # If we found no segments yet, look for poems/lines
         # First check if there are poem subdivisions (like in Horace)
         poem_divs = []
