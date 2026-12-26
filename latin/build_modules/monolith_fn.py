@@ -72,6 +72,23 @@ def space_titles(tree):
     return tree
 
 
+def fix_mislabelled_textparts(tree):
+    """Give a division labelled just "textpart" the subtype of its siblings.
+
+    Section 1 of Smith's translation of De Stoicorum repugnantiis is a
+    "textpart" next to 46 "section" divisions. It was taken for a book, and the
+    other sections were dropped.
+    """
+    for parent in tree.iter():
+        parts = [d for d in parent if is_div_tag(d.tag) and d.get('type') == 'textpart']
+        subtypes = {d.get('subtype') for d in parts} - {'textpart'}
+        odd = [d for d in parts if d.get('subtype') == 'textpart']
+        if odd and len(subtypes) == 1 and len(odd) < len(parts) - len(odd):
+            for div in odd:
+                div.set('subtype', next(iter(subtypes)) or 'textpart')
+    return tree
+
+
 def keep_foreign_words(tree):
     """Keep the Greek and other foreign words that a translation quotes.
 
@@ -1437,7 +1454,25 @@ def extract_translation_segments(book_elem, book_id, cursor, translator, is_alig
     # Single editor milestones in Plutarch are just editorial markers, not reference systems
     if milestone_count > 0 and (milestone_count > 5 or not editor_milestone_only):
         milestones_found = True
-    
+
+    # A few editor's milestones in a translation that is divided into numbered
+    # sections are strays. Milestone mode would drop every paragraph before the
+    # first of them (nearly all of Baxter's De Iside et Osiride). Paragraphs
+    # outside the sections would be lost instead, so there must not be any.
+    if milestones_found and editor_milestone_only:
+        numbered_sections = [
+            d for d in book_elem.iter()
+            if is_div_tag(d.tag) and d.get('type') == 'textpart'
+            and d.get('subtype') in ('section', 'chapter') and d.get('n')
+            and any(is_p_tag(child.tag) for child in d)]
+        section_milestones = sum(
+            1 for e in book_elem.iter()
+            if is_milestone_tag(e.tag) and e.get('unit') in ('section', 'chapter'))
+        in_sections = {p for d in numbered_sections for p in d.iter() if is_p_tag(p.tag)}
+        if len(numbered_sections) > section_milestones and all(
+                p in in_sections for p in book_elem.iter() if is_p_tag(p.tag)):
+            milestones_found = False
+
     print(f"          Milestones found: {milestones_found} (total: {milestone_count}, editor_only: {editor_milestone_only})")
     
     # Initialize milestone type flags (used after segment extraction)
@@ -2609,6 +2644,7 @@ def process_translations(work_dir, work_id, cursor, altbook_mapping=None):
         try:
             tree, entity_resolver_used = parse_xml_with_entity_resolver(trans_file)
             keep_foreign_words(tree)
+            fix_mislabelled_textparts(tree)
             if entity_resolver_used:
                 entity_resolver_used_count += 1
             root = tree.getroot()
