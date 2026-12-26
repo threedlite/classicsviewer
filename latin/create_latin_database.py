@@ -28,7 +28,7 @@ Modes:
            APK. Output must stay bit-for-bit identical to the pre-cutover
            monolith sample so users see no change from this extraction.
            (Horace + Virgil, ~60s, Whitaker's omitted, Aeneid-only interlinear.)
-  full     Every phi* author discovered under data-sources/canonical-latinLit/
+  full     Every phi* and stoa* author discovered under data-sources/canonical-latinLit/
            — no CSV filter. Matches the monolith's pre-cutover full build.
   extended Currently identical to `full` (same canonical-latinLit scan, no
            CSV filter). Kept as a distinct mode so Latin extended can diverge
@@ -87,11 +87,16 @@ from shared.database_schema import create_schema  # noqa: E402
 # Author discovery and filtering
 # ---------------------------------------------------------------------------
 
+# Perseus files Latin authors under PHI ids, and under Stoa ids where PHI has
+# none (Boethius, Tertullian, Seneca's dialogues).
+LATIN_AUTHOR_PREFIXES = ("phi", "stoa")
+
+
 def discover_latin_authors(latin_dir: Path) -> dict:
-    """Return {author_id: author_name} for every `phi*` author directory."""
+    """Return {author_id: author_name} for every Latin author directory."""
     authors = {}
     for author_dir in sorted(latin_dir.iterdir()):
-        if not (author_dir.is_dir() and author_dir.name.startswith("phi")):
+        if not (author_dir.is_dir() and author_dir.name.startswith(LATIN_AUTHOR_PREFIXES)):
             continue
         cts_file = author_dir / "__cts__.xml"
         name = f"Author {author_dir.name}"
