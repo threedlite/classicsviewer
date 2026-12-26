@@ -162,6 +162,25 @@ The texts are made available under CC BY-SA 4.0, which permits sharing and
 adaptation with appropriate attribution and share-alike terms.
 
 
+THE DIGITAL SAPPHO
+==================
+
+Source: The Digital Sappho: Text and Commentary, edited by Heather Waddell (2018)
+https://digitalsappho.org/
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The Greek text of Sappho's fragments. Changes: the text was reformatted into
+numbered lines, and the notes and commentary were left out. Sections labelled
+"Cox" are from Edwin Marion Cox, The Poems of Sappho (1924), and the epigrams
+are from Greek Wikisource.
+
+English translations: Edwin Marion Cox (1924), public domain in the United
+States, via Wikisource; and translations written by the AI model Claude
+Opus 5.6, labelled as AI translations in the app, not reviewed by a
+specialist, available under CC BY-SA 4.0.
+
+
 OPERA GRAECA ADNOTATA
 =====================
 
