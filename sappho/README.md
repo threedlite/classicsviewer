@@ -30,5 +30,6 @@ The Digital Sappho pages were reformatted into numbered lines, and their notes a
 - **The AI translations have not been reviewed by a specialist.** They cover sections that Cox does not translate, or translates only in part. The scraps and one-word fragments are the least certain. They have their own translator label and file: to leave them out, remove the file from `TRANSLATION_FILES` in the build script.
 - The Digital Sappho has no fragments 10, 11, 13, 14 and 89.
 - 13 papyrus scraps have no English, because they have almost no readable words.
-- Square brackets mark letters restored by editors. A word split by a bracket is not found in the dictionary.
+- Square brackets mark letters restored by editors, and dots below mark doubtful ones. The text shows them. The word index behind the occurrence search leaves them out, so restored words are found like any other.
+- Tapping a word that contains a bracket looks up only the part before or after the bracket.
 - There is no interlinear translation yet.

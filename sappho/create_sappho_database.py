@@ -39,6 +39,23 @@ DESCRIPTION = (
 )
 
 
+# Editorial signs: dot below (doubtful letter), brackets, daggers, quotes, stanza mark.
+# Elision is written with U+02BC and stays. U+2019 is a closing quote, or marks a
+# dropped first vowel in two words ("’πιλάθε"), which then lose the mark.
+EDITORIAL_SIGNS = set("\u0323[]⟨⟩{}†()‘’“”⊗")
+
+
+def index_form(word):
+    """Return a word as it goes into the words table, without editorial signs.
+
+    The apps match that table against dictionary forms to find occurrences, so
+    "ἐπ[ὶ" has to be stored as "ἐπὶ". The displayed line keeps all its signs. A
+    token made only of signs stays as it is, to keep the word positions right.
+    """
+    letters = "".join(ch for ch in unicodedata.normalize("NFD", word) if ch not in EDITORIAL_SIGNS)
+    return unicodedata.normalize("NFC", letters) or word
+
+
 def load(name):
     with open(DATA_DIR / name, encoding="utf-8") as f:
         return json.load(f)
@@ -65,7 +82,7 @@ def insert_text(cursor, sections):
             cursor.executemany(
                 "INSERT INTO words (word, book_id, line_number, sequence_number, word_position) "
                 "VALUES (?, ?, ?, ?, ?)",
-                [(word, book_id, line_number, sequence, position)
+                [(index_form(word), book_id, line_number, sequence, position)
                  for position, word in enumerate(text.split(), 1)])
         books[label] = (book_id, set(line_numbers))
     return books
