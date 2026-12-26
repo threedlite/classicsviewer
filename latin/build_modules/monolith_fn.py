@@ -4586,6 +4586,39 @@ def extract_milestone_line_ranges(cursor, work_id):
     return milestone_ranges
 
 
+def last_line_number(numbers):
+    """Return the last line number of a book, given its line numbers in reading order.
+
+    The apps page through a book by line number up to books.line_count, so that
+    column has to hold the last line number. The number of rows is too small
+    whenever the edition skips numbers (lacunae, deleted lines), and the end of
+    the book is then unreachable.
+
+    A lone misprint in the source (e.g. n="3349" between 348 and 350) must not
+    stretch the book, so a number is ignored when it jumps ahead by more than
+    the whole length of the book and the next line falls back again.
+    """
+    last = 0
+    for i, n in enumerate(numbers):
+        is_jump = i > 0 and n - last > len(numbers)
+        falls_back = i + 1 == len(numbers) or numbers[i + 1] < n
+        if is_jump and falls_back:
+            print(f"      ⚠️  Ignoring stray line number {n} after line {last}")
+            continue
+        last = max(last, n)
+    return last
+
+
+def update_book_extents(cursor, work_id):
+    """Set end_line/line_count of every book of a work from its stored lines."""
+    for (book_id,) in cursor.execute("SELECT id FROM books WHERE work_id = ?", (work_id,)).fetchall():
+        numbers = [row[0] for row in cursor.execute(
+            "SELECT line_number FROM text_lines WHERE book_id = ? ORDER BY id", (book_id,))]
+        if numbers:
+            last = last_line_number(numbers)
+            cursor.execute("UPDATE books SET end_line = ?, line_count = ? WHERE id = ?", (last, last, book_id))
+
+
 def process_text_file(xml_path, work_id, cursor, language):
     """Process a single text file and extract books/lines"""
     try:
@@ -5310,6 +5343,8 @@ def process_perseus_author(author_dir, language, cursor, sample_works=None, work
                 print(f"    ❌ FILE SKIPPED: {text_file.name} will have zero lines in database")
                 import traceback
                 traceback.print_exc()
+
+        update_book_extents(cursor, db_work_id)
 
         # Check if milestone_line_ranges were already populated by process_prose_with_books
         # (which stores them directly from XML tags for exact alignment)
