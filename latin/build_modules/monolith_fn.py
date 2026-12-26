@@ -281,6 +281,74 @@ def _build_poem_line_map(work_id, cursor):
     return {k: tuple(v) for k, v in poem_map.items()}
 
 
+def _add_numbered_poem(poem_div, book_id, start_line, end_line, cursor, translator):
+    """Store a poem's translation next to the source lines its verses are
+    numbered after, and return the number of segments added.
+
+    Returns 0, having stored nothing, if the verse numbers are missing or do not
+    follow the source; the caller then has to spread the text over the poem.
+    """
+    # The edition's own numbers. They need not climb: Catullus 55 has 23-32
+    # between 13 and 14.
+    source_lines = {}
+    for line_num, line_xml in cursor.execute(
+            "SELECT line_number, line_xml FROM text_lines "
+            "WHERE book_id = ? AND line_number BETWEEN ? AND ? ORDER BY line_number",
+            (book_id, start_line, end_line)):
+        m = re.match(r'<[^>]*?\sn="([^"]+)"', line_xml or '')
+        if m:
+            source_lines.setdefault(m.group(1), line_num)
+
+    verses = []  # [n, text, label]
+    label = f"Poem {poem_div.get('n')}"
+
+    def collect(elem):
+        nonlocal label
+        for child in elem:
+            if is_l_tag(child.tag):
+                text = get_text_content(child).strip()
+                if text:
+                    verses.append((child.get('n'), text, label))
+                    label = None
+            elif is_speaker_tag(child.tag) or (is_head_tag(child.tag) and elem is not poem_div):
+                heading = get_text_content(child).strip()
+                if heading:
+                    label = f"{label} — {heading}" if label else heading
+            elif not is_note_tag(child.tag):
+                collect(child)
+
+    collect(poem_div)
+    if not verses or sum(n in source_lines for n, _, _ in verses) < 0.8 * len(verses):
+        return 0
+
+    # Verses the source does not number: "4a" goes with 4, and a verse without
+    # any number follows the one before it.
+    lines = []
+    for n, _, _ in verses:
+        line_num = source_lines.get(n)
+        if line_num is None:
+            number = parse_line_number(n)
+            if number is None:
+                line_num = lines[-1] + 1 if lines else start_line
+            else:
+                known = [(parse_line_number(k), v) for k, v in source_lines.items()]
+                line_num = max((kv for kv in known if kv[0] is not None and kv[0] <= number),
+                               default=(0, start_line))[1]
+        lines.append(min(line_num, end_line))
+    if lines != sorted(lines):
+        return 0
+
+    for seq, ((_, text, verse_label), line_num) in enumerate(zip(verses, lines), 1):
+        # A verse, or a block of prose, lasts until the next one starts
+        following = next((ln for ln in lines[seq:] if ln > line_num), end_line + 1)
+        cursor.execute("""
+            INSERT INTO translation_segments
+            (book_id, start_line, end_line, sequence_number, translation_text, translator, speaker)
+            VALUES (?, ?, ?, ?, ?, ?, ?)
+        """, (book_id, line_num, following - 1, seq, text, translator, verse_label))
+    return len(verses)
+
+
 def _redistribute_segment_range(cursor, seg_range, target_start, target_end):
     """Rewrite start_line/end_line for an inclusive id range so the segments
     span [target_start, target_end] proportionally in id order.
@@ -3095,6 +3163,8 @@ def process_translations(work_dir, work_id, cursor, altbook_mapping=None):
                                         print(f"        ⚠ Poem n={poem_n!r} not in xml:base map; skipping")
                                         continue
                                     target_bid, target_start, target_end = poem_map[poem_n]
+                                    if _add_numbered_poem(book_div, target_bid, target_start, target_end, cursor, translator):
+                                        continue
                                     cursor.execute("SELECT COALESCE(MAX(id),0) FROM translation_segments")
                                     seg_id_before = cursor.fetchone()[0]
                                     extract_translation_segments(book_div, target_bid, cursor, translator, is_aligned=is_aligned_file)
