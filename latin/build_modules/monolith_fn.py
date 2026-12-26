@@ -72,6 +72,19 @@ def space_titles(tree):
     return tree
 
 
+def keep_foreign_words(tree):
+    """Keep the Greek and other foreign words that a translation quotes.
+
+    get_text_content() skips <foreign>, which left sentences like "this same
+    word () to mean what is bad". Only for translations: in the source texts the
+    quoted words would add lines and renumber the books.
+    """
+    for elem in tree.iter():
+        if isinstance(elem.tag, str) and elem.tag.split('}')[-1] == 'foreign':
+            elem.tag = elem.tag[:-len('foreign')] + 'seg'
+    return tree
+
+
 def parse_xml_with_entity_resolver(xml_path):
     """Parse XML file with custom entity resolver to handle undefined entities"""
     try:
@@ -2595,6 +2608,7 @@ def process_translations(work_dir, work_id, cursor, altbook_mapping=None):
 
         try:
             tree, entity_resolver_used = parse_xml_with_entity_resolver(trans_file)
+            keep_foreign_words(tree)
             if entity_resolver_used:
                 entity_resolver_used_count += 1
             root = tree.getroot()
