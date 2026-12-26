@@ -474,6 +474,7 @@ cd pali && python3 create_pali_database.py && cd ..
 cd norse       && python3 create_norse_database.py && cd ..
 cd old_english && python3 create_old_english_database.py && cd ..
 cd dante       && python3 create_dante_database.py && cd ..
+cd sappho      && python3 create_sappho_database.py && cd ..   # Greek text that Perseus and First1K lack
 cd arabic      && python3 create_arabic_texts.py && cd ..
 cd persian     && python3 create_persian_database.py && cd ..
 cd cuneiform   && python3 process_sumerian_complete.py && python3 process_akkadian_complete.py && cd ..
@@ -568,7 +569,7 @@ Expected: 138 authors (Greek + Latin, Italian, Old English, Sumerian, Akkadian),
 
 ### Extended release (iOS on-demand only — too large for Android)
 
-Requires all of Step 6 — every non-Greek/Latin language module must be pre-built (Sanskrit, Chinese, Hebrew, Persian, Arabic, Pali, Norse, Coptic, Syriac, Dante/Italian, Old English, Cuneiform Sumerian+Akkadian).
+Requires all of Step 6 — every non-Greek/Latin language module must be pre-built (Sanskrit, Chinese, Hebrew, Persian, Arabic, Pali, Norse, Coptic, Syriac, Dante/Italian, Old English, Cuneiform Sumerian+Akkadian, Sappho).
 
 ```bash
 cd latin && ./run_build.sh extended && cd ..

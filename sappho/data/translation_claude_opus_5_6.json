@@ -1,0 +1,462 @@
+{
+ "translator": "Claude Opus 5.6 (AI translation)",
+ "source": "Written by the AI model Claude Opus 5.6 (Anthropic) from the text in greek_text.json, December 2026. Not reviewed by a specialist.",
+ "license": "CC BY-SA 4.0, as an adaptation of greek_text.json",
+ "segment_format": "[first line, last line, text]; square brackets mark words that rest on an editor's restoration, \"…\" marks a gap",
+ "sections": [
+  {"label": "Fragment 2", "segments": [
+   [1, 4, "Come to me here from Crete, to [this] holy temple, where [your] lovely grove of apple trees is, and altars smoking with frankincense;"],
+   [5, 8, "and in it cold water sounds through the apple branches, and the whole place is shadowed with roses, and from the shimmering leaves deep sleep comes down;"],
+   [9, 12, "and in it a meadow where horses graze is in bloom with spring flowers, and the breezes blow gently …"],
+   [13, 16, "There, Cypris, take up … and delicately, in golden cups, pour nectar mingled with our festivities."]
+  ]},
+  {"label": "Fragment 3", "segments": [
+   [1, 5, "… to give\n… yet of the [renowned] …\n… of the fine and noble …\n… [to your friends], and you grieve [me] …\n… reproach …"],
+   [6, 9, "… swollen …\n… you might have your fill. For [my mind]\nis not disposed in that way …\n…"],
+   [10, 16, "… nor …\n… I understand …\n… of wickedness …\n…\n… other women …\n… mind, well …\n… the blessed …"]
+  ]},
+  {"label": "Fragment 4", "segments": [
+   [1, 10, "… heart\n… altogether\n… I can\n…\n… would be mine\n… to shine in answer\n… face\n…\n… touched\n…"]
+  ]},
+  {"label": "Fragment 5", "segments": [
+   [1, 4, "[Cypris and] Nereids, grant [me] that my brother come here unharmed, and that all he wishes in his heart to happen be fulfilled;"],
+   [5, 8, "and that he make good all his past mistakes, and become a joy to his [friends] and [a grief] to his enemies, and may no one ever again be [a trouble] to us."],
+   [9, 12, "May he be willing to give his sister her [share] of honour, and … from wretched grief … in time past, sorrowing …"],
+   [13, 16, "… hearing … the millet seed …\n… the reproach of the citizens …\n… and again … not …\n…"],
+   [17, 20, "… and you, [holy] Cypris, putting away evil …\n…"]
+  ]},
+  {"label": "Fragment 6", "segments": [
+   [7, 11, "Go …\nso that we may see …\nthe …\nlady [Dawn] …\ngolden-armed …"],
+   [12, 15, "…\n…\ndoom (?) …\n…"]
+  ]},
+  {"label": "Fragment 7", "segments": [
+   [1, 7, "… of [Doricha] …\n… bids, for not …\n…\n… arrogance …\n… to be, such as for young men …\n… beloved …\n…"]
+  ]},
+  {"label": "Fragment 8", "segments": [
+   [1, 5, "…\n…\n… Atthis, to you (?) …\n… cloud …\n…"]
+  ]},
+  {"label": "Fragment 9", "segments": [
+   [1, 9, "… calls …\n… all … not …\n… festival …\n… for Hera … fulfil …\n…\n…\n…\n…\n…"]
+  ]},
+  {"label": "The Brothers Poem", "segments": [
+   [1, 4, "But you are always chattering that Charaxos has come with a full ship. That, I think, Zeus knows, and all the gods together; it is not for you to think of it,"],
+   [5, 8, "but to send me, and tell me to pray and pray to Queen Hera that Charaxos may arrive here, bringing his ship home safe,"],
+   [9, 12, "and find us safe and sound. Everything else let us leave to the gods; for out of great gales fair weather suddenly comes."],
+   [13, 16, "Those for whom the king of Olympus wishes a helping spirit to turn them at last away from troubles, those people become blessed and rich in good fortune."],
+   [17, 20, "And we too, if Larichos lifts up his head and one day becomes a man, would quickly be set free from great heaviness of heart."]
+  ]},
+  {"label": "Fragment 12", "segments": [
+   [1, 9, "…\n…\n…\n… thought …\n…\n…\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 15", "segments": [
+   [1, 4, "… blessed [goddess] …\n… good sailing …\n…\n…"],
+   [5, 8, "[and that he make good] all the mistakes he made before …\n…\n… with good fortune … harbour …\n…"],
+   [9, 12, "Cypris, may she find you most bitter too; and may she, Doricha, not boast, telling how he came a second time to the love he longed for."]
+  ]},
+  {"label": "Fragment 17 (The Hymn to Hera)", "segments": [
+   [1, 4, "Close beside me [as I pray] let your [lovely form appear], lady Hera, you to whom the sons of Atreus, those glorious kings, prayed."],
+   [5, 8, "When they had accomplished [many labours], first around [Ilion and then at sea], and set out for this place, they could not [complete the journey]"],
+   [9, 12, "until they [had called on] you, and on Zeus god of suppliants, and on Thyone's lovely [child]. Now [be gentle to me too, and help me], as of old."],
+   [13, 20, "Holy and beautiful …\nmaidens …\naround …\n…\n…\n…\nto be …\nto come to [the shrine]."]
+  ]},
+  {"label": "Fragment 18", "segments": [
+   [1, 6, "Everything …\nto tell …\ntongue …\nto tell stories …\nand for a man …\ngreater …"]
+  ]},
+  {"label": "Fragment 19", "segments": [
+   [1, 6, "…\n… waiting …\n… in sacrifices …\n… having good …\n…\n… but going …"],
+   [7, 12, "… for we know …\n… of deeds …\n…\n… hereafter …\n…\n… say this …"]
+  ]},
+  {"label": "Fragment 20", "segments": [
+   [1, 7, "…\n… brightness and …\n…\n… with good fortune\n… to gain the harbour\n… of the black earth\n…"],
+   [8, 15, "… sailors …\n… in great gusts of wind\n… and on dry land\n…\n… from wherever they may sail …\n… the cargo …\n… when …\n…"],
+   [16, 24, "… flowing, many …\n…\n…\n…\n… tasks\n… dry land …\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 21", "segments": [
+   [1, 5, "…\n…\n… lament …\n… trembling …\n…"],
+   [6, 9, "… old age already … [my] skin\n… surrounds …\n… flies away in pursuit\n…"],
+   [10, 15, "… of the noble …\n… taking up [the lyre] …\n… sing to us\nof her with violets in her lap\n… most of all\n… wanders"]
+  ]},
+  {"label": "Fragment 22", "segments": [
+   [1, 8, "…\n… work …\n… face …\n…\n… unpleasant …\n… but if not, winter …\n… pain …\n…"],
+   [9, 12, "… I bid you, [Abanthis], take up your lyre and sing of Gongyla, while desire once again flies around you,"],
+   [13, 16, "the lovely one. For her dress set you fluttering when you saw it, and I am glad; for the [holy] Cyprus-born goddess herself once blamed …"],
+   [17, 19, "how I pray …\nthis word …\nI wish …"]
+  ]},
+  {"label": "Fragment 23", "segments": [
+   [1, 2, "… of love … hoped …\n…"],
+   [3, 6, "[For when] I look at [you] face to face, [it seems to me that not even] Hermione was such as you are, and that to liken you to golden-haired Helen [is not unfitting],"],
+   [7, 10, "… for mortal women; and know this: by your …\n… [would free] me from all my cares …\n…\n…"],
+   [11, 13, "… [dewy] banks …\n…\n… to keep watch all night long"]
+  ]},
+  {"label": "Fragment 24a", "segments": [
+   [1, 4, "…\n… you will remember …\n… for we too did these things in our youth;"],
+   [5, 8, "for many lovely things …\n…\n… us … sharp …\n…"]
+  ]},
+  {"label": "Fragment 24b–d", "segments": [
+   [1, 9, "…\n… we live …\n…\n…\n…\ndaring … slender-voiced …\n… human …\n…\n…"]
+  ]},
+  {"label": "Fragment 25", "segments": [
+   [1, 7, "…\n… leaving behind …\n…\n… delicate …\n… forgot …\n…\n…"]
+  ]},
+  {"label": "Fragment 26 (The Kypris Poem)", "segments": [
+   [1, 4, "How could anyone not be sickened again and again, Cypris, queen, over whatever person they love and most of all wish to call back? What do you intend,"],
+   [5, 8, "idly rending me with shudders, through desire that loosens the knees …\n… not …\n…"],
+   [9, 12, "… you … I wish …\n… to suffer [this]\n…; and of this I am conscious in myself."]
+  ]},
+  {"label": "Fragment 27", "segments": [
+   [1, 7, "…\n…\n…\n… for you too were once a child …\n… come, sing of these things …\n… talk with us, and … us …\n… grant … generous favours;"],
+   [8, 11, "for we are on our way to a wedding, and [you] too know this well. But as quickly as you can … send the maidens away; may the gods … have …"],
+   [12, 13, "… a road to great Olympus …\n… for human beings …"]
+  ]},
+  {"label": "Fragment 29a–c", "segments": [
+   [1, 11, "… robe …\n… necklaces …\ndeep … lady …\n…\n…\n…\n…\n…\n… Gorgo …\n…\n…"]
+  ]},
+  {"label": "Fragment 29g–i", "segments": [
+   [1, 8, "…\n…\n… recognised … to Gyrinno …\n…\n…\n… being …\n…\n…"]
+  ]},
+  {"label": "Fragment 30", "segments": [
+   [1, 5, "night …\nMaidens … keeping vigil all night long, may they sing of [your love] and of the bride with violets in her lap."],
+   [6, 9, "But wake, and go [and fetch] the unmarried youths of your own age, so that we may see [less] sleep than the clear-voiced [bird]."]
+  ]},
+  {"label": "Fragment 43", "segments": [
+   [1, 7, "…\n…\n…\n… beautiful …\n… stirs the quiet …\n… weariness … the mind\n… settles down …"],
+   [8, 9, "… but come, my friends,\n… for day is near."]
+  ]},
+  {"label": "Fragment 44 (The Wedding of Hector and Andromache)", "segments": [
+   [1, 3, "Cyprus …\nA herald came …\nIdaios … the swift messenger …"],
+   [4, 7, "\"… and of the rest of Asia … undying glory. Hector and his companions are bringing a girl with glancing eyes from holy Thebe and ever-flowing Plakia, delicate Andromache, in ships over the salt"],
+   [8, 10, "sea; and many golden bracelets, and purple scented robes, intricate playthings, countless silver cups, and ivory.\""],
+   [11, 12, "So he spoke; and quickly his dear father sprang up, and the news went out to his friends through the broad city."],
+   [13, 16, "At once the sons of Ilos yoked mules to the smooth-running carriages, and the whole crowd climbed aboard, of women and of maidens with … ankles; and apart from them the daughters of Priam …"],
+   [17, 20, "and the men yoked horses to chariots … and the young men; and greatly …\n… charioteers …\n…"],
+   [21, 23, "… like the gods …\n… holy, all together …\nset out … for Ilion;"],
+   [24, 27, "and the sweet-sounding pipe mingled with the [lyre] and the clatter of castanets, and the maidens sang clearly a holy song, and the wondrous echo reached the sky …"],
+   [28, 30, "and everywhere along the streets was …\nbowls and cups …\nmyrrh and cassia and frankincense were mingled together."],
+   [31, 34, "And all the older women cried out for joy, and all the men raised a lovely high song, calling on Paon, the far-shooter, skilled with the lyre, and they hymned Hector and Andromache, who are like the gods."]
+  ]},
+  {"label": "Fragment 44A, column 1", "segments": [
+   [1, 4, "… to gold-haired Phoebus, [whom the daughter of Koios bore after lying with] the great-named son of Kronos, [the high-clouded one. But Artemis] swore the great oath [of the gods]:"],
+   [5, 8, "\"[By your] head, I shall be a virgin forever, [untamed, hunting] on the peaks of [lonely] mountains. [Come,] grant [this too] for my sake.\" [So she spoke; and] the father of the blessed gods [nodded his assent]."],
+   [9, 12, "And gods [and mortals call her virgin, shooter of deer], huntress, a great title. [And] Love, [who loosens the limbs,] never comes near her … fear …"]
+  ]},
+  {"label": "Fragment 44A, column 2", "segments": [
+   [5, 10, "of the Muses, splendid …\nmakes … and of the Graces …\nwith slender …\ndo not forget the anger …\nfor mortals …\n…"]
+  ]},
+  {"label": "Fragment 48", "segments": [
+   [1, 2, "You came, and I was longing for you; you cooled my heart that was burning with desire."]
+  ]},
+  {"label": "Fragment 58 (The Tithonus Poem)", "segments": [
+   [1, 2, "[Be eager, children, for the] lovely gifts [of the Muses with violets in their laps, and for the] clear-voiced lyre that loves song."],
+   [3, 4, "[But my] body, that once was [tender], old age has now [seized], and my hair has turned [white] from black."],
+   [5, 6, "My heart has grown heavy, and my knees do not carry me, that once were as light for dancing as fawns."],
+   [7, 8, "I groan over these things often; but what can I do? To be human and not grow old is impossible."],
+   [9, 10, "For once, they used to say, rosy-armed Dawn … love … went to the ends of the earth, carrying off Tithonus,"],
+   [11, 12, "handsome and young as he was; and yet in time grey old age took hold of him all the same, though he had an immortal wife."]
+  ]},
+  {"label": "Fragment 58: lines before it (Cologne papyrus)", "segments": [
+   [1, 4, "…\n…\n… now let there be festivity …\n… and beneath the earth may … surround …"],
+   [5, 8, "having the [great glory of the Muses] as an honour, as is fitting; [and everywhere] may they admire [me], as now while I am on the earth, [calling me a] clear-voiced [swallow], whenever I take up the harp [or the barbitos or this] lyre and sing in the chambers."]
+  ]},
+  {"label": "Fragment 58: lines before it (Oxyrhynchus papyrus)", "segments": [
+   [5, 10, "… fleeing …\n… was bitten …\n…\n…\n… giving you a name …\n… brings success to the mouth."]
+  ]},
+  {"label": "Fragment 58: lines after it (Oxyrhynchus papyrus)", "segments": [
+   [1, 4, "… thinks …\n… may grant …\nBut I love delicacy, … this; and for me love has won the brightness [and] beauty [of the sun]."]
+  ]},
+  {"label": "Fragment 59", "segments": [
+   [1, 3, "…\nloves …\nnew …"]
+  ]},
+  {"label": "Fragment 60", "segments": [
+   [1, 6, "… having met with …\n… wish …\n… fulfil [my] purpose …\n… I call …\n… to the heart, at once …\n… all that you wish to win …"],
+   [7, 11, "… to fight … me …\n… persuaded by a pampered woman …\n… and you, for you know it well, …\n…\n…"]
+  ]},
+  {"label": "Fragment 61", "segments": [
+   [1, 2, "became …\nfor not …"]
+  ]},
+  {"label": "Fragment 62", "segments": [
+   [1, 4, "You cowered …\nlaurel, when …\nbut everything sweeter …\nthan that …"],
+   [5, 8, "and for these women …\ntraveller …\nbut I scarcely ever heard …\nsoul, beloved …"],
+   [9, 12, "and such things now …\nto come … gentle …\nYou were there first; lovely …\nand the clothes …"]
+  ]},
+  {"label": "Fragment 63", "segments": [
+   [1, 5, "Dream, through the black …\nyou come wandering, whenever sleep …\nsweet god, truly from terrible anguish …\nto keep the power apart …\nBut I have hope that I shall not share …"],
+   [6, 10, "nothing of the blessed ones …\nfor I would not be so …\nplaythings …\nbut may I have …\nall of them …"]
+  ]},
+  {"label": "Fragment 64a–b", "segments": [
+   [1, 15, "…\n…\n… goat …\n… of the same age …\n…\n… of children …\n…\n…\n…\n…\n… gods …\n… shameful …\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 65", "segments": [
+   [1, 7, "…\n…\n…\n…\nSappho, you … love …\nin Cyprus … queen …\nand yet great …"],
+   [8, 11, "all on whom the blazing [sun shines] …\neverywhere glory …\nand you in Acheron …\n…"]
+  ]},
+  {"label": "Fragment 67a", "segments": [
+   [1, 8, "…\nand this …\ngod … ruinous (?) …\ntruly did not love …\nbut now, because of …\nand the cause, neither …\nnothing much …\n…"]
+  ]},
+  {"label": "Fragment 67b", "segments": [
+   [1, 7, "…\n… these things …\n…\n… more …\n…\n…\n… love …"]
+  ]},
+  {"label": "Fragment 68a", "segments": [
+   [1, 6, "… for me, from the …\n… and yet became …\n… equal to the gods\n… sinful …\n… Andromeda …\n… blessed …"],
+   [7, 12, "… way of life …\n… did not hold back her insolence …\n… the sons of Tyndareus …\n… graceful …\n… without guile … no longer …\n… Megara …"]
+  ]},
+  {"label": "Fragment 68b", "segments": [
+   [1, 6, "…\n… door …\n…\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 69", "segments": [
+   [1, 3, "…\n… sinful …\n…"]
+  ]},
+  {"label": "Fragment 70", "segments": [
+   [1, 8, "…\n…\n… but I shall go …\n…\n…\n…\n… for …\n…"],
+   [9, 14, "… harmony …\n… the joyful dance …\n… clear-voiced …\n…\n… to all …\n…"]
+  ]},
+  {"label": "Fragment 71", "segments": [
+   [1, 4, "… Mika …\n… but I will not allow you …\n… you chose the friendship of the women of the house of Penthilos …\n… mischief-maker … our …"],
+   [5, 8, "… some sweet song …\n… gentle-voiced …\n… and clear-sounding breezes …\n… dewy …"]
+  ]},
+  {"label": "Fragment 73a", "segments": [
+   [1, 9, "…\n…\n… Aphrodite …\n… sweet-spoken …\n…\n… having …\n… sits …\n…\n… dew …"]
+  ]},
+  {"label": "Fragment 74a–c", "segments": [
+   [1, 6, "…\ngoatherd … longing … sweat …\n…\n… rose …\n…\n…"]
+  ]},
+  {"label": "Fragment 76", "segments": [
+   [1, 7, "…\n… might fulfil …\n…\n… I wish …\n… to have …\n… said …\n…"]
+  ]},
+  {"label": "Fragment 78", "segments": [
+   [1, 7, "…\n… nor …\n… desire …\n… and together …\n… flower …\n… desire …\n… took delight …"]
+  ]},
+  {"label": "Fragment 80", "segments": [
+   [1, 6, "…\n…\n… everything …\n… and another …\n…\n…"]
+  ]},
+  {"label": "Fragment 82b", "segments": [
+   [1, 5, "and …\nnothing …\nbut now …\ndo not wish …\nmore shapely …"]
+  ]},
+  {"label": "Fragment 83", "segments": [
+   [1, 7, "…\n… again …\n…\n… once more …\n…\n… for …\n…"]
+  ]},
+  {"label": "Fragment 84", "segments": [
+   [1, 7, "…\n…\n…\n…\n… delicate …\n… Artemis …\n…"]
+  ]},
+  {"label": "Fragment 85a–b", "segments": [
+   [1, 4, "…\n… prosperity … like the old man …\n… to hear …\n…"]
+  ]},
+  {"label": "Fragment 86", "segments": [
+   [1, 4, "… quiet …\n… [Zeus] who bears the aegis …\n… Cytherea, I pray …\n… having a … heart …"],
+   [5, 8, "hear my prayer, if ever [before] …\n… leaving behind …\n… to my …\n… hard …"]
+  ]},
+  {"label": "Fragment 87a, d", "segments": [
+   [1, 10, "…\n…\n…\n… youth …\n… braided hair …\n…\n… human beings …\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 87b, e", "segments": [
+   [1, 4, "… care …\n… queen (?) …\n…\n…"]
+  ]},
+  {"label": "Fragment 87c, f", "segments": [
+   [1, 8, "…\ndaring …\n… to you …\n…\n…\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 88", "segments": [
+   [1, 8, "…\n…\n… toward …\n… loosen …\n… you would wish …\n… little …\n… to be carried …\n…"],
+   [9, 13, "… sweeter to look upon …\n… you know it yourself too …\n… has forgotten …\n…\n… someone might say …"],
+   [14, 18, "… and I …\nshall love … as long as there is [breath] in me …\n… it will be my care.\n… I say that I have been a firm friend …\n…"],
+   [19, 28, "… and painful …\n… bitter …\n…\n… but know this …\n… whatever … you …\n… I shall love …\n…\n… for …\n… of the missiles …\n…"]
+  ]},
+  {"label": "Fragment 90a, column 2", "segments": [
+   [1, 9, "(From an ancient commentary on Sappho.) … nurse of Cytherea … nursling; elsewhere she has called Persuasion a daughter of Aphrodite …"],
+   [10, 27, "she addresses … wishing …\n… to us …\n… because …\n… you wish …\n… is able …\n… and in private … and toward the …"]
+  ]},
+  {"label": "Fragment 90a, column 3", "segments": [
+   [11, 16, "(From an ancient commentary on Sappho.) … [haughty], having [too much] privilege …\nand Gyrinno …\nsuch women …"],
+   [17, 23, "\"I … beauty …\ngreater; for what …\nto be, and of virtue …\"\nthat she never says that …\n\"speak words of good omen …\nbreath of the west wind …\nand for you, carried on the wind …\""],
+   [24, 30, "…\n…\n… is written against Andromeda …\n… by Andromeda …\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 90b–c", "segments": [
+   [5, 20, "(From an ancient commentary on Sappho.) …\n… thoughts (?) …\n… once … this …\n… everything …\n… first …\n…\n… to die …\n… for it is better …"]
+  ]},
+  {"label": "Fragment 90d", "segments": [
+   [1, 18, "(From an ancient commentary on Sappho.) …\n… and graceful …\n… [in this] song she [says that] …\n… of Atthis …\n…"]
+  ]},
+  {"label": "Fragment 92", "segments": [
+   [3, 9, "…\n…\nrobe …\nand …\nsaffron …\npurple robe …\ncloaks, Persian …"],
+   [10, 16, "garlands …\nbeautiful …\nPhrygian …\npurple …\n…\n…\n…"]
+  ]},
+  {"label": "Fragment 93", "segments": [
+   [1, 5, "…\n…\n…\n… I have …\n… of maidens …"]
+  ]},
+  {"label": "Fragment 94", "segments": [
+   [1, 2, "… and honestly I wish that I were dead. Weeping, she was leaving me,"],
+   [3, 5, "with many tears, and she said this [to me]: \"Oh, how terribly we have suffered, Sappho; truly I leave you against my will.\""],
+   [6, 8, "And I answered her: \"Go, and be happy, and remember me; for you know how we cared for you."],
+   [9, 11, "And if you do not, then I want to remind you … and of the lovely times we had."],
+   [12, 14, "For [many wreaths] of violets and roses and [crocuses] … together … you put on at my side,"],
+   [15, 17, "and many woven garlands, made of flowers, you [cast] around your soft neck,"],
+   [18, 20, "and with much … perfume, rich … and fit for a queen, you anointed yourself,"],
+   [21, 23, "and on soft beds … tender … you would satisfy your longing …"],
+   [24, 26, "and there was no … nor any holy place … from which we were absent,"],
+   [27, 29, "no grove … dance …\n… sound …\n…"]
+  ]},
+  {"label": "Fragment 95", "segments": [
+   [2, 7, "…\n…\nGongyla …\nsurely some sign …\nmost of all to children …\ncame in …"],
+   [8, 10, "I said, \"Master …\nno, by the blessed [goddess, I] take no pleasure in being above the earth,"],
+   [11, 13, "but a longing [holds me] to die, and to see the dewy, lotus-covered banks of Acheron …\""]
+  ]},
+  {"label": "Fragment 96", "segments": [
+   [1, 5, "… Sardis …\noften turning her thoughts this way …\n… you, like a goddess for all to see, and it was your song she delighted in most."],
+   [6, 8, "But now she stands out among the Lydian women, as sometimes, when the sun has set, the rosy-fingered moon"],
+   [9, 11, "surpasses all the stars; and its light spreads over the salt sea and alike over the fields full of flowers;"],
+   [12, 14, "and the dew is shed in beauty, and the roses are in bloom, and tender chervil and flowering melilot."],
+   [15, 17, "And often, as she wanders to and fro, she remembers gentle Atthis with longing, and surely her tender heart is consumed [for your fate]."],
+   [18, 20, "… to go there … this … not\n… much …\nsounds … between …"],
+   [21, 23, "It is not easy for us to rival goddesses in the loveliness of our form … you might have …"],
+   [24, 29, "…\n…\nand … Aphrodite …\n… poured nectar from a golden …\n… with her hands, Persuasion …"],
+   [30, 36, "…\n…\n…\n… the Geraistion …\n… dear friends …\n… nothing …\n…"]
+  ]},
+  {"label": "Fragment 97", "segments": [
+   [13, 27, "…\n…\n…\n…\nand you …\n… sleep …\nbeauty …\n…\n… ivory …\n…"]
+  ]},
+  {"label": "Fragment 98a", "segments": [
+   [1, 4, "… for she who gave me birth [used to say] that in her youth it was a great ornament if someone had her hair bound in a purple [band];"],
+   [5, 7, "it truly was. But the girl who has hair more golden than a torch …"],
+   [8, 12, "fitted with garlands of flowers in full bloom. But lately … a headband … embroidered, from Sardis …\n… cities …"]
+  ]},
+  {"label": "Fragment 98b", "segments": [
+   [1, 3, "But for you, Kleis, I have no embroidered headband, nor any way to get one; but for the Mytilenean …"],
+   [4, 6, "…\n… to have …\nif … embroidered …"],
+   [7, 9, "These memorials of the exile of the sons of Kleanax …\n… for terribly they wasted away …"]
+  ]},
+  {"label": "Fragment 99a (with 99c)", "segments": [
+   [1, 9, "… after a little while …\n… to the sons of Polyanax …\n…\nto strike on the strings …\n… (a disputed word) …\n… kindly …\n… quivers …\n…\n…"]
+  ]},
+  {"label": "Fragment 99b (with 99c)", "segments": [
+   [1, 4, "[Son of Leto] and of Zeus, … [come] to your rites, … leaving wooded [Gryneion] …\n… the oracle …"],
+   [5, 12, "…\n…\n…\n…\n…\n… sing a hymn …\n… sister …\n…"],
+   [13, 16, "… whoever … wishes …\nshows … once again the son of Polyanax;\nI want to expose the greedy madman.\n…"]
+  ]},
+  {"label": "Fragment 101", "segments": [
+   [1, 4, "(To Aphrodite:) and head-cloths …\npurple, perfumed,\n… [he] sent from Phocaea,\ncostly gifts …"]
+  ]},
+  {"label": "Fragment 101A", "segments": [
+   [1, 4, "(Of the cicada:) and from beneath its wings it pours down clear song, whenever … blazing … flying …"]
+  ]},
+  {"label": "Fragment 103", "segments": [
+   [1, 5, "… for tell …\n… the bride with lovely feet …\n… the daughter of Kronos, with violets in her lap …\n… putting aside anger, she with violets in her lap …\n… holy Graces and Pierian Muses …"],
+   [6, 10, "… when songs … the mind …\n… hearing a clear song …\n… bridegroom, for troublesome … companions …\n… in her hair, laying down the lyre …\n… golden-sandalled Dawn …"]
+  ]},
+  {"label": "Fragment 103B", "segments": [
+   [1, 5, "… of the bridal chamber …\n… the bride with lovely feet …\n…\n… to me …\n…"]
+  ]},
+  {"label": "Fragment 104b", "segments": [
+   [1, 1, "the most beautiful of all the stars …"]
+  ]},
+  {"label": "Fragment 108", "segments": [
+   [1, 1, "O beautiful one, O graceful one …"]
+  ]},
+  {"label": "Fragment 112", "segments": [
+   [1, 2, "Happy bridegroom, the marriage you prayed for has been accomplished, and you have the girl you prayed for …"],
+   [3, 5, "Your form is graceful, and your eyes … gentle, and love is poured over your lovely face …\n… Aphrodite has honoured you beyond all others."]
+  ]},
+  {"label": "Fragment 117A", "segments": [
+   [1, 1, "of the polished porches"]
+  ]},
+  {"label": "Fragment 117B", "segments": [
+   [1, 2, "(a) Hesperus! Hymenaeus!\n(b) O Adonis!"]
+  ]},
+  {"label": "Fragment 139", "segments": [
+   [1, 2, "The gods … at once, without tears …\n…"]
+  ]},
+  {"label": "Fragment 150", "segments": [
+   [1, 2, "For it is not right that there should be lamentation in the [house] of those who serve the Muses. That would not be fitting for us."]
+  ]},
+  {"label": "Fragment 157", "segments": [
+   [1, 1, "Lady Dawn"]
+  ]},
+  {"label": "Fragment 159", "segments": [
+   [1, 4, "…\n… you and my servant Love\n… and you received …\n… not these things …"]
+  ]},
+  {"label": "Fragment 161", "segments": [
+   [1, 1, "But guard her, … bridegrooms … kings of cities."]
+  ]},
+  {"label": "Fragment 162", "segments": [
+   [1, 1, "With what eyes?"]
+  ]},
+  {"label": "Fragment 163", "segments": [
+   [1, 1, "my darling"]
+  ]},
+  {"label": "Fragment 168C", "segments": [
+   [1, 2, "The earth, with its many garlands, is embroidered in colours."]
+  ]},
+  {"label": "Fragment 169", "segments": [
+   [1, 1, "I would bring"]
+  ]},
+  {"label": "Fragment 169A", "segments": [
+   [1, 1, "wedding gifts"]
+  ]},
+  {"label": "Fragment 170", "segments": [
+   [1, 1, "Aiga (a place name)"]
+  ]},
+  {"label": "Fragment 171", "segments": [
+   [1, 1, "innocent, without malice"]
+  ]},
+  {"label": "Fragment 172", "segments": [
+   [1, 1, "giver of pain"]
+  ]},
+  {"label": "Fragment 173", "segments": [
+   [1, 1, "of a vine trained up trees"]
+  ]},
+  {"label": "Fragment 174", "segments": [
+   [1, 1, "[water channel]"]
+  ]},
+  {"label": "Fragment 175", "segments": [
+   [1, 1, "dawn …"]
+  ]},
+  {"label": "Fragment 176", "segments": [
+   [1, 1, "barbitos (three spellings of the name of a stringed instrument)"]
+  ]},
+  {"label": "Fragment 177", "segments": [
+   [1, 1, "a woman's short, light dress"]
+  ]},
+  {"label": "Fragment 179", "segments": [
+   [1, 1, "a make-up bag"]
+  ]},
+  {"label": "Fragment 180", "segments": [
+   [1, 3, "Hector\n\"holders\": Sappho uses the word of Zeus"]
+  ]},
+  {"label": "Fragment 181", "segments": [
+   [1, 1, "able to be crossed"]
+  ]},
+  {"label": "Fragment 182", "segments": [
+   [1, 1, "I would go"]
+  ]},
+  {"label": "Fragment 183", "segments": [
+   [1, 1, "rushing down (of a wind; the form is uncertain)"]
+  ]},
+  {"label": "Fragment 184", "segments": [
+   [1, 1, "danger"]
+  ]},
+  {"label": "Fragment 185", "segments": [
+   [1, 1, "honey-voiced, and gentle-voiced"]
+  ]},
+  {"label": "Fragment 186", "segments": [
+   [1, 2, "Medea\nor: no one (feminine)"]
+  ]},
+  {"label": "Fragment 187", "segments": [
+   [1, 1, "of the Muses"]
+  ]},
+  {"label": "Fragment 188", "segments": [
+   [1, 1, "weaver of tales"]
+  ]},
+  {"label": "Fragment 189", "segments": [
+   [1, 1, "washing soda"]
+  ]},
+  {"label": "Fragment 190", "segments": [
+   [1, 1, "to one who knows much"]
+  ]},
+  {"label": "Fragment 191", "segments": [
+   [1, 1, "celery"]
+  ]},
+  {"label": "Fragment 192", "segments": [
+   [1, 1, "cups with golden knucklebones"]
+  ]},
+  {"label": "Epigram (Palatine Anthology 7.505)", "segments": [
+   [1, 2, "For the fisherman Pelagon his father Meniskos set up here a fish-basket and an oar, a memorial of a hard life."]
+  ]}
+ ]
+}

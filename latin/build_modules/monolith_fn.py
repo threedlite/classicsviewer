@@ -38,11 +38,75 @@ class EntityResolver:
         return "&amp;" + sysid + ";"
 
 
+def space_titles(tree):
+    """Keep <title> text apart from the words next to it.
+
+    A title in running text has its spaces, but one that serves as a heading
+    (<quote><title>Ψήφισμα</title>) would be joined to the text around it.
+    No space is added after a full stop: the prose importers split lines there,
+    and that would renumber the text.
+    """
+    def is_a(elem, *names):
+        return isinstance(elem.tag, str) and elem.tag.split('}')[-1] in names
+
+    for parent in tree.iter():
+        previous = None
+        for child in parent:
+            opens_with_title = is_a(child, 'title') or (
+                is_a(child, 'quote', 'q', 'p') and len(child)
+                and not (child.text or '').strip() and is_a(child[0], 'title'))
+            follows_title = previous is not None and is_a(previous, 'title') and is_a(
+                child, 'title', 'quote', 'q', 'p', 'l', 'lg')
+            if opens_with_title or follows_title:
+                before = parent.text if previous is None else previous.tail
+                if not before and previous is not None:
+                    before = ''.join(previous.itertext())
+                if (before or '')[-1:].isalnum() and ''.join(child.itertext()).strip()[:1].isalnum():
+                    if previous is None:
+                        parent.text += ' '
+                    else:
+                        previous.tail = (previous.tail or '') + ' '
+            if is_a(child, 'title') and (child.tail or '')[:1].isalnum():
+                child.tail = ' ' + child.tail
+            previous = child
+    return tree
+
+
+def fix_mislabelled_textparts(tree):
+    """Give a division labelled just "textpart" the subtype of its siblings.
+
+    Section 1 of Smith's translation of De Stoicorum repugnantiis is a
+    "textpart" next to 46 "section" divisions. It was taken for a book, and the
+    other sections were dropped.
+    """
+    for parent in tree.iter():
+        parts = [d for d in parent if is_div_tag(d.tag) and d.get('type') == 'textpart']
+        subtypes = {d.get('subtype') for d in parts} - {'textpart'}
+        odd = [d for d in parts if d.get('subtype') == 'textpart']
+        if odd and len(subtypes) == 1 and len(odd) < len(parts) - len(odd):
+            for div in odd:
+                div.set('subtype', next(iter(subtypes)) or 'textpart')
+    return tree
+
+
+def keep_foreign_words(tree):
+    """Keep the Greek and other foreign words that a translation quotes.
+
+    get_text_content() skips <foreign>, which left sentences like "this same
+    word () to mean what is bad". Only for translations: in the source texts the
+    quoted words would add lines and renumber the books.
+    """
+    for elem in tree.iter():
+        if isinstance(elem.tag, str) and elem.tag.split('}')[-1] == 'foreign':
+            elem.tag = elem.tag[:-len('foreign')] + 'seg'
+    return tree
+
+
 def parse_xml_with_entity_resolver(xml_path):
     """Parse XML file with custom entity resolver to handle undefined entities"""
     try:
         # First try normal parsing
-        return ET.parse(xml_path), False
+        return space_titles(ET.parse(xml_path)), False
     except ET.ParseError as e:
         if "undefined entity" in str(e):
             # Read file and escape all non-standard entities in one pass
@@ -63,7 +127,7 @@ def parse_xml_with_entity_resolver(xml_path):
 
             # Parse the fixed content
             from io import StringIO
-            return ET.parse(StringIO(content)), True
+            return space_titles(ET.parse(StringIO(content))), True
         else:
             raise e
 
@@ -279,6 +343,74 @@ def _build_poem_line_map(work_id, cursor):
     if not any(len(s) > 1 for s in book_ns.values()):
         return {}
     return {k: tuple(v) for k, v in poem_map.items()}
+
+
+def _add_numbered_poem(poem_div, book_id, start_line, end_line, cursor, translator):
+    """Store a poem's translation next to the source lines its verses are
+    numbered after, and return the number of segments added.
+
+    Returns 0, having stored nothing, if the verse numbers are missing or do not
+    follow the source; the caller then has to spread the text over the poem.
+    """
+    # The edition's own numbers. They need not climb: Catullus 55 has 23-32
+    # between 13 and 14.
+    source_lines = {}
+    for line_num, line_xml in cursor.execute(
+            "SELECT line_number, line_xml FROM text_lines "
+            "WHERE book_id = ? AND line_number BETWEEN ? AND ? ORDER BY line_number",
+            (book_id, start_line, end_line)):
+        m = re.match(r'<[^>]*?\sn="([^"]+)"', line_xml or '')
+        if m:
+            source_lines.setdefault(m.group(1), line_num)
+
+    verses = []  # [n, text, label]
+    label = f"Poem {poem_div.get('n')}"
+
+    def collect(elem):
+        nonlocal label
+        for child in elem:
+            if is_l_tag(child.tag):
+                text = get_text_content(child).strip()
+                if text:
+                    verses.append((child.get('n'), text, label))
+                    label = None
+            elif is_speaker_tag(child.tag) or (is_head_tag(child.tag) and elem is not poem_div):
+                heading = get_text_content(child).strip()
+                if heading:
+                    label = f"{label} — {heading}" if label else heading
+            elif not is_note_tag(child.tag):
+                collect(child)
+
+    collect(poem_div)
+    if not verses or sum(n in source_lines for n, _, _ in verses) < 0.8 * len(verses):
+        return 0
+
+    # Verses the source does not number: "4a" goes with 4, and a verse without
+    # any number follows the one before it.
+    lines = []
+    for n, _, _ in verses:
+        line_num = source_lines.get(n)
+        if line_num is None:
+            number = parse_line_number(n)
+            if number is None:
+                line_num = lines[-1] + 1 if lines else start_line
+            else:
+                known = [(parse_line_number(k), v) for k, v in source_lines.items()]
+                line_num = max((kv for kv in known if kv[0] is not None and kv[0] <= number),
+                               default=(0, start_line))[1]
+        lines.append(min(line_num, end_line))
+    if lines != sorted(lines):
+        return 0
+
+    for seq, ((_, text, verse_label), line_num) in enumerate(zip(verses, lines), 1):
+        # A verse, or a block of prose, lasts until the next one starts
+        following = next((ln for ln in lines[seq:] if ln > line_num), end_line + 1)
+        cursor.execute("""
+            INSERT INTO translation_segments
+            (book_id, start_line, end_line, sequence_number, translation_text, translator, speaker)
+            VALUES (?, ?, ?, ?, ?, ?, ?)
+        """, (book_id, line_num, following - 1, seq, text, translator, verse_label))
+    return len(verses)
 
 
 def _redistribute_segment_range(cursor, seg_range, target_start, target_end):
@@ -875,7 +1007,7 @@ def get_text_content(elem, preserve_milestones=False, bekker_page_state=None):
         bekker_page_state = [None]
 
     # Skip editorial elements entirely
-    excluded_tags = {'note', 'foreign', 'ref', 'bibl', 'editorialDecl', 'teiHeader', 'gloss', 'title', 'rdg', 'del'}
+    excluded_tags = {'note', 'foreign', 'ref', 'bibl', 'editorialDecl', 'teiHeader', 'gloss', 'rdg', 'del'}
     tag_name = elem.tag.split('}')[-1] if '}' in elem.tag else elem.tag
 
     if tag_name in excluded_tags:
@@ -1009,6 +1141,54 @@ def get_element_hierarchy_type(elem):
         return 'content'    # This div has actual content to extract
     else:
         return 'empty'      # No relevant content
+
+
+def get_verse_card_ranges(book_elem, cursor, book_id):
+    """Return [(card_divs, start_line, end_line)] if a verse translation has to be
+    aligned by its card divisions, else None.
+
+    A Perseus card is numbered after the source line it starts at, but the <l>
+    elements inside may have no number at all (Leonard's Lucretius) or count the
+    verses of the translation (Williams' Aeneid, More's Metamorphoses). Used as
+    line numbers, those put the text next to the wrong lines, up to several
+    hundred lines off, or past the end of the book.
+    """
+    cards = [(parse_line_number(d.get('n')), d) for d in book_elem.iter()
+             if is_div_tag(d.tag) and d.get('type') == 'textpart' and d.get('subtype') == 'card']
+    if not cards or any(n is None for n, _ in cards):
+        return None
+    last = cursor.execute("SELECT line_count FROM books WHERE id = ?", (book_id,)).fetchone()
+    last = last[0] if last else None
+    if not last or max(n for n, _ in cards) > last:
+        return None
+
+    # Every verse must be inside a card, or it would be lost
+    verses = sum(1 for e in book_elem.iter() if is_l_tag(e.tag))
+    in_cards = [[parse_line_number(e.get('n')) for e in d.iter() if is_l_tag(e.tag)] for _, d in cards]
+    if not verses or sum(len(c) for c in in_cards) != verses:
+        return None
+
+    # Verse numbers that follow the source agree with the number of their card
+    if all(None not in verse_ns and (not verse_ns or abs(verse_ns[0] - card_n) <= 5)
+           for verse_ns, (card_n, _) in zip(in_cards, cards)):
+        return None
+
+    # One card out of order is a misprint (Georgics 3: 295, 239, 349); its verses
+    # join the card before it. More than that is not a numbering to rely on.
+    groups = []
+    misprints = 0
+    for card_n, div in cards:
+        if groups and card_n < groups[-1][0]:
+            misprints += 1
+            groups[-1][1].append(div)
+        else:
+            groups.append((card_n, [div]))
+    if misprints > 1:
+        return None
+
+    starts = [1] + [card_n for card_n, _ in groups[1:]]
+    ends = [max(start, following - 1) for start, following in zip(starts, starts[1:])] + [last]
+    return [(divs, start, end) for (_, divs), start, end in zip(groups, starts, ends)]
 
 
 def extract_translation_segments(book_elem, book_id, cursor, translator, is_aligned=False):
@@ -1274,7 +1454,25 @@ def extract_translation_segments(book_elem, book_id, cursor, translator, is_alig
     # Single editor milestones in Plutarch are just editorial markers, not reference systems
     if milestone_count > 0 and (milestone_count > 5 or not editor_milestone_only):
         milestones_found = True
-    
+
+    # A few editor's milestones in a translation that is divided into numbered
+    # sections are strays. Milestone mode would drop every paragraph before the
+    # first of them (nearly all of Baxter's De Iside et Osiride). Paragraphs
+    # outside the sections would be lost instead, so there must not be any.
+    if milestones_found and editor_milestone_only:
+        numbered_sections = [
+            d for d in book_elem.iter()
+            if is_div_tag(d.tag) and d.get('type') == 'textpart'
+            and d.get('subtype') in ('section', 'chapter') and d.get('n')
+            and any(is_p_tag(child.tag) for child in d)]
+        section_milestones = sum(
+            1 for e in book_elem.iter()
+            if is_milestone_tag(e.tag) and e.get('unit') in ('section', 'chapter'))
+        in_sections = {p for d in numbered_sections for p in d.iter() if is_p_tag(p.tag)}
+        if len(numbered_sections) > section_milestones and all(
+                p in in_sections for p in book_elem.iter() if is_p_tag(p.tag)):
+            milestones_found = False
+
     print(f"          Milestones found: {milestones_found} (total: {milestone_count}, editor_only: {editor_milestone_only})")
     
     # Initialize milestone type flags (used after segment extraction)
@@ -1820,6 +2018,31 @@ def extract_translation_segments(book_elem, book_id, cursor, translator, is_alig
     
     # Check if we need to extract lines from poems/epigrams within this book
     # This handles poetry books that contain poem subdivisions
+    card_ranges = get_verse_card_ranges(book_elem, cursor, book_id) if len(segments) == 0 else None
+    if card_ranges:
+        print(f"          Verse numbers do not follow the source; aligning by {len(card_ranges)} cards")
+        for card_divs, card_start, card_end in card_ranges:
+            pending_head = None
+            texts = []
+            for elem in (e for card in card_divs for e in card.iter()):
+                if is_head_tag(elem.tag):
+                    pending_head = get_text_content(elem).strip() or None
+                elif is_l_tag(elem.tag):
+                    line_text = get_text_content(elem).strip()
+                    if line_text:
+                        texts.append((line_text, pending_head))
+                        pending_head = None
+            # Spread the verses of the card evenly over its source lines
+            for i, (line_text, head) in enumerate(texts):
+                line_num = card_start + i * (card_end - card_start + 1) // len(texts)
+                segments.append({
+                    'start_line': line_num,
+                    'end_line': line_num,
+                    'text': line_text,
+                    'translator': translator,
+                    'speaker': head
+                })
+
     if len(segments) == 0:  # If we found no segments yet, look for poems/lines
         # First check if there are poem subdivisions (like in Horace)
         poem_divs = []
@@ -2420,6 +2643,8 @@ def process_translations(work_dir, work_id, cursor, altbook_mapping=None):
 
         try:
             tree, entity_resolver_used = parse_xml_with_entity_resolver(trans_file)
+            keep_foreign_words(tree)
+            fix_mislabelled_textparts(tree)
             if entity_resolver_used:
                 entity_resolver_used_count += 1
             root = tree.getroot()
@@ -3022,6 +3247,8 @@ def process_translations(work_dir, work_id, cursor, altbook_mapping=None):
                                         print(f"        ⚠ Poem n={poem_n!r} not in xml:base map; skipping")
                                         continue
                                     target_bid, target_start, target_end = poem_map[poem_n]
+                                    if _add_numbered_poem(book_div, target_bid, target_start, target_end, cursor, translator):
+                                        continue
                                     cursor.execute("SELECT COALESCE(MAX(id),0) FROM translation_segments")
                                     seg_id_before = cursor.fetchone()[0]
                                     extract_translation_segments(book_div, target_bid, cursor, translator, is_aligned=is_aligned_file)
@@ -4013,8 +4240,20 @@ def process_prose_with_books(root, work_id, cursor, language, uses_old_tei=False
         print(f"      Warning: No books found for {work_id}")
 
 
-def process_prose_text(root, work_id, cursor, language):
-    """Process prose texts which have sections instead of lines"""
+def get_innermost_textpart_subtypes(root):
+    """Return the subtypes of the textparts that contain no further textparts."""
+    textparts = [e for e in root.iter() if is_div_tag(e.tag) and e.get('type') == 'textpart']
+    return sorted({e.get('subtype') for e in textparts if e.get('subtype') and
+                   not any(d is not e and is_div_tag(d.tag) and d.get('type') == 'textpart' for d in e.iter())})
+
+
+def process_prose_text(root, work_id, cursor, language, section_subtypes=None):
+    """Process prose texts which have sections instead of lines
+
+    Args:
+        section_subtypes: Textpart subtypes to read instead of the standard ones.
+                          Set only by the last-resort fallback at the end.
+    """
     import re
     
     # Check if this is Plato or Aristotle for milestone tracking
@@ -4082,6 +4321,11 @@ def process_prose_text(root, work_id, cursor, language):
     letter_opener_dateline = None
     letter_opener_applied = False  # Track if we've applied the opener to the first paragraph
 
+    # Subtypes to read, and those whose nested divs hold their own paragraphs
+    is_fallback = section_subtypes is not None
+    nested_subtypes = section_subtypes or ['section', 'chapter', 'fragment']
+    section_subtypes = section_subtypes or ['section', 'chapter', 'fragment', 'entry', 'work', 'excerpt']
+
     # Find all sections (divs with type="textpart" and subtype="section" or "chapter")
     for elem in root.iter():
         # Check for letter divs and extract opener info
@@ -4133,7 +4377,7 @@ def process_prose_text(root, work_id, cursor, language):
         # Handle EpiDoc format sections
         is_section_div = (is_div_tag(elem.tag) and
                          elem.get('type') == 'textpart' and
-                         elem.get('subtype') in ['section', 'chapter', 'fragment', 'entry', 'work', 'excerpt'])
+                         elem.get('subtype') in section_subtypes)
 
         # Also handle old TEI format sections (div2 type="section" or "chapter")
         if not is_section_div and is_old_tei_div_tag(elem.tag):
@@ -4148,7 +4392,7 @@ def process_prose_text(root, work_id, cursor, language):
             # First try to extract paragraphs from this section
             # Use get_paragraphs_for_div() to prevent duplication when divs are nested
             # Pass processable subtypes so we only skip when nested divs will be processed
-            paragraphs_to_process = get_paragraphs_for_div(elem, ['section', 'chapter', 'fragment'])
+            paragraphs_to_process = get_paragraphs_for_div(elem, nested_subtypes)
             paragraphs_found = len(paragraphs_to_process) > 0
 
             # Build a mapping from paragraph elements to their speakers
@@ -4279,7 +4523,7 @@ def process_prose_text(root, work_id, cursor, language):
             # same text twice (once collapsed here from .iter(), once again
             # when the nested sections are visited). See FIX_PLAN.md Issue 1.
             if not paragraphs_found and not has_nested_textpart_divs(
-                    elem, ['section', 'chapter', 'fragment']):
+                    elem, nested_subtypes):
                 # Extract label/salute/dateline/speaker from this section div
                 section_label = None
                 section_salute = None
@@ -4405,6 +4649,16 @@ def process_prose_text(root, work_id, cursor, language):
                                 'milestone': None,
                                 'speaker': None
                             })
+
+    # Last resort: some works use none of the subtypes above (Aelius Aristides
+    # "Jebb_page", Basil "letter", Epictetus' Gnomology "sentence") and would end
+    # up without any text. Read their innermost textparts, whatever they are called.
+    if not all_lines and not is_fallback:
+        subtypes = get_innermost_textpart_subtypes(root)
+        if subtypes:
+            print(f"      No standard sections; using textparts of subtype {', '.join(subtypes)}")
+            process_prose_text(root, work_id, cursor, language, section_subtypes=subtypes)
+            return
 
     if all_lines:
         # Insert book with actual line count
@@ -4586,6 +4840,64 @@ def extract_milestone_line_ranges(cursor, work_id):
     return milestone_ranges
 
 
+def last_line_number(numbers):
+    """Return the last line number of a book, given its line numbers in reading order.
+
+    The apps page through a book by line number up to books.line_count, so that
+    column has to hold the last line number. The number of rows is too small
+    whenever the edition skips numbers (lacunae, deleted lines), and the end of
+    the book is then unreachable.
+
+    A lone misprint in the source (e.g. n="3349" between 348 and 350) must not
+    stretch the book, so a number is ignored when it jumps ahead by more than
+    the whole length of the book and the next line falls back again.
+    """
+    last = 0
+    for i, n in enumerate(numbers):
+        is_jump = i > 0 and n - last > len(numbers)
+        falls_back = i + 1 == len(numbers) or numbers[i + 1] < n
+        if is_jump and falls_back:
+            print(f"      ⚠️  Ignoring stray line number {n} after line {last}")
+            continue
+        last = max(last, n)
+    return last
+
+
+def update_book_extents(cursor, work_id):
+    """Set end_line/line_count of every book of a work from its stored lines."""
+    for (book_id,) in cursor.execute("SELECT id FROM books WHERE work_id = ?", (work_id,)).fetchall():
+        numbers = [row[0] for row in cursor.execute(
+            "SELECT line_number FROM text_lines WHERE book_id = ? ORDER BY id", (book_id,))]
+        if numbers:
+            last = last_line_number(numbers)
+            cursor.execute("UPDATE books SET end_line = ?, line_count = ? WHERE id = ?", (last, last, book_id))
+
+
+def number_unnumbered_lines(root):
+    """Give verse lines without an n attribute the number of the line before them.
+
+    The verse importers skip <l> elements that have no number. Some editions
+    leave it off the second half of a divided line (Seneca, Octavia), so the
+    text was dropped. Lines inside <quote> are left alone, as in
+    count_l_tags_excluding_quotes().
+    """
+    previous = None
+
+    def walk(elem):
+        nonlocal previous
+        for child in elem:
+            if is_l_tag(child.tag):
+                if child.get('n') is None:
+                    if previous is not None:
+                        child.set('n', previous)
+                elif parse_line_number(child.get('n')) is not None:
+                    previous = child.get('n')
+            elif not is_quote_tag(child.tag):
+                walk(child)
+
+    walk(root)
+
+
 def process_text_file(xml_path, work_id, cursor, language):
     """Process a single text file and extract books/lines"""
     try:
@@ -4651,7 +4963,10 @@ def process_text_file(xml_path, work_id, cursor, language):
             # For prose texts, process sections as the main unit
             process_prose_text(root, work_id, cursor, language)
             return
-        elif is_drama:
+
+        number_unnumbered_lines(root)
+
+        if is_drama:
             # For dramatic texts, treat the entire play as one book
             book_id = f"{work_id}.001"
             lines = []
@@ -5310,6 +5625,8 @@ def process_perseus_author(author_dir, language, cursor, sample_works=None, work
                 print(f"    ❌ FILE SKIPPED: {text_file.name} will have zero lines in database")
                 import traceback
                 traceback.print_exc()
+
+        update_book_extents(cursor, db_work_id)
 
         # Check if milestone_line_ranges were already populated by process_prose_with_books
         # (which stores them directly from XML tags for exact alignment)

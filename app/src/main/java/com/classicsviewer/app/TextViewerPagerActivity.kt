@@ -728,7 +728,7 @@ class TextViewerPagerActivity : BaseActivity(), TextPageFragment.FragmentCallbac
         if (currentLanguage.isEmpty() && bookId.isNotEmpty()) {
             currentLanguage = when {
                 bookId.startsWith("tlg") -> "greek"
-                bookId.startsWith("phi") -> "latin"
+                bookId.startsWith("phi") || bookId.startsWith("stoa") -> "latin"
                 else -> ""
             }
             android.util.Log.w("TextViewerPager", "Language was empty, inferred '$currentLanguage' from bookId: '$bookId'")
@@ -1531,10 +1531,10 @@ class TextViewerPagerActivity : BaseActivity(), TextPageFragment.FragmentCallbac
             // If still empty, try to infer from the book's author
             if (language.isEmpty() && bookId.isNotEmpty()) {
                 android.util.Log.w("TextViewerPager", "Language still empty, attempting to infer from bookId: '$bookId'")
-                // Greek authors typically have IDs starting with "tlg", Latin with "phi"
+                // Greek authors typically have IDs starting with "tlg", Latin with "phi" or "stoa"
                 language = when {
                     bookId.startsWith("tlg") -> "greek"
-                    bookId.startsWith("phi") -> "latin"
+                    bookId.startsWith("phi") || bookId.startsWith("stoa") -> "latin"
                     else -> {
                         // Last resort - check if we have Greek lines loaded
                         if (greekLines.isNotEmpty() && greekLines.first().text.any { it in '\u0370'..'\u03ff' || it in '\u1f00'..'\u1fff' }) {

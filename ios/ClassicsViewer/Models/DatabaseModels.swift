@@ -169,7 +169,7 @@ struct Bookmark: Identifiable, Hashable, Codable {
     var language: String {
         if bookId.contains("tlg") {
             return "greek"
-        } else if bookId.contains("phi") {
+        } else if bookId.contains("phi") || bookId.contains("stoa") {
             return "latin"
         }
         return "greek" // default

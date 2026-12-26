@@ -4,7 +4,7 @@
 # Usage: ./run_build.sh [sample|full|extended]
 #   sample    RELEASE content for the Play Store sample APK. Must match the
 #             pre-cutover monolith sample byte-for-byte.
-#   full      Scan every phi* author under canonical-latinLit/ — ~2min  [default]
+#   full      Scan every phi*/stoa* author under canonical-latinLit/ — ~2min  [default]
 #   extended  Currently identical to `full` (same scan). Kept distinct so
 #             Latin extended can diverge later without a code change.
 

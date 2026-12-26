@@ -157,7 +157,8 @@ class BookmarksActivity : BaseActivity() {
         // Determine language from book ID pattern
         val language = when {
             bookmark.bookId.contains("tlg", ignoreCase = true) -> "greek"
-            bookmark.bookId.contains("phi", ignoreCase = true) -> "latin"
+            bookmark.bookId.contains("phi", ignoreCase = true) ||
+                bookmark.bookId.contains("stoa", ignoreCase = true) -> "latin"
             else -> "greek" // Default to Greek if pattern not recognized
         }
         

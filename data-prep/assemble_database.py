@@ -83,6 +83,7 @@ _OTHER_FULL = [
     ("cuneiform/akkadian_texts.db", "Akkadian"),
     ("dante/dante_texts.db", "italian"),
     ("old_english/old_english_texts.db", "old_english"),
+    ("sappho/sappho_texts.db", "Sappho"),
 ]
 
 _OTHER_EXTENDED = _OTHER_FULL + [
