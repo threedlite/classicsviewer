@@ -2588,7 +2588,9 @@ def process_first1k_work(work_dir, work_id, cursor, language, source_file=None):
                 sect_num = sect_idx  # document order for the sort key
             else:
                 sect_id_tail = f"{sect_num:03d}"
-                label_n = str(sect_num)
+                # The label shows the edition's own number ("49a", "praef"),
+                # never the hash that stands in for it in the book_id.
+                label_n = str(actual_section_num) if actual_section_num else str(sect_num)
 
             # Create book ID using FULL hierarchy to avoid collisions
             # when the same book number appears in different volumes
